@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">User threads and kernel threads</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The kernel schedules only kernel threads. The model decides how user threads are mapped onto them.</text>
+<rect x="30" y="75" width="304" height="320" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Many-to-one</text>
+<rect x="348" y="75" width="304" height="320" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="358" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">One-to-one</text>
+<rect x="666" y="75" width="304" height="320" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="676" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Many-to-many</text>
+<circle cx="114.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="182.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="250.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="182.0" cy="250" r="20" fill="#475569" stroke="#1E293B" stroke-width="2"/>
+<circle cx="432.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="500.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="568.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="432.0" cy="250" r="20" fill="#475569" stroke="#1E293B" stroke-width="2"/>
+<circle cx="500.0" cy="250" r="20" fill="#475569" stroke="#1E293B" stroke-width="2"/>
+<circle cx="568.0" cy="250" r="20" fill="#475569" stroke="#1E293B" stroke-width="2"/>
+<circle cx="716.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="784.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="852.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="920.0" cy="140" r="20" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="784.0" cy="250" r="20" fill="#475569" stroke="#1E293B" stroke-width="2"/>
+<circle cx="852.0" cy="250" r="20" fill="#475569" stroke="#1E293B" stroke-width="2"/>
+<polyline points="114.0,162.0 182.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="182.0,162.0 182.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="250.0,162.0 182.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="40.0,195.0 324.0,195.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="432.0,162.0 432.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="500.0,162.0 500.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="568.0,162.0 568.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="358.0,195.0 642.0,195.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="716.0,162.0 784.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="784.0,162.0 784.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="852.0,162.0 852.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="920.0,162.0 852.0,228.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="676.0,195.0 960.0,195.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="42" y="304" width="280" height="78" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="52" y="330.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Switching is very cheap, but one</text>
+<text x="52" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">blocking call stops all threads, and</text>
+<text x="52" y="364.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">only one CPU core is used.</text>
+<rect x="360" y="304" width="280" height="78" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="370" y="330.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Real parallelism on several cores.</text>
+<text x="370" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Each thread costs kernel memory.</text>
+<text x="370" y="364.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Linux, Windows, macOS.</text>
+<rect x="678" y="304" width="280" height="78" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="688" y="330.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Many light threads on a few kernel</text>
+<text x="688" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">threads. Go's goroutines and Java's</text>
+<text x="688" y="364.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">virtual threads follow this idea.</text>
+<text x="44" y="114" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">user threads</text>
+<text x="44" y="288" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">kernel threads</text>
+<text x="362" y="114" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">user threads</text>
+<text x="362" y="288" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">kernel threads</text>
+<text x="680" y="114" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">user threads</text>
+<text x="680" y="288" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">kernel threads</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
