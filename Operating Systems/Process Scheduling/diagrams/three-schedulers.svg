@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The three schedulers and what each one controls</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">They work at very different speeds: from minutes down to milliseconds.</text>
+<polyline points="805.0,168.0 805.0,145.0 455.0,145.0 455.0,167.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="40" y="170" width="150" height="64" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="115.0" y="197.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Job queue</text>
+<text x="115.0" y="214.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">on disk</text>
+<rect x="370" y="170" width="170" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="455.0" y="197.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Ready queue</text>
+<text x="455.0" y="214.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">in RAM</text>
+<rect x="740" y="170" width="130" height="64" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="805.0" y="207.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">CPU</text>
+<rect x="370" y="320" width="170" height="56" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="455.0" y="343.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Swapped out</text>
+<text x="455.0" y="360.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">on disk</text>
+<rect x="660" y="320" width="210" height="56" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="765.0" y="343.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Waiting queues</text>
+<text x="765.0" y="360.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">disk, network, keyboard</text>
+<rect x="205" y="80" width="150" height="76" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="215" y="105.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Long-term</text>
+<text x="215" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">admits jobs</text>
+<text x="215" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">seconds to minutes</text>
+<rect x="548" y="78" width="170" height="46" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="633.0" y="96.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Short-term</text>
+<text x="633.0" y="113.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">every few ms</text>
+<rect x="200" y="285" width="155" height="76" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="210" y="310.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Medium-term</text>
+<text x="210" y="327.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">swaps in and out</text>
+<text x="210" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">when RAM is short</text>
+<polyline points="193.0,202.0 367.0,202.0" fill="none" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arrg)"/>
+<polyline points="543.0,202.0 737.0,202.0" fill="none" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arrg)"/>
+<polyline points="455.0,237.0 455.0,317.0" fill="none" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="795.4,237.0 773.5,317.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="769.9" y="267.0" width="29.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="784.4520547945206" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">I/O</text>
+<polyline points="699.4,317.0 600.0,270.0 529.6,237.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="619.1" y="283.5" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="649.7115384615385" y="298.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">I/O done</text>
+<text x="770" y="139" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">time slice over</text>
+<text x="500" y="410" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Desktop systems have no long-term scheduler: every program you start is admitted at once.</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
