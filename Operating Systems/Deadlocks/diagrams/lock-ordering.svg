@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Lock ordering: the most practical way to prevent deadlock</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Rule: number all locks, and always take the lower number first.</text>
+<rect x="30" y="75" width="460" height="220" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">No rule</text>
+<rect x="510" y="75" width="460" height="220" rx="6" fill="#F7F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6D28D9" text-anchor="start">Always the lower account number first</text>
+<rect x="45" y="110" width="205" height="100" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="55" y="146.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">transfer(A → B)</text>
+<text x="55" y="164.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">lock(A)</text>
+<text x="55" y="182.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">lock(B)</text>
+<rect x="270" y="110" width="205" height="100" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="280" y="146.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">transfer(B → A)</text>
+<text x="280" y="164.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">lock(B)</text>
+<text x="280" y="182.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">lock(A)</text>
+<rect x="45" y="228" width="430" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="260.0" y="257.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">T1 holds A and wants B. T2 holds B and wants A: deadlock.</text>
+<rect x="525" y="110" width="205" height="100" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="535" y="146.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">transfer(A → B)</text>
+<text x="535" y="164.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">lock(A)</text>
+<text x="535" y="182.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">lock(B)</text>
+<rect x="750" y="110" width="205" height="100" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="760" y="146.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">transfer(B → A)</text>
+<text x="760" y="164.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">lock(A)   ← changed</text>
+<text x="760" y="182.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">lock(B)</text>
+<rect x="525" y="228" width="430" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="740.0" y="257.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">T2 waits for A before it holds anything. No circle is possible.</text>
+<text x="500" y="326" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Why it works: in a circle, somebody must hold a high number and wait for a low one. The rule forbids exactly that.</text>
+<text x="500" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Example: account A has number 101 and account B has number 205, so A is always locked first.</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
