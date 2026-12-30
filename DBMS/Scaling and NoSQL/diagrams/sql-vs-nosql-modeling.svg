@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Model the data or the query?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Page to be shown: order 1 with customer and products.</text>
+<rect x="25" y="75" width="465" height="315" rx="6" fill="#F3F7FF" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="start">SQL: describe the world, then ask</text>
+<rect x="510" y="75" width="465" height="315" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">Document: store what the page needs</text>
+<polyline points="298.0,150.0 222.0,150.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="385.0,233.0 385.0,184.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="298.0,266.0 222.0,266.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="50" y="120" width="170" height="62" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="135.0" y="146.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">customers</text>
+<text x="135.0" y="164.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">id, name, city</text>
+<rect x="300" y="120" width="170" height="62" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="385.0" y="146.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">orders</text>
+<text x="385.0" y="164.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">id, customer_id</text>
+<rect x="50" y="235" width="170" height="62" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="135.0" y="261.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">products</text>
+<text x="135.0" y="279.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">id, name, price</text>
+<rect x="300" y="235" width="170" height="62" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="385.0" y="261.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">lines</text>
+<text x="385.0" y="279.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">order_id, product_id, qty</text>
+<rect x="560" y="112" width="365" height="190" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="570" y="160.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">{ "_id": 1,</text>
+<text x="570" y="177.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  "customer": { "name": "Asha",</text>
+<text x="570" y="194.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">                "city": "Pune" },</text>
+<text x="570" y="211.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  "items": [</text>
+<text x="570" y="228.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">    { "product": "Pen", "price": 10, "qty": 2 },</text>
+<text x="570" y="245.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">    { "product": "Book", "price": 200, "qty": 1 }</text>
+<text x="570" y="262.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  ] }</text>
+<text x="257" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">4 tables, 3 joins</text>
+<text x="257" y="365" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">new questions: just a new query ✓</text>
+<text x="742" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">1 access, no join</text>
+<text x="742" y="365" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle">new questions: perhaps a new structure</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
