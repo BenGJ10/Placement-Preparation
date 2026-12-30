@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Aging: waiting makes a process more important</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every 5 seconds of waiting raise the priority of the low-priority process by one step.</text>
+<circle cx="610" cy="120" r="7" fill="#FFFFFF" stroke="#16A34A" stroke-width="3"/>
+<polyline points="90.0,90.0 90.0,330.0 730.0,330.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="90.0,120.0 720.0,120.0" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="90.0,288.0 155.0,288.0 155.0,267.0 220.0,267.0 220.0,246.0 285.0,246.0 285.0,225.0 350.0,225.0 350.0,204.0 415.0,204.0 415.0,183.0 480.0,183.0 480.0,162.0 545.0,162.0 545.0,141.0 610.0,141.0 610.0,120.0 611.0,120.0" fill="none" stroke="#EA580C" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="90.0,288.0 720.0,288.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="760" y="110" width="215" height="170" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="770" y="139.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Afterwards</text>
+<text x="770" y="156.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Its priority falls back to</text>
+<text x="770" y="173.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">the original value.</text>
+<text x="770" y="190.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve"></text>
+<text x="770" y="207.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Linux reaches the same goal</text>
+<text x="770" y="224.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">differently: it always runs</text>
+<text x="770" y="241.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">the task that has received</text>
+<text x="770" y="258.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">too little CPU time.</text>
+<text x="80" y="84" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">priority</text>
+<text x="730" y="362" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">seconds of waiting</text>
+<text x="100" y="112" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start">the stream of high-priority processes</text>
+<text x="530" y="304" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">without aging: waits forever</text>
+<text x="90" y="346" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="220" y="346" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">10</text>
+<text x="350" y="346" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">20</text>
+<text x="480" y="346" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">30</text>
+<text x="610" y="346" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">40</text>
+<text x="622" y="142" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="start">gets the CPU</text>
+<text x="240" y="191.4" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">with aging: +1 every 5 s</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
