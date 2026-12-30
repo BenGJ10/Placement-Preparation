@@ -1,163 +1,249 @@
 # Properties of Binary Trees
 
-A **binary tree** is a tree in which each node has at most two children: left and right.
-
-This topic is very important in placements because many problems rely on binary tree structural properties and formulas.
+> **TL;DR:** Level *l* has at most **2ˡ** nodes, and a tree of height *h* (in edges) at most **2ʰ⁺¹ − 1**. So n nodes need at least a height of **⌊log₂ n⌋**. In every binary tree: **leaves = nodes with two children + 1**. Remember four shapes: full, complete, perfect, degenerate. These formulas are a favourite in online tests.
 
 ---
 
-## Core Definitions
+## 1. How Many Nodes Fit In?
 
-* **Root**: top node
-* **Leaf**: node with no children
-* **Internal node**: node with at least one child
-* **Height of tree**: longest path from root to leaf
-* **Level**: nodes at same distance from root
+Every level can have twice as many nodes as the one above:
 
----
+![Each level doubles the number of nodes](diagrams/tree-levels.svg)
 
-## Fundamental Properties
+<sub>Editable source: [`tree-levels.drawio`](diagrams/tree-levels.drawio)</sub>
 
-## 1) Maximum nodes at level `l`
+| Level l | At most 2ˡ | Altogether 2ˡ⁺¹ − 1 |
+|:-:|--:|--:|
+| 0 | 1 | 1 |
+| 1 | 2 | 3 |
+| 2 | 4 | 7 |
+| 3 | 8 | 15 |
+| 10 | 1,024 | 2,047 |
+| 20 | 1,048,576 | 2,097,151 |
 
-Maximum number of nodes at level `l` is:
+(Height and level counted in **edges**, the root has level 0.)
 
-`2^l` (if level starts from `0` at root)
+**The other way round:** n nodes need at least the height ⌊log₂ n⌋. A million elements fit into a tree with a height of 19. That's why search trees are fast: 20 steps instead of a million.
 
----
-
-## 2) Maximum nodes in binary tree of height `h`
-
-If height is counted in edges:
-
-`maxNodes = 2^(h+1) - 1`
-
-This is a **perfect binary tree**.
+**Interesting:** in a perfect tree, the last level alone contains more nodes than all the others together (8 compared with 7). More than half of the nodes are leaves. That's the reason why [building a heap is O(n)](../Sorting%20Algorithms/Heap%20Sort.md).
 
 ---
 
-## 3) Minimum height for `n` nodes
+## 2. Leaves and Nodes with Two Children
 
-Minimum possible height (best balanced case):
+> n₀ = n₂ + 1
 
-`h_min = ceil(log2(n + 1)) - 1`
+n₀ = leaves, n₂ = nodes with two children. This applies to **every** binary tree, no matter how crooked it is.
 
----
+**Proof:** count the edges twice. Every node except the root has an edge upwards: n₀ + n₁ + n₂ − 1. Counted from above, each node has as many edges downwards as it has children: n₁ + 2 · n₂. Both are equal, and it follows that n₀ = n₂ + 1.
 
-## 4) Edges relation
+**Consequence for full trees** (0 or 2 children): with i inner nodes, there are i + 1 leaves and altogether 2i + 1 nodes, i.e. always an **odd** number.
 
-For any tree with `n` nodes:
-
-`edges = n - 1`
-
-This always holds for binary trees too.
+**Example:** in a knockout tournament with 64 teams (leaves), 63 matches (inner nodes) are played.
 
 ---
 
-## 5) Leaves and internal nodes (strict/full binary tree)
+## 3. The Shapes
 
-In a strict (full) binary tree, every internal node has exactly 2 children.
+![Full, complete, perfect, balanced and degenerate](diagrams/tree-shapes.svg)
 
-If `I` = number of internal nodes, and `L` = number of leaves:
+<sub>Editable source: [`tree-shapes.drawio`](diagrams/tree-shapes.drawio)</sub>
 
-`L = I + 1`
+| Shape | Condition | Height |
+|---|---|---|
+| **Full** | Each node has 0 or 2 children | From ⌊log₂ n⌋ up to (n − 1)/2 |
+| **Complete** | All levels full, except possibly the last. This is filled **from the left** | ⌊log₂ n⌋ |
+| **Perfect** | All levels completely full | log₂(n + 1) − 1 |
+| **Balanced** | In every node, the heights of the two sides differ by at most 1 | O(log n) |
+| **Degenerate** | Each inner node has only one child | n − 1 |
 
----
-
-## Types of Binary Trees
-
-## 1) Full (Strict) Binary Tree
-
-Every node has either 0 or 2 children.
-
-## 2) Complete Binary Tree
-
-All levels are full except possibly last, and last level is filled from left to right.
-
-## 3) Perfect Binary Tree
-
-All internal nodes have 2 children and all leaves are at same level.
-
-## 4) Balanced Binary Tree
-
-Height is approximately `O(log n)`.
-
-## 5) Degenerate (Skewed) Binary Tree
-
-Every node has only one child, behaving like linked list.
+- Every perfect tree is complete, full and balanced.
+- A complete tree doesn't have to be full: the last inner node may have only a left child.
+- A degenerate tree is in reality a linked list.
 
 ---
 
-## Traversal Properties
-
-For a tree with `n` nodes:
-
-* Each DFS traversal visits exactly `n` nodes
-* Total traversal complexity is usually `O(n)`
-
-Important interpretation:
-
-* Inorder of BST gives sorted sequence
-* Postorder often helps when answer depends on children first
-* Preorder useful for tree construction/serialization
-
----
-
-## Height and Complexity Insights
-
-Let `h` be height:
-
-* Search in balanced BST: `O(log n)`
-* Search in skewed BST: `O(n)`
-
-So balancing directly affects performance.
-
----
-
-## Useful Code Snippets
-
-### Count nodes
+## 4. The Most Frequent Checks
 
 ```cpp
-int countNodes(TreeNode* root) {
-	if (!root) return 0;
-	return 1 + countNodes(root->left) + countNodes(root->right);
+struct TreeNode {
+    int val;
+    TreeNode *left, *right;
+    TreeNode(int v, TreeNode* l = nullptr, TreeNode* r = nullptr) : val(v), left(l), right(r) {}
+};
+
+bool isFull(TreeNode* n) {
+    if (!n) return true;
+    if (!n->left != !n->right) return false;                    // exactly one child
+    return isFull(n->left) && isFull(n->right);
+}
+
+bool isComplete(TreeNode* root) {                               // level by level
+    queue<TreeNode*> q;
+    q.push(root);
+    bool gap = false;
+    while (!q.empty()) {
+        TreeNode* n = q.front(); q.pop();
+        if (!n) { gap = true; continue; }
+        if (gap) return false;                                  // a node after a gap
+        q.push(n->left);
+        q.push(n->right);
+    }
+    return true;
 }
 ```
 
-### Height of binary tree
+### Balanced, in O(n)
+
+The obvious solution calls `height` in each node, and that is O(n²) in the worst case. It is better if one function returns **two** pieces of information: the height, or −1 for "not balanced":
 
 ```cpp
-int height(TreeNode* root) {
-	if (!root) return -1; // edge-based height
-	return 1 + max(height(root->left), height(root->right));
+int check(TreeNode* n) {
+    if (!n) return 0;
+    int l = check(n->left);
+    if (l == -1) return -1;                                     // stop early
+    int r = check(n->right);
+    if (r == -1 || abs(l - r) > 1) return -1;
+    return max(l, r) + 1;
+}
+bool isBalanced(TreeNode* root) { return check(root) != -1; }
+```
+
+This trick (return several things in one pass) appears again in [Problems on Binary Trees](Problems%20on%20Binary%20Trees.md).
+
+---
+
+## 5. Counting Nodes in a Complete Tree in Less Than O(n)
+
+Measure the height on the far left and on the far right. If they are equal, the subtree is **perfect**, and the formula gives the number at once. Otherwise, ask both children. At least one of them is always perfect:
+
+```cpp
+int countComplete(TreeNode* n) {
+    if (!n) return 0;
+    int l = 0, r = 0;
+    for (TreeNode* x = n; x; x = x->left)  l++;
+    for (TreeNode* x = n; x; x = x->right) r++;
+    if (l == r) return (1 << l) - 1;                            // perfect
+    return 1 + countComplete(n->left) + countComplete(n->right);
+}
+```
+
+O(log² n): log n levels with log n steps each.
+
+---
+
+## 6. How Many Different Trees Are There?
+
+With n nodes (only the shape counts), there are
+
+> Cₙ = (2n)! / ((n + 1)! · n!) → 1, 1, 2, 5, 14, 42, 132 …
+
+These are the **Catalan numbers**. Why? If i nodes are on the left, n − 1 − i are on the right. Added up over all i: Cₙ = Σ Cᵢ · Cₙ₋₁₋ᵢ.
+
+They are also the answer to: number of **binary search trees** with the keys 1..n, number of correct bracket expressions with n pairs, and number of ways to multiply n + 1 matrices.
+
+```cpp
+long long catalan(int n) {
+    vector<long long> c(n + 1, 0);
+    c[0] = 1;
+    for (int k = 1; k <= n; k++)
+        for (int left = 0; left < k; left++) c[k] += c[left] * c[k - 1 - left];
+    return c[n];
 }
 ```
 
 ---
 
-## Common Interview Mistakes
+## 7. Formula Sheet
 
-* Mixing level-numbering conventions (`0` vs `1` based)
+| Question | Answer (height in edges) |
+|---|---|
+| Maximum number of nodes at level l | 2ˡ |
+| Maximum number of nodes for height h | 2ʰ⁺¹ − 1 |
+| Minimum number of nodes for height h | h + 1 |
+| Minimum height for n nodes | ⌊log₂ n⌋ |
+| Edges | n − 1 |
+| `nullptr` pointers in the tree | n + 1 |
+| Leaves | Nodes with two children + 1 |
+| Different shapes with n nodes | Catalan number Cₙ |
 
-* Confusing full, complete, and perfect trees
+**Why n + 1 null pointers?** n nodes have 2n pointers, and n − 1 of them are used.
 
-* Writing formulas without defining height convention
+---
 
-* Assuming all binary trees are balanced
+## Common Mistakes
+
+| Mistake | Better |
+|---|---|
+| Mixing height in edges and in nodes | State which one you use. In nodes: 2ʰ − 1 |
+| Confusing complete and full | Complete: filled from the left. Full: 0 or 2 children |
+| Checking balance only at the root | It must hold in **every** node |
 
 ---
 
-## Quick Formula Sheet
+## Practice
 
-* Max nodes at level `l`: `2^l`
-
-* Max nodes for height `h`: `2^(h+1) - 1`
-
-* Min height for `n` nodes: `ceil(log2(n+1)) - 1`
-
-* Edges in any tree with `n` nodes: `n - 1`
-
-* In strict binary tree: `L = I + 1`
+| # | Problem | Difficulty |
+|--:|---|---|
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy |
+| 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy |
+| 96 | [Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/) | Medium |
+| 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | Medium |
+| 894 | [All Possible Full Binary Trees](https://leetcode.com/problems/all-possible-full-binary-trees/) | Medium |
+| 958 | [Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/) | Medium |
 
 ---
+
+## Key Takeaways
+
+- Each level doubles: 2ˡ nodes, 2ʰ⁺¹ − 1 in total.
+
+- Leaves = nodes with two children + 1.
+
+- Balanced means O(log n) height, degenerate means n − 1.
+
+- Balance check in O(n): return the height, or −1.
+
+---
+
+## Test yourself
+
+<details>
+<summary>1. How many nodes does a binary tree of height 4 (edges) have at most?</summary>
+
+2⁵ − 1 = 31.
+</details>
+
+<details>
+<summary>2. A binary tree has 10 nodes with two children. How many leaves are there?</summary>
+
+11.
+</details>
+
+<details>
+<summary>3. What is the difference between a full and a complete tree?</summary>
+
+Full: every node has 0 or 2 children. Complete: all levels are full, and the last is filled from the left.
+</details>
+
+<details>
+<summary>4. Why does a full tree always have an odd number of nodes?</summary>
+
+i inner nodes and i + 1 leaves make 2i + 1.
+</details>
+
+<details>
+<summary>5. How many binary search trees are there with the keys 1, 2, 3?</summary>
+
+Five, the third Catalan number.
+</details>
+
+<details>
+<summary>6. How do you check in O(n) whether a tree is balanced?</summary>
+
+One function returns the height, or −1 as soon as a subtree isn't balanced.
+</details>
+
+---
+
+[← Prev: Overview of Trees](Overview%20of%20Trees.md) · [Subject index](../README.md) · [Next: Tree Traversals (Recursive and Iterative) →](Tree%20Traversals%20%28Recursive%20and%20Iterative%29.md)

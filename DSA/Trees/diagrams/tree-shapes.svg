@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Five shapes</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Look at the gaps and at the number of children.</text>
+<rect x="15" y="75" width="188" height="230" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="25" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Full</text>
+<rect x="211" y="75" width="188" height="230" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="221" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Complete</text>
+<rect x="407" y="75" width="188" height="230" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="417" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Perfect</text>
+<rect x="603" y="75" width="188" height="230" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="613" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Balanced</text>
+<rect x="799" y="75" width="186" height="230" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="809" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Degenerate</text>
+<polyline points="101.2,140.4 74.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="116.8,140.4 143.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="147.9,200.2 136.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="157.1,200.2 169.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="297.2,140.4 270.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="312.8,140.4 339.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="256.9,200.2 245.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="266.1,200.2 278.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="343.9,200.2 332.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="493.2,140.4 466.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="508.8,140.4 535.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="452.9,200.2 441.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="462.1,200.2 474.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="539.9,200.2 528.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="549.1,200.2 561.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="689.2,140.4 662.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="704.8,140.4 731.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="658.1,200.2 670.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="745.1,200.2 757.0,232.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="847.6,135.6 861.3,154.8" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="877.6,177.6 891.3,196.8" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="907.6,219.6 921.3,238.8" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="109.0" cy="130.0" rx="13.0" ry="13.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="109.0" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="65.5" cy="188.0" rx="13.0" ry="13.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="65.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="152.5" cy="188.0" rx="13.0" ry="13.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="152.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="130.75" cy="246.0" rx="13.0" ry="13.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="130.75" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="174.25" cy="246.0" rx="13.0" ry="13.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="174.25" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="305.0" cy="130.0" rx="13.0" ry="13.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="305.0" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="261.5" cy="188.0" rx="13.0" ry="13.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="261.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="348.5" cy="188.0" rx="13.0" ry="13.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="348.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="239.75" cy="246.0" rx="13.0" ry="13.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="239.75" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="283.25" cy="246.0" rx="13.0" ry="13.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="283.25" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="326.75" cy="246.0" rx="13.0" ry="13.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="326.75" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="501.0" cy="130.0" rx="13.0" ry="13.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="501.0" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="457.5" cy="188.0" rx="13.0" ry="13.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="457.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="544.5" cy="188.0" rx="13.0" ry="13.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="544.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="435.75" cy="246.0" rx="13.0" ry="13.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="435.75" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="479.25" cy="246.0" rx="13.0" ry="13.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="479.25" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="522.75" cy="246.0" rx="13.0" ry="13.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="522.75" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="566.25" cy="246.0" rx="13.0" ry="13.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="566.25" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="697.0" cy="130.0" rx="13.0" ry="13.0" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="697.0" y="135.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="653.5" cy="188.0" rx="13.0" ry="13.0" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="653.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="740.5" cy="188.0" rx="13.0" ry="13.0" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="740.5" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="675.25" cy="246.0" rx="13.0" ry="13.0" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="675.25" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="762.25" cy="246.0" rx="13.0" ry="13.0" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="762.25" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="840.0" cy="125.0" rx="13.0" ry="13.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="840.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="870.0" cy="167.0" rx="13.0" ry="13.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="870.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="900.0" cy="209.0" rx="13.0" ry="13.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="900.0" y="214.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="930.0" cy="251.0" rx="13.0" ry="13.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="930.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<text x="109" y="288" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle">0 or 2 children</text>
+<text x="305" y="288" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle">filled from the left</text>
+<text x="501" y="288" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle">no gaps at all</text>
+<text x="697" y="288" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">heights differ by at most 1</text>
+<text x="892" y="288" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="middle">really a list</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
