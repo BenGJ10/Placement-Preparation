@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="449" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A process moves from queue to queue</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The queues are linked lists of PCBs. The state of a process is simply the queue it is in.</text>
+<polyline points="690.0,150.0 690.0,223.0 500.0,223.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="710.0,150.0 710.0,288.0 500.0,288.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="730.0,150.0 730.0,353.0 500.0,353.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="775.0,150.0 775.0,400.0 30.0,400.0 30.0,118.0 56.0,118.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="60" y="95" width="130" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="125.0" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Ready queue</text>
+<rect x="230" y="97" width="68" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="264.0" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="314" y="97" width="68" height="42" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="348.0" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P4</text>
+<rect x="398" y="97" width="68" height="42" rx="7" fill="#FCE7F3" stroke="#EC4899" stroke-width="1.4"/>
+<text x="432.0" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P5</text>
+<rect x="60" y="200" width="130" height="46" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="125.0" y="227.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Disk queue</text>
+<rect x="230" y="202" width="68" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="264.0" y="227.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="60" y="265" width="130" height="46" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="125.0" y="292.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Keyboard</text>
+<rect x="230" y="267" width="68" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="264.0" y="292.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P3</text>
+<rect x="60" y="330" width="130" height="46" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="125.0" y="357.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Child exits</text>
+<rect x="660" y="88" width="130" height="60" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="725.0" y="123.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">CPU</text>
+<rect x="860" y="95" width="110" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="915.0" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Terminated</text>
+<polyline points="193.0,118.0 227.0,118.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="301.0,118.0 311.0,118.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="385.0,118.0 395.0,118.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="193.0,223.0 227.0,223.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="193.0,288.0 227.0,288.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="469.0,118.0 657.0,118.0" fill="none" stroke="#16A34A" stroke-width="2.2" marker-end="url(#arrg)"/>
+<rect x="532.4" y="108.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="563.0" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">dispatch</text>
+<polyline points="793.0,118.0 857.0,118.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="807.2" y="108.0" width="35.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="825.0" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">exit</text>
+<text x="505" y="217" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9A3412" text-anchor="start">asks for disk I/O</text>
+<text x="505" y="282" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9A3412" text-anchor="start">waits for a key</text>
+<text x="505" y="347" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9A3412" text-anchor="start">wait() for a child</text>
+<text x="400" y="393" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">time slice over: back to the end of the ready queue</text>
+<text x="500" y="432" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">When the event happens, the kernel moves the PCB from its waiting queue back to the ready queue.</text>
+<text x="988" y="441" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
