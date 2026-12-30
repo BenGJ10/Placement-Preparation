@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">What goes with abstract and what doesn't</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Everything follows from one sentence: a child must be able to finish the class.</text>
+<rect x="25" y="75" width="465" height="230" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Allowed</text>
+<rect x="510" y="75" width="465" height="230" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Not allowed</text>
+<rect x="45" y="105" width="425" height="32" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="55" y="125.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">✓  Constructors (called by the children)</text>
+<rect x="45" y="143" width="425" height="32" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="55" y="163.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">✓  Fields and finished methods</text>
+<rect x="45" y="181" width="425" height="32" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="55" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">✓  static methods and constants</text>
+<rect x="45" y="219" width="425" height="32" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="55" y="239.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">✓  No abstract method at all</text>
+<rect x="45" y="257" width="425" height="32" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="55" y="277.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">✓  Shape s = new Circle(...)</text>
+<rect x="530" y="105" width="425" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="540" y="125.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">✕  new Shape(...):  the class is unfinished</text>
+<rect x="530" y="143" width="425" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="540" y="163.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">✕  abstract + final:  must be overridden and must not be</text>
+<rect x="530" y="181" width="425" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="540" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">✕  abstract + private:  the child doesn't see it</text>
+<rect x="530" y="219" width="425" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="540" y="239.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">✕  abstract + static:  belongs to no object</text>
+<rect x="530" y="257" width="425" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="540" y="277.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">✕  child without area():  unless it is abstract too</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
