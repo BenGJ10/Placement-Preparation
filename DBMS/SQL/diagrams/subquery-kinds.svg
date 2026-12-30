@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">What does a subquery return?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The result decides where you may use it.</text>
+<rect x="25" y="75" width="226" height="220" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">One value (scalar)</text>
+<rect x="267" y="75" width="226" height="220" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="277" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">One column (list)</text>
+<rect x="509" y="75" width="226" height="220" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="519" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">A table</text>
+<rect x="751" y="75" width="226" height="220" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="761" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Yes or no</text>
+<rect x="93.0" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="138.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">avg</text>
+<rect x="93.0" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="138.0" y="178.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">72500</text>
+<rect x="38" y="240" width="200" height="36" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="138.0" y="262.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">salary &gt; (…)</text>
+<rect x="335.0" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="380.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="335.0" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="380.0" y="178.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="335.0" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="380.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="280" y="240" width="200" height="36" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="380.0" y="262.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dept_id IN (…)</text>
+<rect x="542.0" y="125" width="70" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="577.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="612.0" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="657.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">avg</text>
+<rect x="542.0" y="157" width="70" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="577.0" y="178.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="612.0" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="657.0" y="178.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">100000</text>
+<rect x="542.0" y="189" width="70" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="577.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="612.0" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="657.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">60000</text>
+<rect x="522" y="240" width="200" height="36" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="622.0" y="262.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">FROM (…) AS t</text>
+<rect x="814" y="125" width="100" height="60" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="864.0" y="161.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">true</text>
+<rect x="764" y="240" width="200" height="36" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="864.0" y="262.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">WHERE EXISTS (…)</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
