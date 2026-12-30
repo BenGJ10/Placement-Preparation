@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">One parent, many abilities</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Solid line: extends (is a). Dashed line: implements (can do).</text>
+<polyline points="420.0,275.0 420.0,220.0 470.0,220.0 470.0,180.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/><polygon points="478.0,180.0 470.0,165.0 462.0,180.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="690.0,275.0 690.0,220.0 530.0,220.0 530.0,180.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/><polygon points="538.0,180.0 530.0,165.0 522.0,180.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="320.0,275.0 320.0,235.0 170.0,235.0 170.0,180.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polygon points="178.0,180.0 170.0,165.0 162.0,180.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="455.0,275.0 455.0,248.0 800.0,248.0 800.0,180.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polygon points="808.0,180.0 800.0,165.0 792.0,180.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="790.0,275.0 790.0,258.0 865.0,258.0 865.0,180.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polygon points="873.0,180.0 865.0,165.0 857.0,180.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="60" y="90" width="220" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="170.0" y="108.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Flyer</text>
+<text x="170.0" y="126.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">«interface»</text>
+<rect x="60" y="136" width="220" height="29" rx="7" fill="#FFFFFF" stroke="#F97316" stroke-width="1.4"/>
+<text x="70" y="154.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ move()</text>
+<rect x="390" y="90" width="220" height="46" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="500.0" y="108.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Animal</text>
+<text x="500.0" y="126.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">«abstract»</text>
+<rect x="390" y="136" width="220" height="29" rx="7" fill="#FFFFFF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="400" y="154.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ name()  {abstract}</text>
+<rect x="720" y="90" width="220" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="830.0" y="108.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Swimmer</text>
+<text x="830.0" y="126.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">«interface»</text>
+<rect x="720" y="136" width="220" height="29" rx="7" fill="#FFFFFF" stroke="#F97316" stroke-width="1.4"/>
+<text x="730" y="154.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ dive()</text>
+<rect x="290" y="275" width="200" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="390.0" y="295.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Duck</text>
+<rect x="290" y="307" width="200" height="29" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="300" y="325.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ name()</text>
+<rect x="640" y="275" width="200" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="740.0" y="295.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Penguin</text>
+<rect x="640" y="307" width="200" height="29" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="650" y="325.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ name()</text>
+<text x="500" y="360" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">The penguin has no line to Flyer, so nobody can ask it to fly.</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

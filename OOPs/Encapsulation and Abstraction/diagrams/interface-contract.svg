@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">An interface is like a wall socket</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Both sides know only the standard. New devices fit without changing the socket.</text>
+<polyline points="230.0,190.0 385.0,190.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polyline points="374.0,196.0 385.0,190.0 374.0,184.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="760.0,113.0 690.0,113.0 690.0,190.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="760.0,203.0 690.0,203.0 690.0,190.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="760.0,293.0 690.0,293.0 690.0,190.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="690.0,190.0 630.0,190.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polygon points="630.0,182.0 615.0,190.0 630.0,198.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="30" y="160" width="200" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="130.0" y="180.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Player</text>
+<rect x="30" y="192" width="200" height="29" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="40" y="210.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ start(Playable p)</text>
+<rect x="385" y="145" width="230" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="500.0" y="163.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Playable</text>
+<text x="500.0" y="181.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">«interface»</text>
+<rect x="385" y="191" width="230" height="46" rx="7" fill="#FFFFFF" stroke="#F97316" stroke-width="1.4"/>
+<text x="395" y="209.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ play()</text>
+<text x="395" y="226.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ seconds() : int</text>
+<rect x="760" y="80" width="210" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="865.0" y="100.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Song</text>
+<rect x="760" y="112" width="210" height="46" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="770" y="130.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ play()</text>
+<text x="770" y="147.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ seconds()</text>
+<rect x="760" y="170" width="210" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="865.0" y="190.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Podcast</text>
+<rect x="760" y="202" width="210" height="46" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="770" y="220.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ play()</text>
+<text x="770" y="237.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ seconds()</text>
+<rect x="760" y="260" width="210" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="865.0" y="280.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">RadioStation</text>
+<rect x="760" y="292" width="210" height="46" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="770" y="310.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ play()</text>
+<text x="770" y="327.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ seconds()</text>
+<text x="307" y="180" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">uses</text>
+<text x="655" y="180" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">implements</text>
+<text x="865" y="366" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#854D0E" text-anchor="middle">added next year</text>
+<text x="130" y="255" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">doesn't know a single</text><text x="130" y="270" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">class on the right</text>
+<text x="500" y="280" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">The contract:</text><text x="500" y="295" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">who signs it must keep it</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
