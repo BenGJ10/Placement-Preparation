@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">What does a database administrator do?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Six tasks around one goal: the data is available, correct and safe.</text>
+<rect x="40" y="85" width="290" height="92" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="185.0" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Install and update</text>
+<text x="185.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">versions, settings,</text>
+<text x="185.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">security patches</text>
+<rect x="355" y="85" width="290" height="92" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="500.0" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Users and rights</text>
+<text x="500.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">only what is needed</text>
+<text x="500.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">(least privilege)</text>
+<rect x="670" y="85" width="290" height="92" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="815.0" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Backup and restore</text>
+<text x="815.0" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">and testing the</text>
+<text x="815.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">restore regularly</text>
+<rect x="40" y="195" width="290" height="92" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="185.0" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Performance</text>
+<text x="185.0" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">slow queries,</text>
+<text x="185.0" y="265.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">indexes</text>
+<rect x="355" y="195" width="290" height="92" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="500.0" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Integrity</text>
+<text x="500.0" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">constraints together</text>
+<text x="500.0" y="265.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">with developers</text>
+<rect x="670" y="195" width="290" height="92" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="815.0" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Capacity</text>
+<text x="815.0" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">disk space, growth,</text>
+<text x="815.0" y="265.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">documentation</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
