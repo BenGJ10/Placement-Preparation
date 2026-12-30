@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Response, waiting and turnaround time of one process</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">P arrives at 2 and needs 5 ms of CPU time. It gets the CPU in two pieces.</text>
+<polyline points="184.0,90.0 184.0,160.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="184.0,200.0 308.0,200.0" fill="none" stroke="#2563EB" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="184.0,235.0 804.0,235.0" fill="none" stroke="#16A34A" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="184.0,275.0 308.0,275.0" fill="none" stroke="#EA580C" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="494.0,275.0 680.0,275.0" fill="none" stroke="#EA580C" stroke-width="4" stroke-linejoin="round"/>
+<rect x="60" y="110" width="248" height="46" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="184.0" y="137.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">other processes</text>
+<rect x="308" y="110" width="186" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="401.0" y="137.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P</text>
+<rect x="494" y="110" width="186" height="46" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="587.0" y="137.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">other</text>
+<rect x="680" y="110" width="124" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="742.0" y="137.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P</text>
+<text x="60" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="184" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">2</text>
+<text x="308" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">4</text>
+<text x="494" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">7</text>
+<text x="680" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">10</text>
+<text x="804" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">12</text>
+<text x="184" y="84" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">arrives</text>
+<text x="804" y="100" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">completes</text>
+<text x="316" y="204" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="start">Response time = 4 − 2 = 2</text>
+<text x="494" y="227" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#16A34A" text-anchor="middle">Turnaround time = 12 − 2 = 10</text>
+<text x="401.0" y="279" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle">Waiting time = 2 + 3 = 5</text>
+<text x="500" y="318" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Check: waiting time = turnaround time − CPU burst = 10 − 5 = 5</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
