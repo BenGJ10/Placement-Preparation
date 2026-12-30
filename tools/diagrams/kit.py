@@ -107,3 +107,23 @@ def proc(n, **kw):
 
 def state(d, id, x, y, label, kind="app", w=120, h=48):
     d.box(id, x, y, w, h, label, **layer(kind, size=13))
+
+
+# ---------------------------------------------------------------- object-oriented programming
+_UML = {"class": ("#DBEAFE", "#3B82F6", "#1E3A8A"), "sub": ("#DCFCE7", "#22C55E", "#14532D"), "abstract": ("#F3E8FF", "#A855F7", "#581C87"),
+        "interface": ("#FFEDD5", "#F97316", "#7C2D12"), "object": ("#FEF9C3", "#EAB308", "#713F12"), "grey": ("#F1F5F9", "#94A3B8", "#334155")}
+
+
+def uml(d, id, x, y, w, name, fields=(), methods=(), kind="class", tag=None, size=12):
+    """A UML class box: name, fields, methods. tag = text above the name, e.g. "interface". Returns its height."""
+    fill, stroke, color = _UML[kind]
+    tag = tag if tag is not None else {"interface": "«interface»", "abstract": "«abstract»"}.get(kind)
+    top = 46 if tag else 32
+    d.box(id, x, y, w, top, f"{name}\n{tag}" if tag else name, fill=fill, stroke=stroke, color=color, header=True, size=size + 1)
+    h = top
+    for part, rows in (("f", fields), ("m", methods)):
+        if rows:
+            ph = len(rows) * (size + 5) + 12
+            d.box(id + part, x, y + h, w, ph, "\n".join(rows), fill="#FFFFFF", stroke=stroke, color="#1E293B", mono=True, align="left", size=size)
+            h += ph
+    return h

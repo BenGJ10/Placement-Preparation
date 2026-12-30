@@ -143,6 +143,24 @@ def _clip(ox, oy, l, t, r, b, icon_bottom, tx, ty, pad=6):
 
 WATERMARK = "bengj"
 
+# UML line ends -> draw.io arrow style
+UML_HEADS = {"inherit": "block;endFill=0;endSize=14", "aggregate": "diamondThin;endFill=0;endSize=20",
+             "compose": "diamondThin;endFill=1;endSize=20", "uses": "open;endFill=0;endSize=10"}
+
+
+def _uml_head(a, b, kind, color, width):
+    """Returns (where the line must stop, the SVG of the head) for a UML line end at b coming from a."""
+    n = math.dist(a, b)
+    ux, uy = (b[0] - a[0]) / n, (b[1] - a[1]) / n
+    at = lambda back, side: (b[0] - ux * back - uy * side, b[1] - uy * back + ux * side)
+    shape = {"inherit": [at(15, 8), b, at(15, -8)], "uses": [at(11, 6), b, at(11, -6)]}.get(kind, [b, at(11, 6), at(22, 0), at(11, -6)])
+    pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in shape)
+    if kind == "uses":
+        return b, f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="{width}"/>'
+    return at(15 if kind == "inherit" else 22, 0), (f'<polygon points="{pts}" fill="{color if kind == "compose" else "#FFFFFF"}" '
+                                                     f'stroke="{color}" stroke-width="{width}" stroke-linejoin="round"/>')
+
+
 class Diagram:
     def __init__(self, name, title, width, height, subtitle=None):
         self.name, self.title, self.w, self.h, self.subtitle = name, title, width, height, subtitle
@@ -169,9 +187,9 @@ class Diagram:
     def ring(self, cx, cy, r, stroke="#94A3B8", dashed=True, width=2, fill="none"):
         self.rings.append(dict(cx=cx, cy=cy, r=r, stroke=stroke, dashed=dashed, width=width, fill=fill))
 
-    def line(self, points, color="#545B64", width=1.6, dashed=False, arrow=False):
-        """A freeform polyline (waves, charts, axes, bus cables)."""
-        self.lines.append(dict(points=list(points), color=color, width=width, dashed=dashed, arrow=arrow))
+    def line(self, points, color="#545B64", width=1.6, dashed=False, arrow=False, head=None):
+        """A freeform polyline (waves, charts, axes, bus cables). head: a UML end, one of UML_HEADS."""
+        self.lines.append(dict(points=list(points), color=color, width=width, dashed=dashed, arrow=arrow, head=head))
 
     def note(self, x, y, text, size=12, color="#545B64", weight="normal", anchor="start"):
         self.notes.append(dict(x=x, y=y, text=text, size=size, color=color, weight=weight, anchor=anchor))
@@ -233,9 +251,12 @@ class Diagram:
         for l in self.lines:
             dash = ' stroke-dasharray="6 4"' if l["dashed"] else ""
             end = ' marker-end="url(#arrg)"' if l["arrow"] else ""
-            pl = " ".join(f"{x:.1f},{y:.1f}" for x, y in l["points"])
+            pts, tip = list(l["points"]), ""
+            if l["head"]:
+                pts[-1], tip = _uml_head(pts[-2], pts[-1], l["head"], l["color"], l["width"])
+            pl = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
             p.append(f'<polyline points="{pl}" fill="none" stroke="{l["color"]}" stroke-width="{l["width"]}" '
-                     f'stroke-linejoin="round"{dash}{end}/>')
+                     f'stroke-linejoin="round"{dash}{end}/>{tip}')
         for bid, b in self.boxes.items():
             dash = ' stroke-dasharray="6 4"' if b["dashed"] else ""
             p.append(f'<rect x="{b["x"]}" y="{b["y"]}" width="{b["w"]}" height="{b["h"]}" rx="7" fill="{b["fill"]}" '
@@ -339,7 +360,7 @@ class Diagram:
                             + "</Array>" if e["points"] else "") + '</mxGeometry></mxCell>')
         for i, l in enumerate(self.lines):
             (x1, y1), *mid, (x2, y2) = l["points"]
-            style = (f"endArrow={'classic' if l['arrow'] else 'none'};html=1;rounded=0;strokeColor={l['color']};"
+            style = (f"endArrow={UML_HEADS[l['head']] if l['head'] else 'classic' if l['arrow'] else 'none'};html=1;rounded=0;strokeColor={l['color']};"
                      f"strokeWidth={l['width']};" + ("dashed=1;" if l["dashed"] else ""))
             cells.append(f'<mxCell id="l{i}" value="" style="{style}" edge="1" parent="1"><mxGeometry relative="1" as="geometry">'
                          f'<mxPoint x="{x1:.1f}" y="{y1:.1f}" as="sourcePoint"/><mxPoint x="{x2:.1f}" y="{y2:.1f}" as="targetPoint"/>'
