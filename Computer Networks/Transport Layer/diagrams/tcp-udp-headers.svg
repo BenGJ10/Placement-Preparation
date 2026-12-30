@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">UDP header (8 bytes) vs TCP header (20 bytes or more)</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each row is 32 bits. The extra TCP fields are what pay for reliability.</text>
+<rect x="30" y="102" width="200.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="130.0" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Source port</text>
+<rect x="230.0" y="102" width="200.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="330.0" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Destination port</text>
+<rect x="30" y="136" width="200.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="130.0" y="157.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Length</text>
+<rect x="230.0" y="136" width="200.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="330.0" y="157.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Checksum</text>
+<rect x="500" y="102" width="235.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="617.5" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Source port</text>
+<rect x="735.0" y="102" width="235.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="852.5" y="123.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Destination port</text>
+<rect x="500" y="136" width="470.0" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="735.0" y="157.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Sequence number</text>
+<rect x="500" y="170" width="470.0" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="735.0" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Acknowledgement number</text>
+<rect x="500" y="204" width="58.75" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="529.375" y="225.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Offset</text>
+<rect x="558.75" y="204" width="58.75" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="588.125" y="225.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Reserved</text>
+<rect x="617.5" y="204" width="117.5" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="676.25" y="225.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Flags</text>
+<rect x="735.0" y="204" width="235.0" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="852.5" y="225.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Window size</text>
+<rect x="500" y="238" width="235.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="617.5" y="259.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Checksum</text>
+<rect x="735.0" y="238" width="235.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="852.5" y="259.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Urgent pointer</text>
+<rect x="500" y="272" width="470.0" height="34" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="735.0" y="293.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Options (0 to 40 bytes): MSS, window scale, SACK…</text>
+<rect x="30" y="190" width="400" height="116" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="209.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Shared by both</text>
+<text x="40" y="226.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Ports: which program sent it, which one receives it</text>
+<text x="40" y="243.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Checksum: was it damaged on the way?</text>
+<text x="40" y="260.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"></text>
+<text x="40" y="277.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">UDP adds nothing else, so there is little overhead</text>
+<text x="40" y="294.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">and nothing to set up.</text>
+<rect x="30" y="322" width="940" height="70" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="40" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">What TCP adds (green)</text>
+<text x="40" y="361.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Sequence and acknowledgement numbers: ordering, loss detection, retransmission   ·   Window size: flow control</text>
+<text x="40" y="378.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Flags: SYN opens, FIN closes, ACK confirms, RST aborts, PSH delivers now, URG marks urgent data</text>
+<text x="230" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">UDP</text>
+<text x="735" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">TCP</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
