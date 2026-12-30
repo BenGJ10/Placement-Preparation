@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="359" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Why synchronization is needed</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Two threads, one bank account. Both are correct on their own. Together they lose money.</text>
+<rect x="40" y="130" width="200" height="90" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="140.0" y="162.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Thread A</text>
+<text x="140.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">withdraws 100</text>
+<text x="140.0" y="196.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">balance = balance − 100</text>
+<rect x="760" y="130" width="200" height="90" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="860.0" y="162.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Thread B</text>
+<text x="860.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">withdraws 200</text>
+<text x="860.0" y="196.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">balance = balance − 200</text>
+<rect x="400" y="130" width="200" height="90" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="500.0" y="170.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Shared memory</text>
+<text x="500.0" y="190.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">balance = 1000</text>
+<rect x="40" y="255" width="450" height="76" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="50" y="280.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Without synchronization</text>
+<text x="50" y="297.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Both read 1000. The last one to write wins: 900 or 800.</text>
+<text x="50" y="314.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">The correct result is 700, and it comes out only sometimes.</text>
+<rect x="510" y="255" width="450" height="76" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="520" y="280.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">With synchronization</text>
+<text x="520" y="297.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">B waits until A has finished reading and writing.</text>
+<text x="520" y="314.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The result is always 700.</text>
+<polyline points="243.0,175.0 397.0,175.0" fill="none" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="276.6" y="165.0" width="86.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="320.0" y="180.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">read + write</text>
+<polyline points="757.0,175.0 603.0,175.0" fill="none" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="636.6" y="165.0" width="86.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="680.0" y="180.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">read + write</text>
+<text x="988" y="351" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
