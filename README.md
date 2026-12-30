@@ -7,7 +7,7 @@
 <br/>
 
 ![Subjects](https://img.shields.io/badge/subjects-6-4F46E5?style=flat-square)
-![Lessons](https://img.shields.io/badge/lessons-240+-0EA5E9?style=flat-square)
+![Lessons](https://img.shields.io/badge/lessons-250+-0EA5E9?style=flat-square)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-F59E0B?style=flat-square)
 
 **[Roadmap](#roadmap)** &nbsp;·&nbsp;
@@ -66,13 +66,13 @@ Topic-by-topic checklists: **[DBMS](DBMS/DBMS%20Roadmap.md)** · **[Operating Sy
 | No | Subject | What you'll learn | Lessons | Status |
 |:-:|---|---|:-:|:-:|
 | 1 | **[Object-Oriented Programming](OOPs/README.md)** | In Java: the four pillars, abstract classes and interfaces, inheritance, overriding, object relationships, SOLID, design patterns, low-level design | 36 | ✅ |
-| 2 | **[Data Structures and Algorithms](DSA/README.md)** | Array patterns, linked lists, searching, sorting, recursion, trees, graphs, dynamic programming | 43 | 🔄 |
+| 2 | **[Data Structures and Algorithms](DSA/README.md)** | In C++: complexity, STL, array patterns, hashing, searching, sorting, recursion, linked lists, stacks, trees, heaps, greedy, graphs, dynamic programming | 64 | ✅ |
 | 3 | **[Database Management Systems](DBMS/README.md)** | ER model, keys, SQL from joins to window functions, normalization, ACID, locking, MVCC, indexes, query plans, NoSQL | 64 | ✅ |
 | 4 | **[Operating Systems](Operating%20Systems/README.md)** | Processes, threads, scheduling, synchronization, deadlocks, paging, virtual memory, file systems, disk scheduling | 57 | ✅ |
 | 5 | **[Computer Networks](Computer%20Networks/README.md)** | OSI and TCP/IP, framing and error control, addressing, subnetting, routing, NAT, TCP and UDP, DNS, HTTP/HTTPS, email, SSH | 34 | ✅ |
 | 6 | **[System Design](https://github.com/BenGJ10/System-Design-Principles)** | Scalability, databases, caching, messaging, reliability, case studies | 50 | [**↗**](https://github.com/BenGJ10/System-Design-Principles) |
 
-✅ Updated: new diagrams, a TL;DR and self-test questions in every lesson &nbsp;·&nbsp; 🔄 Ready to read, update in progress
+✅ Updated: new diagrams, a TL;DR and self-test questions in every lesson
 
 ---
 
