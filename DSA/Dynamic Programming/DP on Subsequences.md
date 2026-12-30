@@ -1,403 +1,294 @@
-# DP on Subsequences
+# DP on Subsequences (Knapsack)
 
-DP on Subsequences is one of the most important Dynamic Programming categories.
-
-It deals with problems where:
-
-* we make a decision at each index
-* we either **pick** or **do not pick** an element
-* order of elements is preserved
-* elements do not need to be contiguous
-
-This is different from subarrays (which are contiguous).
+> **TL;DR:** For each element, there are two choices: **take it or leave it**. The state is (which element, how much is left). From **0/1 knapsack** follow subset sum, equal partition, target sum and many more: they are all the same problem in disguise. If each item can be used several times, it's the **unbounded** knapsack, and in the code, only the direction of the inner loop changes.
 
 ---
 
-## What is a Subsequence?
+## 1. Subsequence, Subarray, Subset
 
-Given array:
+| | Contiguous | Order kept | Number for n elements |
+|---|:-:|:-:|---|
+| Subarray | ✓ | ✓ | n(n + 1)/2 |
+| Subsequence | ✗ | ✓ | 2ⁿ |
+| Subset | ✗ | Doesn't matter | 2ⁿ |
 
-```
-[3, 1, 2]
-```
-
-Subsequences include:
-
-```
-[]
-[3]
-[1]
-[2]
-[3,1]
-[3,2]
-[1,2]
-[3,1,2]
-```
-
-Subsequence preserves order but skips allowed.
+For subarrays, there are [sliding window](../Arrays/Sliding%20Window%20Patterns.md) and [prefix sums](../Arrays/Prefix%20Sum%20Patterns.md). For subsequences, "take or leave".
 
 ---
 
-## When to Recognize DP on Subsequences
+## 2. 0/1 Knapsack
 
-Look for:
+*A bag can carry 5 kg. Each item exists once. Maximum value?*
 
-* subset problems
-* knapsack-type problems
-* partition problems
-* count number of ways
-* target sum
-* LCS-style problems
-* include/exclude logic
+| Item | Weight | Value |
+|---|--:|--:|
+| Book | 1 | 15 |
+| Camera | 3 | 50 |
+| Laptop | 4 | 60 |
 
-If brute force is:
+`dp[i][w]` = maximum value with the first i items and capacity w:
 
-```
-for each element → pick or not pick
-```
+> dp[i][w] = max( dp[i − 1][w], dp[i − 1][w − weight] + value )
 
-Then DP on subsequences is likely.
+![Take or leave: each cell compares two values from the row above](diagrams/knapsack-table.svg)
 
----
-
-## Core Pattern: Pick / Not Pick
-
-At index `i`, you have two choices:
-
-1. Not pick element `i`
-2. Pick element `i` (if allowed)
-
-Recurrence often looks like:
-
-```
-f(i, target) =
-    f(i-1, target)              // not pick
-    +
-    f(i-1, target - arr[i])     // pick
-```
-
-This is the backbone of subsequence DP.
-
----
-
-## 1. Subset Sum (Classic Foundation Problem)
-
-### Problem
-
-Given array and target sum, determine if a subset sums to target.
-
----
-
-### Recursive Relation
-
-```
-f(i, target) =
-    f(i-1, target)
-    OR
-    f(i-1, target - arr[i])
-```
-
-Base cases:
-
-* if target == 0 → true
-* if i == 0 → arr[0] == target
-
----
-
-### Memoization (Top-Down)
+<sub>Editable source: [`knapsack-table.drawio`](diagrams/knapsack-table.drawio)</sub>
 
 ```cpp
-bool f(int i, int target, vector<int>& arr, vector<vector<int>>& dp) {
-    if (target == 0) return true;
-    if (i == 0) return arr[0] == target;
-
-    if (dp[i][target] != -1)
-        return dp[i][target];
-
-    bool notPick = f(i - 1, target, arr, dp);
-
-    bool pick = false;
-    if (arr[i] <= target)
-        pick = f(i - 1, target - arr[i], arr, dp);
-
-    return dp[i][target] = pick || notPick;
-}
-```
-
----
-
-### Tabulation
-
-```cpp
-bool subsetSum(vector<int>& arr, int target) {
-    int n = arr.size();
-    vector<vector<bool>> dp(n, vector<bool>(target + 1, false));
-
-    for (int i = 0; i < n; i++)
-        dp[i][0] = true;
-
-    if (arr[0] <= target)
-        dp[0][arr[0]] = true;
-
-    for (int i = 1; i < n; i++) {
-        for (int t = 1; t <= target; t++) {
-            bool notPick = dp[i - 1][t];
-            bool pick = false;
-            if (arr[i] <= t)
-                pick = dp[i - 1][t - arr[i]];
-
-            dp[i][t] = pick || notPick;
+int knapsack(const vector<int>& weight, const vector<int>& value, int capacity) {
+    int n = weight.size();
+    vector<vector<int>> dp(n + 1, vector<int>(capacity + 1, 0));
+    for (int i = 1; i <= n; i++)
+        for (int w = 0; w <= capacity; w++) {
+            dp[i][w] = dp[i - 1][w];                                    // leave
+            if (weight[i - 1] <= w)                                     // take
+                dp[i][w] = max(dp[i][w], dp[i - 1][w - weight[i - 1]] + value[i - 1]);
         }
-    }
-
-    return dp[n - 1][target];
+    return dp[n][capacity];
+}
+int knapsackOneRow(const vector<int>& weight, const vector<int>& value, int capacity) {
+    vector<int> dp(capacity + 1, 0);
+    for (int i = 0; i < weight.size(); i++)
+        for (int w = capacity; w >= weight[i]; w--)                     // backwards: once each
+            dp[w] = max(dp[w], dp[w - weight[i]] + value[i]);
+    return dp[capacity];
 }
 ```
 
+```cpp
+vector<int> weight = {1, 3, 4}, value = {15, 50, 60};
+cout << knapsack(weight, value, 5) << " " << knapsackOneRow(weight, value, 5) << "\n";
+```
+
+```text
+75 75
+```
+
+(Book + laptop = 75 beats book + camera = 65.)
+
+**O(n · W) is pseudo-polynomial.** It depends on the *value* of W and not on the length of the input. With W = 10⁹, it's unusable. The problem is NP-hard.
+
 ---
 
-### Space Optimization (1D)
+## 3. The Same Problem in Disguise
 
-Backward iteration required (0/1 nature).
+### Equal partition
+
+*Can {1, 5, 11, 5} be divided into two groups with the same sum?* If both are equal, each has sum/2. So the question is: **is there a subset with the sum total/2?**
 
 ```cpp
-bool subsetSum(vector<int>& arr, int target) {
-    vector<bool> dp(target + 1, false);
+bool canPartition(const vector<int>& a) {
+    int total = accumulate(a.begin(), a.end(), 0);
+    if (total % 2) return false;                        // odd: impossible
+    vector<char> dp(total / 2 + 1, false);
     dp[0] = true;
-
-    for (int num : arr) {
-        for (int t = target; t >= num; t--) {
-            dp[t] = dp[t] || dp[t - num];
-        }
-    }
-    return dp[target];
+    for (int x : a)
+        for (int s = total / 2; s >= x; s--) dp[s] |= dp[s - x];
+    return dp[total / 2];
 }
 ```
 
----
+### Smallest difference between two groups
 
-## 2. 0/1 Knapsack (Value Maximization)
-
----
-
-### Recurrence
-
-```
-dp[i][w] =
-    max(
-        dp[i-1][w],
-        value[i] + dp[i-1][w-weight[i]]
-    )
-```
-
----
-
-### 1D Optimized Version
+If one group has sum s, the other has total − s. The difference is total − 2s. So look for the largest achievable s ≤ total/2:
 
 ```cpp
-int knapsack(vector<int>& wt, vector<int>& val, int W) {
-    vector<int> dp(W + 1, 0);
-
-    for (int i = 0; i < wt.size(); i++) {
-        for (int w = W; w >= wt[i]; w--) {
-            dp[w] = max(dp[w], val[i] + dp[w - wt[i]]);
-        }
-    }
-
-    return dp[W];
+int minDifference(const vector<int>& a) {               // = Last Stone Weight II
+    int total = accumulate(a.begin(), a.end(), 0);
+    vector<char> dp(total / 2 + 1, false);
+    dp[0] = true;
+    for (int x : a)
+        for (int s = total / 2; s >= x; s--) dp[s] |= dp[s - x];
+    int s = total / 2;
+    while (!dp[s]) s--;
+    return total - 2 * s;
 }
 ```
 
----
+### Number of subsets with sum k
 
-## 3. Count of Subsets with Given Sum
-
-Instead of boolean, count number of ways.
-
----
-
-### Recurrence
-
-```
-f(i, target) =
-    f(i-1, target)
-    +
-    f(i-1, target - arr[i])
-```
-
----
-
-### Code (Tabulation)
+`|=` becomes `+=`:
 
 ```cpp
-int countSubsets(vector<int>& arr, int target) {
-    int n = arr.size();
-    vector<vector<int>> dp(n, vector<int>(target + 1, 0));
+int countSubsets(const vector<int>& a, int k) {
+    vector<int> dp(k + 1, 0);
+    dp[0] = 1;
+    for (int x : a)
+        for (int s = k; s >= x; s--) dp[s] += dp[s - x];
+    return dp[k];
+}
+```
 
-    for (int i = 0; i < n; i++)
-        dp[i][0] = 1;
+### Target sum
 
-    if (arr[0] <= target)
-        dp[0][arr[0]] = 1;
+*Put + or − in front of each number so that the result is `target`.* Let P be the sum of the numbers with +, and N of those with −:
 
-    for (int i = 1; i < n; i++) {
-        for (int t = 0; t <= target; t++) {
-            int notPick = dp[i - 1][t];
-            int pick = 0;
-            if (arr[i] <= t)
-                pick = dp[i - 1][t - arr[i]];
+> P − N = target and P + N = total ⟹ **P = (total + target) / 2**
 
-            dp[i][t] = pick + notPick;
-        }
+![Plus and minus turn into an ordinary subset](diagrams/target-sum.svg)
+
+<sub>Editable source: [`target-sum.drawio`](diagrams/target-sum.drawio)</sub>
+
+```cpp
+int findTargetSumWays(const vector<int>& a, int target) {
+    int total = accumulate(a.begin(), a.end(), 0);
+    if (abs(target) > total || (total + target) % 2) return 0;
+    return countSubsets(a, (total + target) / 2);
+}
+```
+
+```cpp
+cout << canPartition({1, 5, 11, 5}) << " " << minDifference({2, 7, 4, 1, 8, 1}) << " "
+     << countSubsets({1, 2, 3, 3}, 6) << " " << findTargetSumWays({1, 1, 1, 1, 1}, 3) << "\n";
+```
+
+```text
+1 1 3 5
+```
+
+**Zeros in the input:** a 0 can be taken or left without changing the sum, so it doubles the number of ways. The loop `s >= x` handles this correctly.
+
+---
+
+## 4. Two Limits: Ones and Zeroes
+
+*Choose as many strings as possible with a total of at most m zeros and n ones.* A knapsack with two capacities, so a table with two dimensions:
+
+```cpp
+int findMaxForm(const vector<string>& strs, int m, int n) {
+    vector<vector<int>> dp(m + 1, vector<int>(n + 1, 0));
+    for (auto& s : strs) {
+        int zeros = count(s.begin(), s.end(), '0'), ones = s.size() - zeros;
+        for (int i = m; i >= zeros; i--)
+            for (int j = n; j >= ones; j--)
+                dp[i][j] = max(dp[i][j], dp[i - zeros][j - ones] + 1);
     }
-
-    return dp[n - 1][target];
+    return dp[m][n];
 }
 ```
 
 ---
 
-## 4. Target Sum Problem
+## 5. Unbounded: Each Item Any Number of Times
 
-Transform into subset sum:
+*Cut a rod of length n into pieces. A piece of length i brings price[i]. Maximum?* The same code, but forwards:
 
-Assign + or − to each element.
-
-Trick:
-
-```
-S1 - S2 = target
-S1 + S2 = total
-```
-
-Solve:
-
-```
-S1 = (target + total) / 2
+```cpp
+int rodCutting(const vector<int>& price) {              // price[i] for length i + 1
+    int n = price.size();
+    vector<int> dp(n + 1, 0);
+    for (int len = 1; len <= n; len++)
+        for (int w = len; w <= n; w++)                  // forwards: any number of times
+            dp[w] = max(dp[w], dp[w - len] + price[len - 1]);
+    return dp[n];
+}
 ```
 
-Then count subsets with sum = S1.
+```cpp
+cout << rodCutting({1, 5, 8, 9, 10, 17, 17, 20}) << "\n";
+```
+
+```text
+22
+```
+
+(Lengths 2 and 6: 5 + 17.) Coin change also belongs here → [1D DP](Overview%20of%201D%20DP.md).
 
 ---
 
-## 5. Partition Equal Subset Sum
+## 6. Recognizing the Disguise
 
-Check if array can be divided into 2 equal sum subsets.
+| In the text | Reality |
+|---|---|
+| "Divide into two equal groups" | Subset with total/2 |
+| "Difference as small as possible" | Largest sum ≤ total/2 |
+| "Plus or minus" | Subset with (total + target)/2 |
+| "Budget", "capacity", "at most" | Knapsack |
+| "Any number of each kind" | Unbounded knapsack |
+| "As many as possible with two limits" | Knapsack with two capacities |
 
-```
-total % 2 != 0 → false
-```
+| | 0/1 | Unbounded |
+|---|---|---|
+| Taking, with a 2D table | `dp[i - 1][w - weight]` | `dp[i][w - weight]` (same row) |
+| With one row | Backwards | Forwards |
 
-Solve subset sum with target = total / 2.
-
----
-
-## Core Differences from Subarray DP
-
-| Subarray DP             | Subsequence DP       |
-| ----------------------- | -------------------- |
-| contiguous              | non-contiguous       |
-| sliding window possible | not possible         |
-| prefix sum useful       | pick/not-pick useful |
-
----
-
-## Common State Definitions
-
-For subsequence DP:
-
-```
-dp[i][target]
-dp[i][weight]
-dp[i][sum]
-dp[i][count]
-```
-
-Always depends on previous index `i-1`.
-
----
-
-## Recognizing 0/1 vs Unbounded
-
-If each element used once → backward iteration
-If element reusable → forward iteration
-
-This is critical.
+**If the sum is too large** but n ≤ 40: *meet in the middle*. Calculate all 2²⁰ sums of each half and combine them with sorting and binary search.
 
 ---
 
 ## Common Mistakes
 
-* forward loop in 0/1 DP
-* wrong base initialization
-* forgetting dp[i][0] = true
-* integer overflow
-* forgetting modulo in count problems
-* mixing pick and not-pick incorrectly
+| Mistake | Better |
+|---|---|
+| Forwards with 0/1 | Items are used several times |
+| Not checking odd sums | `total % 2` |
+| Target Sum: negative index | `abs(target) > total` → 0 |
+| Greedy by value per weight | Wrong with indivisible items |
 
 ---
 
-## Interview Questions (With Answers)
+## Practice
 
-### Q1. Why backward iteration in 1D DP?
-
-To avoid reusing the same element multiple times.
-
----
-
-### Q2. Why subsequence DP is exponential without memo?
-
-Because every element has 2 choices → 2ⁿ states.
-
----
-
-### Q3. How do you convert pick/not-pick recursion to tabulation?
-
-Replace recursion tree by dp table filled row-wise.
+| # | Problem | Difficulty |
+|--:|---|---|
+| 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium |
+| 377 | [Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/) | Medium |
+| 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium |
+| 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium |
+| 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium |
+| 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium |
+| 698 | [Partition to K Equal Sum Subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | Medium |
+| 1049 | [Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | Medium |
+| 879 | [Profitable Schemes](https://leetcode.com/problems/profitable-schemes/) | Hard |
+| 956 | [Tallest Billboard](https://leetcode.com/problems/tallest-billboard/) | Hard |
+| 2035 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 
 ---
 
-### Q4. How to recognize knapsack-type problem?
+## Key Takeaways
 
-When problem involves:
+- Take or leave, state (element, rest).
 
-* weights
-* capacity
-* maximize/minimize
-* pick items
+- Partition, smallest difference and target sum are all subset sum.
 
----
+- 0/1 backwards, unbounded forwards.
 
-### Q5. Why does subset sum require 2D DP?
-
-Because state depends on index and target.
+- O(n · W) is pseudo-polynomial.
 
 ---
 
-## LeetCode Problems
+## Test yourself
 
-* [https://leetcode.com/problems/partition-equal-subset-sum/](https://leetcode.com/problems/partition-equal-subset-sum/)
-* [https://leetcode.com/problems/target-sum/](https://leetcode.com/problems/target-sum/)
-* [https://leetcode.com/problems/coin-change-2/](https://leetcode.com/problems/coin-change-2/)
-* [https://leetcode.com/problems/last-stone-weight-ii/](https://leetcode.com/problems/last-stone-weight-ii/)
-* [https://leetcode.com/problems/subset-sum/](https://leetcode.com/problems/subset-sum/)
-* [https://leetcode.com/problems/combination-sum-iv/](https://leetcode.com/problems/combination-sum-iv/)
-* [https://leetcode.com/problems/ones-and-zeroes/](https://leetcode.com/problems/ones-and-zeroes/)
-* [https://leetcode.com/problems/number-of-subsets-with-sum-k/](https://leetcode.com/problems/number-of-subsets-with-sum-k/)
-* [https://leetcode.com/problems/partition-to-k-equal-sum-subsets/](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/)
+<details>
+<summary>1. What is the transition in 0/1 knapsack?</summary>
+
+dp[i][w] = max(dp[i−1][w], dp[i−1][w − weight] + value).
+</details>
+
+<details>
+<summary>2. How do you turn Target Sum into a subset problem?</summary>
+
+P = (total + target)/2 is the sum of the numbers with a plus. Count the subsets with this sum.
+</details>
+
+<details>
+<summary>3. How does the unbounded version differ in the 2D table?</summary>
+
+When taking, you look at the same row (dp[i][…]) and not at the previous one, because the item is still available.
+</details>
+
+<details>
+<summary>4. What does pseudo-polynomial mean?</summary>
+
+The time depends on the numerical value of the capacity and not only on the length of the input.
+</details>
+
+<details>
+<summary>5. How do you find the smallest difference between two groups?</summary>
+
+Look for the largest achievable sum s ≤ total/2. The difference is total − 2s.
+</details>
 
 ---
 
-## Summary
-
-* DP on subsequences is built on pick/not-pick logic
-
-* Used for subset, knapsack, partition, counting problems
-
-* Often 2D → can optimize to 1D
-
-* Requires backward iteration in 0/1 problems
-
-* Extremely common in interviews
-
----
+[← Prev: Overview of 2D DP](Overview%20of%202D%20DP.md) · [Subject index](../README.md) · [Next: DP on Strings →](DP%20on%20Strings.md)
