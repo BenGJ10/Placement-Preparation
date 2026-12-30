@@ -7,7 +7,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parent.parent
 MODULES = ["cn_basics", "cn_lower_layers", "cn_upper_layers", "os_basics", "os_scheduling", "os_memory",
-           "oop_basics", "oop_inheritance", "oop_polymorphism", "oop_design"]
+           "oop_basics", "oop_inheritance", "oop_polymorphism", "oop_design",
+           "db_basics", "db_design", "db_sql", "db_tx", "db_scale"]
 
 for name in sys.argv[1:] or MODULES:
     mod = importlib.import_module(name)

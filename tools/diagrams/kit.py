@@ -165,3 +165,41 @@ def steps(d, items, y=100, x=30, w=215, gap=25, h=120):
         d.box(f"st{i}", x + i * (w + gap), y, w, h, text, **style)
         if i:
             arr(d, (x + i * (w + gap) - gap + 1, y + h / 2), (x + i * (w + gap) - 2, y + h / 2), width=2.4)
+
+
+# ---------------------------------------------------------------- databases
+def rel(d, p, x, y, name, head, rows, widths, good=(), bad=(), hot=(), h=27, size=12, note=""):
+    """A database table with its name above. good/bad/hot = rows (int) or cells (row, col) to colour.
+    y is the top of the column titles. Returns the y below the last row."""
+    if name:
+        d.note(x, y - 8, name, size=13, color="#1E3A8A", weight="bold")
+    if note:
+        d.note(x + sum(widths), y - 8, note, size=11, color=GREY, anchor="end")
+    cx = x
+    for c, (w, t) in enumerate(zip(widths, head)):
+        d.box(f"{p}h{c}", cx, y, w, h, t, fill="#1E293B", stroke="#1E293B", color="#F1F5F9", header=True, size=size); cx += w
+    y += h
+    for r, row_ in enumerate(rows):
+        cx = x
+        for c, (w, t) in enumerate(zip(widths, row_)):
+            pick = lambda s: r in s or (r, c) in s
+            st = OKBOX if pick(good) else BADBOX if pick(bad) else WARN if pick(hot) else INFO
+            d.box(f"{p}{r}_{c}", cx, y, w, h, str(t), **dict(st, align="center", header=False, size=size)); cx += w
+        y += h
+    return y
+
+
+def db(d, id, x, y, label, w=110, h=80, kind="class", size=13):
+    """A database cylinder."""
+    f, s, c = _UML[kind]
+    d.box(id, x, y, w, h, label, fill=f, stroke=s, color=c, header=True, size=size, shape="cylinder")
+
+
+def oval(d, id, x, y, w, h, text, kind="grey", dashed=False, double=False, size=12, header=False, underline=False):
+    f, s, c = _UML[kind]
+    d.box(id, x, y, w, h, text, underline=underline, fill="#FFFFFF" if kind == "grey" else f, stroke=s, color=c, size=size, shape="ellipse", dashed=dashed, double=double, header=header)
+
+
+def rhomb(d, id, x, y, w, h, text, kind="interface", double=False, size=12):
+    f, s, c = _UML[kind]
+    d.box(id, x, y, w, h, text, fill=f, stroke=s, color=c, header=True, size=size, shape="diamond", double=double)
