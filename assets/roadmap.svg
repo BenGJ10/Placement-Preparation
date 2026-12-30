@@ -117,8 +117,8 @@ text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvet
 <text x="519.0" y="331.0" font-size="10.5" font-weight="750" fill="#0284C7" text-anchor="start" letter-spacing="1.2">SUBJECT 5</text>
 <text x="519.0" y="352.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">Computer Networks</text>
 <text x="463.0" y="380.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">OSI and TCP/IP, IP addressing</text>
-<text x="463.0" y="398.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Subnetting · Routing · NAT</text>
-<text x="463.0" y="416.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">DNS · HTTP · DHCP</text>
+<text x="463.0" y="398.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Subnetting · Routing · TCP/UDP</text>
+<text x="463.0" y="416.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">DNS · HTTP/HTTPS · DHCP</text>
 </g>
 <g class="fade" style="animation-delay:0.40s">
 <g filter="url(#sh)"><rect x="77.0" y="298.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
