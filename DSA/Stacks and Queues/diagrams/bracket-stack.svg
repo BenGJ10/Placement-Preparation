@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Checking {[()]}</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">For each opening bracket, push the closing one that is expected.</text>
+<polyline points="52.0,145.0 52.0,280.0 148.0,280.0 148.0,145.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="210.0,145.0 210.0,280.0 306.0,280.0 306.0,145.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="368.0,145.0 368.0,280.0 464.0,280.0 464.0,145.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="526.0,145.0 526.0,280.0 622.0,280.0 622.0,145.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="684.0,145.0 684.0,280.0 780.0,280.0 780.0,145.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="842.0,145.0 842.0,280.0 938.0,280.0 938.0,145.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<rect x="70" y="80" width="60" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="100.0" y="107.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">{</text>
+<rect x="60" y="238" width="80" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="100.0" y="263.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">}</text>
+<rect x="228" y="80" width="60" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="258.0" y="107.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">[</text>
+<rect x="218" y="238" width="80" height="38" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="258.0" y="263.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">}</text>
+<rect x="218" y="196" width="80" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="258.0" y="221.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">]</text>
+<rect x="386" y="80" width="60" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="416.0" y="107.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">(</text>
+<rect x="376" y="238" width="80" height="38" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="416.0" y="263.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">}</text>
+<rect x="376" y="196" width="80" height="38" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="416.0" y="221.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">]</text>
+<rect x="376" y="154" width="80" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="416.0" y="179.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">)</text>
+<rect x="544" y="80" width="60" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="574.0" y="107.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">)</text>
+<rect x="534" y="238" width="80" height="38" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="574.0" y="263.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">}</text>
+<rect x="534" y="196" width="80" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="574.0" y="221.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">]</text>
+<rect x="702" y="80" width="60" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="732.0" y="107.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">]</text>
+<rect x="692" y="238" width="80" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="732.0" y="263.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">}</text>
+<rect x="860" y="80" width="60" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="890.0" y="107.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">}</text>
+<text x="100" y="302" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">push</text>
+<text x="258" y="302" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">push</text>
+<text x="416" y="302" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">push</text>
+<text x="574" y="302" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">fits: pop</text>
+<text x="732" y="302" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">fits: pop</text>
+<text x="890" y="302" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">fits: pop</text>
+<text x="500" y="328" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">At the end, the stack is empty: the expression is correct.</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
