@@ -1,271 +1,200 @@
 # Counting Sort
 
-**Counting Sort** is a non-comparison sorting algorithm that sorts numbers by **counting frequency of each distinct value** and then reconstructing the sorted array.
-
-Unlike comparison-based sorts such as merge/quick/heap sort, Counting Sort can achieve **O(n + k)** time, where:
-
-* `n` = number of elements
-* `k` = range of input values
-
-Counting Sort is usually used when the **range of elements is small** compared to `n`.
+> **TL;DR:** Doesn't compare but **counts** how often each value occurs. From the counts, the position of each element can be calculated directly. **O(n + k)**, where k is the range of values. Ideal for marks, ages or letters. Useless if k is huge. The version with **cumulative counts** is stable and is the building block of radix sort.
 
 ---
 
-## When Counting Sort Should Be Used
+## 1. The Idea
 
-Counting sort is ideal when:
+A teacher has 1,000 answer sheets with marks from 0 to 10. Nobody would compare sheets with each other. You make 11 piles. Then you put the piles on top of each other, finished.
 
-* array elements are integers
-* the value range is limited (e.g., 0 to 10^5 or smaller)
-* you need linear-time sorting
-* stability is important (for radix sort usage)
+![Count, add up, and place](diagrams/counting-sort.svg)
 
-It is **not preferred** when the range is extremely large.
+<sub>Editable source: [`counting-sort.drawio`](diagrams/counting-sort.drawio)</sub>
 
 ---
 
-## Core Idea
+## 2. The Simple Version
 
-Example array:
-
-```
-4 2 2 8 3 3 1
-```
-
-Steps:
-
-1. find range → max = 8
-2. make frequency array `count[]`
-3. store frequency of each number
-4. compute prefix sum to know positions (for stable version)
-5. place elements into output array using counts
-6. copy output to original array
-
----
-
-## Basic Counting Sort (non-stable, simpler)
-
-This simply counts frequency and rewrites.
+If only the numbers themselves are to be sorted, counting is sufficient:
 
 ```cpp
-void countingSort(vector<int>& a) {
-    if (a.empty()) return;
-
-    int mx = *max_element(a.begin(), a.end());
-    int mn = *min_element(a.begin(), a.end());
-
-    int range = mx - mn + 1;
-
-    vector<int> count(range, 0);
-
-    // frequency count
-    for (int x : a)
-        count[x - mn]++;
-
-    // write back sorted output
-    int idx = 0;
-    for (int i = 0; i < range; i++) {
-        while (count[i]--) {
-            a[idx++] = i + mn;
-        }
-    }
+void countingSortSimple(vector<int>& a, int maxValue) {
+    vector<int> count(maxValue + 1, 0);
+    for (int x : a) count[x]++;
+    int i = 0;
+    for (int value = 0; value <= maxValue; value++)
+        while (count[value]-- > 0) a[i++] = value;
 }
 ```
 
-This version works with **negative numbers** as well, using offset `mn`.
+But real data has more than a number: a mark belongs to a **student**. Writing out marks would lose the names. For that, you need the second version.
 
 ---
 
-## Stable Counting Sort (important for interviews)
+## 3. The Stable Version
 
-Stable version preserves **relative order of equal elements**, required in **Radix Sort**.
+**Cumulative counts** say how many elements are smaller than or equal to a value. From this follows the position.
 
-### Steps
+{4, 2, 2, 8, 3, 3, 1}:
 
-1. compute frequency array
-2. compute prefix sum to get positions
-3. iterate original array **from right to left**
-4. place elements into output array
+| Value | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Count | 0 | 1 | 2 | 2 | 1 | 0 | 0 | 0 | 1 |
+| Added up | 0 | 1 | 3 | 5 | 6 | 6 | 6 | 6 | 7 |
+
+"Added up at 3 = 5" means: five elements are ≤ 3. So the **last** 3 belongs at position 5 − 1 = 4.
 
 ```cpp
-void countingSortStable(vector<int>& a) {
-    if (a.empty()) return;
+struct Student { string name; int mark; };
 
-    int mx = *max_element(a.begin(), a.end());
-    int mn = *min_element(a.begin(), a.end());
-    int range = mx - mn + 1;
-
-    vector<int> count(range, 0);
-    vector<int> output(a.size());
-
-    // Step 1: frequency
-    for (int x : a)
-        count[x - mn]++;
-
-    // Step 2: prefix sum
-    for (int i = 1; i < range; i++)
-        count[i] += count[i - 1];
-
-    // Step 3: build output (iterate backwards for stability)
-    for (int i = (int)a.size() - 1; i >= 0; i--) {
-        int val = a[i];
-        output[count[val - mn] - 1] = val;
-        count[val - mn]--;
-    }
-
-    // Step 4: copy back
-    a = output;
+vector<Student> countingSort(const vector<Student>& a, int maxMark) {
+    vector<int> count(maxMark + 1, 0);
+    for (auto& s : a) count[s.mark]++;                             // 1. count
+    for (int i = 1; i <= maxMark; i++) count[i] += count[i - 1];   // 2. add up
+    vector<Student> result(a.size());
+    for (int i = (int)a.size() - 1; i >= 0; i--)                   // 3. place, from the back
+        result[--count[a[i].mark]] = a[i];
+    return result;
 }
 ```
 
-This one guarantees **stability**.
-
----
-
-## Time and Space Complexity
-
-| Metric | Complexity |
-| ------ | ---------- |
-| Time   | O(n + k)   |
-| Space  | O(n + k)   |
-
-Where:
-
-* `n` = number of elements
-* `k` = range = `max − min + 1`
-
----
-
-## Stability
-
-* simple frequency rewrite version → **not stable**
-* prefix-sum version → **stable**
-
-Stability matters when:
-
-* sorting structures/records
-* radix sort digit sorting
-
----
-
-## Advantages
-
-* linear time when `k` is small
-* stable version available
-* simple concept
-* great for integer keys
-* base algorithm for Radix Sort
-
----
-
-## Disadvantages
-
-* requires extra memory
-* inefficient when range is large
-* only works on integers or map-able discrete keys
-
-Example of bad case:
-
-```
-n = 10^5 elements
-values range = 0 to 10^12
+```cpp
+for (auto& s : countingSort({{"Zoya", 7}, {"Asha", 9}, {"Ben", 7}, {"Kiran", 5}}, 10))
+    cout << s.name << " " << s.mark << ", ";
+cout << "\n";
 ```
 
-Memory becomes impractical.
-
----
-
-## Handling Negative Numbers
-
-Negative numbers are handled by **shifting**:
-
-```
-index = value − min_value
+```text
+Kiran 5, Zoya 7, Ben 7, Asha 9,
 ```
 
-So smallest value maps to index 0.
+Zoya still stands before Ben, as in the input. The method is **stable**.
 
-Already implemented in code above.
-
----
-
-## Counting Sort vs Comparison Sorts
-
-| Feature    | Counting Sort        | Merge/Quick/Heap    |
-| ---------- | -------------------- | ------------------- |
-| Type       | Non-comparison       | Comparison          |
-| Best Time  | O(n + k)             | O(n log n)          |
-| Worst Time | O(n + k)             | O(n log n) or worse |
-| Space      | O(n + k)             | O(1) to O(n)        |
-| Stability  | Yes (stable version) | Varies              |
+**Why from the back?** `count[x]` contains the end of the block for x. Whoever is placed first gets the last place. If you go from the back, the last one in the input is also the last one in the output. From the front, equal elements would be reversed.
 
 ---
 
-## Relation to Radix Sort
+## 4. Negative Numbers
 
-Counting sort is often used as **subroutine** inside **Radix Sort** because:
+Move everything by the minimum: index = x − min. The range is then max − min + 1.
 
-* it is stable
-* it runs in linear time for limited base
-
-Understanding counting sort is essential for understanding radix sort.
-
----
-
-## Practical Use Cases
-
-* sorting exam marks
-* frequency tables
-* character sorting
-* digit sorting in radix sort
-* when input domain is small (e.g., 0–255 RGB values)
+```cpp
+void countingSortRange(vector<int>& a) {
+    if (a.empty()) return;
+    auto [lo, hi] = minmax_element(a.begin(), a.end());
+    int low = *lo;
+    vector<int> count(*hi - low + 1, 0);
+    for (int x : a) count[x - low]++;
+    int i = 0;
+    for (int v = 0; v < count.size(); v++)
+        while (count[v]-- > 0) a[i++] = v + low;
+}
+```
 
 ---
 
-## Interview Questions
+## 5. Complexity
 
-### Q1. Why is counting sort not comparison-based?
+| | |
+|---|---|
+| Time | O(n + k) in every case |
+| Memory | O(n + k) |
+| Stable | Yes (with cumulative counts, from the back) |
+| In place | No |
 
-Because it does not compare elements.
-It counts occurrences.
+**When is it worth it?** If k is about as large as n or smaller:
 
----
+| Data | k | Suitable? |
+|---|--:|---|
+| 10⁶ marks from 0 to 100 | 101 | ✓ Excellent |
+| 10⁶ ages | 130 | ✓ |
+| 1,000 phone numbers | 10¹⁰ | ✗ 40 GB for the counters |
+| Decimal numbers | – | ✗ Can't be used as an index → [bucket sort](Bucket%20Sort.md) |
+| Large integers | 2³² | ✗ → [radix sort](Radix%20Sort.md) |
 
-### Q2. Why counting sort is O(n + k)?
-
-Because it:
-
-* scans array once → O(n)
-* scans count array → O(k)
-
----
-
-### Q3. Why is counting sort used inside radix sort?
-
-Because radix sort needs a **stable** sorting algorithm on digits.
-
----
-
-### Q4. Does counting sort work on floating numbers?
-
-Not directly.
-We need discrete integer keys or mapping to integers.
+**Why doesn't the n log n limit apply?** It holds for methods that only *compare*. Counting sort uses the value directly as an address, which is additional information.
 
 ---
 
-### Q5. How do we handle negative numbers?
+## 6. The Principle Elsewhere
 
-By offset shift: `value − min_value`.
+- **Sort Colors:** only three values, so count them (two passes).
+- **Characters:** a string can be sorted in O(n) with 26 counters. This helps with [anagrams](../Strings%20and%20Hashing/Hashing.md).
+- **H-Index:** citations above n are treated like n, so k = n.
+- **Radix sort** uses the stable version for each digit.
+
+---
+
+## Common Mistakes
+
+| Mistake | Consequence |
+|---|---|
+| Placing from the front | Not stable. Radix sort then gives wrong results |
+| Counter of size `max` instead of `max + 1` | The largest value is outside |
+| Negative values as an index | Crash |
+| Using it for a huge range | Memory is used up |
 
 ---
 
-## Summary
+## Practice
 
-* Counting Sort is a **non-comparison** sorting algorithm
-* Time = O(n + k)
-* Works best when value range is small
-* Stable version exists and is widely used
-* Not memory efficient for large ranges
-* Fundamental building block of Radix Sort
+| # | Problem | Difficulty |
+|--:|---|---|
+| 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | Easy |
+| 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Easy |
+| 1122 | [Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | Easy |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium |
+| 274 | [H-Index](https://leetcode.com/problems/h-index/) | Medium |
+| 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium |
 
 ---
+
+## Key Takeaways
+
+- Count, add up, place. Without a single comparison.
+
+- O(n + k), so only for a small range of values.
+
+- Stable, if you place from the back.
+
+- Negative numbers: move by the minimum.
+
+---
+
+## Test yourself
+
+<details>
+<summary>1. What does k mean in O(n + k)?</summary>
+
+The size of the range of possible values.
+</details>
+
+<details>
+<summary>2. What do the cumulative counts tell you?</summary>
+
+How many elements are smaller than or equal to a value, and therefore where its block ends.
+</details>
+
+<details>
+<summary>3. Why do you go through the input from the back when placing?</summary>
+
+So that equal elements keep their order. The block of a value is filled from its end.
+</details>
+
+<details>
+<summary>4. Why is it unsuitable for 1,000 phone numbers?</summary>
+
+The range has ten billion values, so the counter array would be far too large.
+</details>
+
+<details>
+<summary>5. How can it be faster than O(n log n)?</summary>
+
+It doesn't compare but uses the value as an index. The lower limit only applies to comparison-based methods.
+</details>
+
+---
+
+[← Prev: Heap Sort](Heap%20Sort.md) · [Subject index](../README.md) · [Next: Radix Sort →](Radix%20Sort.md)
