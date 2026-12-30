@@ -1,215 +1,182 @@
 # Insertion Sort
 
-Insertion Sort is a comparison-based sorting algorithm that **builds the final sorted array one element at a time**.
-
-At each step:
-
-* the left part of the array is maintained as **sorted**
-* the current element is **inserted** into its correct position in that sorted part
-
-It works very similarly to how people sort **playing cards in hand**.
+> **TL;DR:** Take the next element and insert it into the already sorted part on the left, like playing cards in your hand. O(n²) in general, but **O(n) for nearly sorted data** and very fast for small arrays. Stable, in place, works even while the data is still arriving. That's why `std::sort` and Timsort use it for small parts.
 
 ---
 
-## Intuition
+## 1. The Idea
 
-Imagine you have cards:
+You pick up cards one by one. The cards in your hand are always sorted. You take a new one, move the larger ones to the right, and put it into the gap.
 
-```
-7 3 5 2
-```
+![The 5 is inserted into the sorted part](diagrams/insertion-sort.svg)
 
-You:
-
-1. take 7 → already sorted part = `7`
-2. take 3 → insert before 7 → `3 7`
-3. take 5 → insert between 3 and 7 → `3 5 7`
-4. take 2 → insert at beginning → `2 3 5 7`
-
-You don’t swap randomly;
-you **shift elements** to make space for the new element.
-
-This is exactly Insertion Sort.
+<sub>Editable source: [`insertion-sort.drawio`](diagrams/insertion-sort.drawio)</sub>
 
 ---
 
-## Algorithm Steps
+## 2. Going Through It
 
-For each index `i` from `1 to n−1`:
+{8, 3, 5, 1}:
 
-1. store the current value `key = a[i]`
-2. compare it with elements on the left
-3. shift elements greater than `key` to the right
-4. insert `key` at the correct position
+| Take | Shift | Result |
+|:-:|---|---|
+| 3 | 8 → | **3 8** 5 1 |
+| 5 | 8 → | **3 5 8** 1 |
+| 1 | 8 →, 5 →, 3 → | **1 3 5 8** |
 
 ---
 
-## C++ Implementation (Standard Insertion Sort)
+## 3. The Code
 
 ```cpp
 void insertionSort(vector<int>& a) {
-    int n = a.size();
-
-    for (int i = 1; i < n; i++) {
-        int key = a[i];
+    for (int i = 1; i < a.size(); i++) {
+        int card = a[i];
         int j = i - 1;
-
-        while (j >= 0 && a[j] > key) {
-            a[j + 1] = a[j];   // shift right
+        while (j >= 0 && a[j] > card) {         // larger ones move to the right
+            a[j + 1] = a[j];
             j--;
         }
-
-        a[j + 1] = key;         // insert key
+        a[j + 1] = card;                        // into the gap
     }
 }
 ```
 
----
-
-## Dry Run Example
-
-Array:
-
-```
-5 2 4 6 1
+```cpp
+vector<int> a = {8, 3, 5, 1};
+insertionSort(a);
+for (int x : a) cout << x << " ";
+cout << "\n";
 ```
 
-Iteration details:
+```text
+1 3 5 8
+```
 
-* `i = 1`, key = 2 → insert before 5 → `2 5 4 6 1`
-* `i = 2`, key = 4 → insert between 2 and 5 → `2 4 5 6 1`
-* `i = 3`, key = 6 → already larger → `2 4 5 6 1`
-* `i = 4`, key = 1 → shift all right → `1 2 4 5 6`
+**The order of the conditions is important:** first `j >= 0`, then `a[j]`. The other way round, you would read `a[-1]`.
 
-Result: `1 2 4 5 6`
-
----
-
-## Time and Space Complexity
-
-| Case                   | Time  |
-| ---------------------- | ----- |
-| Best (already sorted)  | O(n)  |
-| Average                | O(n²) |
-| Worst (reverse sorted) | O(n²) |
-
-Space Complexity: **O(1)**
-Insertion Sort is **in-place**.
+**Shifting instead of swapping:** a swap means three assignments, a shift only one. This makes it noticeably faster than bubble sort.
 
 ---
 
-## Stability
+## 4. Complexity
 
-Insertion Sort is **stable**.
+| Case | Time | Example |
+|---|---|---|
+| Best | O(n) | Already sorted: one comparison each |
+| Average | O(n²), about n²/4 | Random |
+| Worst | O(n²), about n²/2 | Sorted backwards |
 
-Equal elements **do not change relative order**, because we only shift elements strictly greater than `key`.
+More precisely: **O(n + number of inversions)**. If every element is at most k places away from its goal, the effort is only O(n · k). This is what *adaptive* means.
 
----
-
-## Adaptiveness
-
-Insertion Sort is **adaptive**:
-
-* if the array is nearly sorted
-* it runs very fast
-* few shifts and comparisons
-
-This is why many libraries use it for **small subarrays** inside hybrid algorithms.
+**Memory:** O(1). **Stable:** yes, because of `>` and not `>=`. An equal element stops the shifting, and the new one lands behind it.
 
 ---
 
-## When Insertion Sort Is Useful
+## 5. Why Is a "Slow" Method in the Standard Library?
 
-Insertion Sort is a very good choice when:
+Big-O hides constants. Quicksort and merge sort have overhead: function calls, choosing a pivot, copying. For small arrays, this overhead outweighs everything else.
 
-* data is **small**
-* data is **nearly sorted**
-* incoming data arrives **online** (streaming)
-* stability is required
-* memory is limited
+![For small n, insertion sort needs fewer steps than n log n methods](diagrams/insertion-crossover.svg)
 
-Real systems use insertion sort as a **base case** for merge sort / introsort when input sizes get tiny.
+<sub>Editable source: [`insertion-crossover.drawio`](diagrams/insertion-crossover.drawio)</sub>
 
----
+So libraries work with a mixture:
 
-## Characteristics at a Glance
-
-* in-place
-* stable
-* adaptive
-* simple and intuitive
-* quadratic worst-case
-* fast on nearly sorted inputs
+- **`std::sort`** (introsort) leaves parts of up to 16 elements and finishes them with insertion sort.
+- **Timsort** (Python, Java) extends short sorted runs to 32–64 elements with insertion sort before merging them.
 
 ---
 
-## Comparison with Bubble & Selection Sort
+## 6. Variants
 
-| Feature        | Bubble          | Selection | Insertion |
-| -------------- | --------------- | --------- | --------- |
-| Adaptive       | Yes (optimized) | No        | Yes       |
-| Stable         | Yes             | No        | Yes       |
-| Swaps          | Many            | Few       | Few       |
-| Shifts         | Medium          | Few       | Many      |
-| Best Case Time | O(n)            | O(n²)     | O(n)      |
+**Binary insertion sort:** find the place with [binary search](../Searching%20Algorithms/Binary%20Search.md). Only O(n log n) comparisons, but the shifting remains, so O(n²) in total. Useful if comparing is expensive (long strings).
 
-Insertion sort is generally **better than both** in practice.
+**Shell sort:** first sort elements that are far apart, then with smaller and smaller distances. In the end, only nearly sorted data is left, which is what insertion sort loves. The complexity depends on the distances and lies between O(n log² n) and O(n²).
+
+**Online:** it can sort data that is still arriving one by one. Selection sort can't, because the smallest element might still come.
 
 ---
 
-## Binary Insertion Sort (Optional Optimization)
+## 7. Comparison
 
-Instead of scanning linearly to find insert position, use **binary search**.
+| | Insertion | Bubble | Selection |
+|---|---|---|---|
+| Comparisons (average) | **n²/4** | n²/2 | n²/2 |
+| Already sorted | **O(n)** | O(n) | O(n²) |
+| Stable | ✓ | ✓ | ✗ |
+| Data arriving one by one | ✓ | ✗ | ✗ |
 
-Shifts remain O(n), comparisons become O(log n), so total complexity is still O(n²), but constant factors reduce.
-
----
-
-## Interview Questions
-
-### Q1. Why is insertion sort good for nearly sorted data?
-
-Because very few shifts are required, giving **almost O(n)** behavior.
+Of the three simple methods, insertion sort is almost always the best.
 
 ---
 
-### Q2. Why is insertion sort stable?
+## Common Mistakes
 
-Because equal elements are **not moved past each other** while inserting.
-
----
-
-### Q3. How many passes does insertion sort take?
-
-Exactly `n−1` passes.
-
----
-
-### Q4. Where is insertion sort used in practice?
-
-As the base case of:
-
-* Merge Sort
-* TimSort
-* Introsort (`std::sort` uses it for small segments)
+| Mistake | Consequence |
+|---|---|
+| Not saving `a[i]` | It is overwritten by the first shift |
+| `a[j] > card && j >= 0` | Access outside the array |
+| `a[j] = card` | One position too far to the left |
+| `>=` | Not stable any more |
 
 ---
 
-### Q5. What is the worst-case input for insertion sort?
+## Practice
 
-Reverse sorted array.
+| # | Problem | Difficulty |
+|--:|---|---|
+| 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Easy |
+| 147 | [Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | Medium |
+| 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | Medium |
+| 315 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard |
+
+---
+
+## Key Takeaways
+
+- The left part is always sorted. The next element is inserted.
+
+- O(n + inversions): excellent for nearly sorted data.
+
+- Faster than O(n log n) methods for small arrays, so it is part of the standard libraries.
+
+- Stable, in place, online.
 
 ---
 
-## Summary
+## Test yourself
 
-* insertion sort inserts elements into already sorted prefix
-* stable, adaptive, in-place
-* O(n²) worst case but O(n) on nearly sorted arrays
-* excellent for:
+<details>
+<summary>1. For which data is insertion sort particularly fast?</summary>
 
-  * small inputs
-  * online input streams
-  * almost-sorted arrays
+For nearly sorted data and for very small arrays.
+</details>
+
+<details>
+<summary>2. Why is it stable?</summary>
+
+Only strictly larger elements are shifted, so the new element lands behind equal ones.
+</details>
+
+<details>
+<summary>3. Does binary search make it O(n log n)?</summary>
+
+Only the comparisons. Shifting still needs O(n²).
+</details>
+
+<details>
+<summary>4. Why does <code>std::sort</code> use it for small parts?</summary>
+
+It has hardly any overhead and is therefore faster than quicksort there.
+</details>
+
+<details>
+<summary>5. Every element is at most 3 places from its goal. What is the complexity?</summary>
+
+O(3n) = O(n).
+</details>
 
 ---
+
+[← Prev: Selection Sort](Selection%20Sort.md) · [Subject index](../README.md) · [Next: Merge Sort →](Merge%20Sort.md)
