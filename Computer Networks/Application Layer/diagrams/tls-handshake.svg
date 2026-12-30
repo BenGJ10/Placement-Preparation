@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="485" viewBox="0 0 1000 485">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="484" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">HTTPS: the TLS 1.3 handshake</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">One round trip to agree on keys and prove who the server is. Then everything is encrypted.</text>
+<polyline points="210.0,120.0 210.0,444.0" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="640.0,120.0 640.0,444.0" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="213.0,160.0 637.0,160.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="213.0,210.0 637.0,210.0" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="637.0,260.0 213.0,260.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="637.0,310.0 213.0,310.0" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="213.0,360.0 637.0,360.0" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="637.0,410.0 213.0,410.0" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="140.0" y="80" width="140" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="210.0" y="104.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Browser</text>
+<rect x="570.0" y="80" width="140" height="40" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="640.0" y="104.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Server</text>
+<rect x="760" y="110" width="215" height="96" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="770" y="138.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Asymmetric first</text>
+<text x="770" y="154.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">The key shares (Diffie–Hellman)</text>
+<text x="770" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">let both sides compute the same</text>
+<text x="770" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">secret without ever sending it.</text>
+<rect x="760" y="218" width="215" height="96" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="770" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">The browser checks</text>
+<text x="770" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">signed by a trusted CA?</text>
+<text x="770" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">right domain name?</text>
+<text x="770" y="294.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">not expired, not revoked?</text>
+<rect x="760" y="326" width="215" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="770" y="346.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Symmetric after</text>
+<text x="770" y="362.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The shared secret encrypts the</text>
+<text x="770" y="378.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">data (AES, ChaCha20), because</text>
+<text x="770" y="394.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">it is much faster.</text>
+<text x="425.0" y="152" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">TCP handshake (SYN, SYN-ACK, ACK)</text>
+<text x="425.0" y="202" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">ClientHello: ciphers I support + my key share</text>
+<text x="425.0" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">ServerHello: chosen cipher + my key share</text>
+<text x="425.0" y="302" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">encrypted: certificate + signature + Finished</text>
+<text x="425.0" y="352" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">encrypted: Finished + GET / (the HTTP request)</text>
+<text x="425.0" y="402" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">encrypted: 200 OK, the page</text>
+<text x="425" y="468" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">TLS 1.2 needed two round trips. TLS 1.3 needs one, and can resume with zero.</text>
+<text x="988" y="476" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

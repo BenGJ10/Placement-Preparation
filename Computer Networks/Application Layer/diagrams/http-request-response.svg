@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">HTTP: one request, one response</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The client asks, the server answers. The server remembers nothing about the previous request (stateless).</text>
+<polyline points="110.0,145.0 166.0,145.0" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="474.0,145.0 892.0,145.0" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="892.0,232.0 834.0,232.0" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="526.0,232.0 110.0,232.0" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="170" y="90" width="300" height="110" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="180" y="117.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">GET /index.html HTTP/1.1</text>
+<text x="180" y="133.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">Host: www.example.com</text>
+<text x="180" y="149.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">Accept: text/html</text>
+<text x="180" y="165.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"></text>
+<text x="180" y="181.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">(no body)</text>
+<rect x="530" y="170" width="300" height="124" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="540" y="204.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">HTTP/1.1 200 OK</text>
+<text x="540" y="220.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">Content-Type: text/html</text>
+<text x="540" y="236.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">Content-Length: 3056</text>
+<text x="540" y="252.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"></text>
+<text x="540" y="268.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">&lt;!DOCTYPE html&gt; ...</text>
+<rect x="30" y="312" width="304" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="40" y="331.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Request line / status line</text>
+<text x="40" y="347.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">method + path, or status code</text>
+<rect x="348" y="312" width="304" height="46" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="358" y="331.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Headers</text>
+<text x="358" y="347.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">extra information, one per line</text>
+<rect x="666" y="312" width="304" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="676" y="331.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Blank line, then the body</text>
+<text x="676" y="347.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">the content itself, if any</text>
+<svg x="40" y="150" width="60" height="60" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 8h16" />
+  <path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z" />
+  <path d="M8 4v4" /></g></svg>
+<text x="70.0" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Client</text><text x="70.0" y="241" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">(browser)</text>
+<svg x="900" y="150" width="60" height="60" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M7 8l0 .01" />
+  <path d="M7 16l0 .01" /></g></svg>
+<text x="930.0" y="226" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Web server</text>
+<text x="680" y="136" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle">request</text>
+<text x="320" y="224" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">response</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
