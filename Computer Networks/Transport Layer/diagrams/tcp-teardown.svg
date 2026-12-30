@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Closing a TCP connection: four steps</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each direction is closed on its own, so each side sends its own FIN.</text>
+<polyline points="230.0,120.0 230.0,412.0" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="640.0,120.0 640.0,412.0" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="233.0,160.0 637.0,160.0" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="637.0,214.0 233.0,214.0" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="637.0,322.0 233.0,322.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="233.0,376.0 637.0,376.0" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="160.0" y="80" width="140" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="230.0" y="104.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Client</text>
+<rect x="570.0" y="80" width="140" height="40" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="640.0" y="104.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Server</text>
+<rect x="780" y="110" width="190" height="136" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="790" y="139.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">TIME_WAIT (2 × MSL)</text>
+<text x="790" y="156.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">The side that closes first</text>
+<text x="790" y="173.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">waits, in case its last ACK</text>
+<text x="790" y="190.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">was lost, and so that old</text>
+<text x="790" y="207.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">segments die out before</text>
+<text x="790" y="224.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">the port pair is reused.</text>
+<rect x="780" y="260" width="190" height="84" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="790" y="280.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Many CLOSE_WAIT?</text>
+<text x="790" y="297.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">The server's program</text>
+<text x="790" y="314.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">forgot to close its</text>
+<text x="790" y="331.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">sockets.</text>
+<text x="435.0" y="152" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">FIN    "I have no more data"</text>
+<text x="435.0" y="206" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">ACK</text>
+<text x="435" y="272" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#545B64" text-anchor="middle">the server may still send its remaining data</text>
+<text x="435.0" y="314" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">FIN    "I'm done too"</text>
+<text x="435.0" y="368" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">ACK</text>
+<text x="205" y="140" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="end">ESTABLISHED</text>
+<text x="205" y="180" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="end">FIN_WAIT_1</text>
+<text x="205" y="232" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="end">FIN_WAIT_2</text>
+<text x="205" y="342" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="end">TIME_WAIT</text>
+<text x="205" y="392" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="end">CLOSED</text>
+<text x="665" y="140" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="start">ESTABLISHED</text>
+<text x="665" y="180" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="start">CLOSE_WAIT</text>
+<text x="665" y="318" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="start">LAST_ACK</text>
+<text x="665" y="392" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="start">CLOSED</text>
+<text x="500" y="426" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">If the server has nothing left to send, steps 2 and 3 are often sent together as one FIN-ACK.</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">OSPF areas: every area connects to the backbone</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Routers keep a full map of their own area only, which keeps the maps small.</text>
+<rect x="30" y="80" width="250" height="250" rx="6" fill="#F0FBFD" stroke="#0891B2" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="start">Area 1</text>
+<rect x="335" y="80" width="330" height="250" rx="6" fill="#F7F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="345" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6D28D9" text-anchor="start">Area 0  ·  backbone</text>
+<rect x="720" y="80" width="250" height="250" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="730" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">Area 2</text>
+<polyline points="116.0,161.3 276.0,193.7" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="116.0,243.0 276.0,207.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="85.0,205.0 85.0,219.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="338.0,190.3 468.0,149.7" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="338.0,208.1 468.0,241.9" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="530.0,149.6 662.0,190.4" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="530.0,242.0 662.0,208.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="724.0,193.7 884.0,161.3" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="724.0,207.0 884.0,243.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="530.0,279.6 584.0,331.2" fill="none" stroke="#EA580C" stroke-width="2" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<svg x="60" y="130" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="85.0" y="196" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Internal</text>
+<svg x="60" y="225" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="85.0" y="291" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Internal</text>
+<svg x="282" y="175" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="307.0" y="241" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">ABR</text>
+<svg x="474" y="115" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="499.0" y="181" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Backbone</text>
+<svg x="474" y="225" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="499.0" y="291" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">ASBR</text>
+<svg x="668" y="175" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="693.0" y="241" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">ABR</text>
+<svg x="890" y="130" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="915.0" y="196" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Internal</text>
+<svg x="890" y="225" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="915.0" y="291" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Internal</text>
+<svg x="590" y="336" width="40" height="40" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#2563EB"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" /></g></svg>
+<text x="610.0" y="392" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle"></text>
+<text x="638" y="361" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">other networks (e.g. through BGP)</text>
+<text x="30" y="356" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start">ABR: joins an area to the backbone</text>
+<text x="30" y="376" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start">ASBR: joins OSPF to outside routes</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

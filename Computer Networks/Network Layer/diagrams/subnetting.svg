@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Subnetting: one /24 becomes four /26 networks</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Borrow 2 host bits: 2² = 4 subnets, each with 2⁶ = 64 addresses (62 usable).</text>
+<polyline points="146.0,128.0 146.0,150.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="382.0,128.0 382.0,150.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="618.0,128.0 618.0,150.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="854.0,128.0 854.0,150.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="30" y="80" width="940" height="46" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="500.0" y="108.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">192.168.1.0/24   ·   256 addresses</text>
+<rect x="30" y="154" width="232" height="112" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="146.0" y="187.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">192.168.1.0/26</text>
+<text x="146.0" y="205.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">network     .0</text>
+<text x="146.0" y="223.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">hosts     .1 – .62</text>
+<text x="146.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">broadcast     .63</text>
+<rect x="266" y="154" width="232" height="112" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="382.0" y="187.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">192.168.1.64/26</text>
+<text x="382.0" y="205.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">network     .64</text>
+<text x="382.0" y="223.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">hosts     .65 – .126</text>
+<text x="382.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">broadcast     .127</text>
+<rect x="502" y="154" width="232" height="112" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="618.0" y="187.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">192.168.1.128/26</text>
+<text x="618.0" y="205.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">network     .128</text>
+<text x="618.0" y="223.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">hosts     .129 – .190</text>
+<text x="618.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">broadcast     .191</text>
+<rect x="738" y="154" width="232" height="112" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="854.0" y="187.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">192.168.1.192/26</text>
+<text x="854.0" y="205.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">network     .192</text>
+<text x="854.0" y="223.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">hosts     .193 – .254</text>
+<text x="854.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">broadcast     .255</text>
+<rect x="135" y="284" width="120" height="32" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="195.0" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">2 borrowed bits</text>
+<rect x="255" y="284" width="360" height="32" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="435.0" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">6 host bits</text>
+<text x="120" y="303" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">last octet:</text>
+<text x="630" y="296" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">mask: 255.255.255.192  (11000000)</text>
+<text x="630" y="314" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">block size: 256 − 192 = 64</text>
+<text x="500" y="354" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Shortcut: subnets start at multiples of the block size: 0, 64, 128, 192.</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

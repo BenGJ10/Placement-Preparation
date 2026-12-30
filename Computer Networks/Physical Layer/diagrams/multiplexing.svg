@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Multiplexing: many users, one channel</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Four users (A–D) share the same link in three different ways.</text>
+<rect x="30" y="75" width="304" height="285" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">FDM: split the frequency</text>
+<rect x="348" y="75" width="304" height="285" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="358" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">TDM: split the time</text>
+<rect x="666" y="75" width="304" height="285" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="676" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">CDM: split by code</text>
+<polyline points="75.0,104.0 75.0,255.0 322.0,255.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="393.0,104.0 393.0,255.0 640.0,255.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="711.0,104.0 711.0,255.0 958.0,255.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="79" y="110" width="235" height="31" rx="7" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="196.5" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="79" y="146" width="235" height="31" rx="7" fill="#BBF7D0" stroke="#22C55E" stroke-width="1.4"/>
+<text x="196.5" y="165.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="79" y="182" width="235" height="31" rx="7" fill="#FED7AA" stroke="#F97316" stroke-width="1.4"/>
+<text x="196.5" y="201.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="79" y="218" width="235" height="31" rx="7" fill="#E9D5FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="196.5" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="397.0" y="110" width="26" height="139" rx="7" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="410.0" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="426.5" y="110" width="26" height="139" rx="7" fill="#BBF7D0" stroke="#22C55E" stroke-width="1.4"/>
+<text x="439.5" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="456.0" y="110" width="26" height="139" rx="7" fill="#FED7AA" stroke="#F97316" stroke-width="1.4"/>
+<text x="469.0" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="485.5" y="110" width="26" height="139" rx="7" fill="#E9D5FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="498.5" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="515.0" y="110" width="26" height="139" rx="7" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="528.0" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="544.5" y="110" width="26" height="139" rx="7" fill="#BBF7D0" stroke="#22C55E" stroke-width="1.4"/>
+<text x="557.5" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="574.0" y="110" width="26" height="139" rx="7" fill="#FED7AA" stroke="#F97316" stroke-width="1.4"/>
+<text x="587.0" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="603.5" y="110" width="26" height="139" rx="7" fill="#E9D5FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="616.5" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="715" y="110" width="189" height="97" rx="7" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="809.5" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="729" y="124" width="189" height="97" rx="7" fill="#BBF7D0" stroke="#22C55E" stroke-width="1.4"/>
+<text x="823.5" y="176.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="743" y="138" width="189" height="97" rx="7" fill="#FED7AA" stroke="#F97316" stroke-width="1.4"/>
+<text x="837.5" y="190.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="757" y="152" width="189" height="97" rx="7" fill="#E9D5FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="851.5" y="196.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">A + B + C + D</text>
+<text x="851.5" y="213.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">separated by code</text>
+<text x="310" y="271" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">time →</text>
+<text x="67" y="120" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">f</text>
+<text x="182" y="292" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">Everyone sends at the same time,</text><text x="182" y="307" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">each in their own band.</text><text x="182" y="322" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">Radio, cable TV. In fibre: WDM.</text>
+<text x="628" y="271" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">time →</text>
+<text x="385" y="120" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">f</text>
+<text x="500" y="292" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">Everyone uses the full band,</text><text x="500" y="307" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">each in their own time slot.</text><text x="500" y="322" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">Telephone networks.</text>
+<text x="946" y="271" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">time →</text>
+<text x="703" y="120" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">f</text>
+<text x="818" y="292" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">Everyone sends together, always.</text><text x="818" y="307" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">A unique code separates them.</text><text x="818" y="322" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">3G mobile networks.</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

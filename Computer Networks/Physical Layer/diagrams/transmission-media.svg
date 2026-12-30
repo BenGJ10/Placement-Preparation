@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Transmission media: guided (wired) and unguided (wireless)</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Cables guide the signal along a path. Wireless media send it through the air.</text>
+<rect x="30" y="75" width="940" height="215" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">Guided media: cross-sections of the three cable types</text>
+<rect x="30" y="305" width="940" height="170" rx="6" fill="#F3F7FF" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="323" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="start">Unguided media: the electromagnetic spectrum</text>
+<circle cx="92" cy="185" r="23" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="92" cy="185" r="9" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+<circle cx="140" cy="185" r="23" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<circle cx="140" cy="185" r="9" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+<circle cx="116" cy="185" r="56" fill="none" stroke="#64748B" stroke-width="2"/>
+<circle cx="425" cy="185" r="56" fill="#E2E8F0" stroke="#334155" stroke-width="2"/>
+<circle cx="425" cy="185" r="44" fill="#CBD5E1" stroke="#94A3B8" stroke-width="2"/>
+<circle cx="425" cy="185" r="34" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+<circle cx="425" cy="185" r="10" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+<circle cx="732" cy="185" r="56" fill="#FFEDD5" stroke="#334155" stroke-width="2"/>
+<circle cx="732" cy="185" r="30" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/>
+<circle cx="732" cy="185" r="11" fill="#60A5FA" stroke="#2563EB" stroke-width="2"/>
+<polyline points="45.0,450.0 952.0,450.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="190" y="118" width="160" height="136" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Twisted pair</text>
+<text x="200" y="174.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">two copper wires,</text>
+<text x="200" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">twisted to cancel noise</text>
+<text x="200" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">up to 100 m</text>
+<text x="200" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">LANs, telephone lines</text>
+<rect x="497" y="118" width="160" height="136" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="507" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Coaxial</text>
+<text x="507" y="174.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">one copper core inside</text>
+<text x="507" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">a metal shield</text>
+<text x="507" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">a few hundred metres</text>
+<text x="507" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">cable TV, broadband</text>
+<rect x="802" y="118" width="155" height="136" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="812" y="158.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Optical fibre</text>
+<text x="812" y="174.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">light in a glass core,</text>
+<text x="812" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">immune to EM noise</text>
+<text x="812" y="206.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">100 km and more</text>
+<text x="812" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">backbone, undersea</text>
+<rect x="45" y="340" width="300" height="92" rx="7" fill="#DBEAFE" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="195.0" y="364.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Radio waves</text>
+<text x="195.0" y="381.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">3 kHz – 1 GHz</text>
+<text x="195.0" y="398.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">all directions, passes through walls</text>
+<text x="195.0" y="415.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">AM/FM radio, TV</text>
+<rect x="345" y="340" width="320" height="92" rx="7" fill="#E0E7FF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="505.0" y="364.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Microwaves</text>
+<text x="505.0" y="381.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1 – 300 GHz</text>
+<text x="505.0" y="398.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">more directional, needs a clear path</text>
+<text x="505.0" y="415.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Wi-Fi, mobile, satellite, Bluetooth</text>
+<rect x="665" y="340" width="290" height="92" rx="7" fill="#FEE2E2" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="810.0" y="364.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Infrared</text>
+<text x="810.0" y="381.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">300 GHz – 400 THz</text>
+<text x="810.0" y="398.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">short range, blocked by walls</text>
+<text x="810.0" y="415.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">TV remotes, sensors</text>
+<text x="48" y="466" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">lower frequency</text>
+<text x="945" y="466" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">higher frequency</text>
+<text x="988" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

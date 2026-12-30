@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="359" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">An Ethernet frame, field by field</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The header says where to go, the trailer proves nothing was damaged.</text>
+<polyline points="122.0,178.0 122.0,190.0 970.0,190.0 970.0,178.0" fill="none" stroke="#9A3412" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="30" y="85" width="92" height="84" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="76.0" y="114.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Preamble</text>
+<text x="76.0" y="131.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">+ SFD</text>
+<text x="76.0" y="148.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">8 bytes</text>
+<rect x="122" y="85" width="120" height="84" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="182.0" y="114.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Destination</text>
+<text x="182.0" y="131.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">MAC</text>
+<text x="182.0" y="148.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">6 bytes</text>
+<rect x="242" y="85" width="120" height="84" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="302.0" y="114.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Source</text>
+<text x="302.0" y="131.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">MAC</text>
+<text x="302.0" y="148.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">6 bytes</text>
+<rect x="362" y="85" width="90" height="84" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="407.0" y="122.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Type</text>
+<text x="407.0" y="139.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">2 bytes</text>
+<rect x="452" y="85" width="370" height="84" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="637.0" y="122.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Payload</text>
+<text x="637.0" y="139.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">the IP packet, 46 to 1,500 bytes</text>
+<rect x="822" y="85" width="148" height="84" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="896.0" y="114.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">FCS</text>
+<text x="896.0" y="131.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">CRC-32 check</text>
+<text x="896.0" y="148.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">4 bytes</text>
+<rect x="30" y="232" width="226" height="84" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="261.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Preamble + SFD</text>
+<text x="40" y="278.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">7 bytes of 10101010 and one</text>
+<text x="40" y="295.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">10101011: "a frame starts now"</text>
+<rect x="268" y="232" width="226" height="84" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="278" y="261.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start" xml:space="preserve">MAC addresses</text>
+<text x="278" y="278.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="start" xml:space="preserve">48 bits, e.g. 3C:52:82:4A:10:07</text>
+<text x="278" y="295.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="start" xml:space="preserve">The first 24 bits name the maker</text>
+<rect x="506" y="232" width="226" height="84" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="516" y="261.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start" xml:space="preserve">Type</text>
+<text x="516" y="278.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="start" xml:space="preserve">What is inside: 0x0800 = IPv4,</text>
+<text x="516" y="295.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="start" xml:space="preserve">0x86DD = IPv6, 0x0806 = ARP</text>
+<rect x="744" y="232" width="226" height="84" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="754" y="261.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start" xml:space="preserve">FCS</text>
+<text x="754" y="278.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="start" xml:space="preserve">The receiver recomputes the CRC.</text>
+<text x="754" y="295.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="start" xml:space="preserve">No match: it drops the frame</text>
+<text x="546" y="210" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">counted as the frame: 64 to 1,518 bytes</text>
+<text x="500" y="340" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">A payload shorter than 46 bytes is padded, so that a collision can always be detected.</text>
+<text x="988" y="351" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

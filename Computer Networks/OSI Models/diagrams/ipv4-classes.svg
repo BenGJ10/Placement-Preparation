@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The old address classes, by their first bits</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The first bits decide the class. Modern networks use CIDR instead, but interviewers still ask.</text>
+<rect x="30" y="100" width="44" height="44" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="52.0" y="127.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="84" y="100" width="44" height="44" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="106.0" y="126.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="128" y="100" width="124" height="44" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="190.0" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">network (8)</text>
+<rect x="252" y="100" width="504" height="44" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="504.0" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">host (24 bits)</text>
+<rect x="30" y="158" width="44" height="44" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="52.0" y="185.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="84" y="158" width="44" height="44" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="106.0" y="184.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="128" y="158" width="292" height="44" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="274.0" y="184.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">network (16 bits)</text>
+<rect x="420" y="158" width="336" height="44" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="588.0" y="184.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">host (16 bits)</text>
+<rect x="30" y="216" width="44" height="44" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="52.0" y="243.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="84" y="216" width="53" height="44" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="110.5" y="242.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">110</text>
+<rect x="137" y="216" width="451" height="44" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="362.5" y="242.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">network (24 bits)</text>
+<rect x="588" y="216" width="168" height="44" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="672.0" y="242.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">host (8 bits)</text>
+<rect x="30" y="274" width="44" height="44" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="52.0" y="301.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="84" y="274" width="66" height="44" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="117.0" y="300.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">1110</text>
+<rect x="150" y="274" width="606" height="44" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="453.0" y="300.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">multicast groups</text>
+<rect x="30" y="332" width="44" height="44" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="52.0" y="359.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="84" y="332" width="66" height="44" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="117.0" y="358.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">1111</text>
+<rect x="150" y="332" width="606" height="44" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="453.0" y="358.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">reserved</text>
+<text x="775" y="119" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">first number 1 – 126</text>
+<text x="775" y="136" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">16,777,214 hosts per network</text>
+<text x="775" y="177" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">first number 128 – 191</text>
+<text x="775" y="194" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">65,534 hosts per network</text>
+<text x="775" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">first number 192 – 223</text>
+<text x="775" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">254 hosts per network</text>
+<text x="775" y="293" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">first number 224 – 239</text>
+<text x="775" y="310" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">no network / host split</text>
+<text x="775" y="351" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">first number 240 – 255</text>
+<text x="775" y="368" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">no network / host split</text>
+<text x="84" y="90" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">32 bits →</text>
+<text x="500" y="402" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">127.x.x.x is kept for loopback, so class A stops at 126.</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

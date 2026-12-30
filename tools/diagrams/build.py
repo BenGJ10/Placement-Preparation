@@ -1,0 +1,14 @@
+"""Rebuild every subject's diagrams:  python3 tools/diagrams/build.py [module ...]"""
+import importlib
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+ROOT = HERE.parent.parent
+MODULES = ["cn_basics", "cn_lower_layers", "cn_upper_layers"]
+
+for name in sys.argv[1:] or MODULES:
+    mod = importlib.import_module(name)
+    mod.build(ROOT / mod.SUBJECT_DIR)
+    print(f"built {name} -> {mod.SUBJECT_DIR}")

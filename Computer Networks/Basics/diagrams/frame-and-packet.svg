@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A frame carries a packet, which carries your data</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each layer wraps what it gets from the layer above and adds its own header.</text>
+<polyline points="210.0,206.0 210.0,236.0 820.0,236.0 820.0,206.0" fill="none" stroke="#065F46" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="30" y="85" width="940" height="130" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="500.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve"></text>
+<rect x="45" y="122" width="150" height="78" rx="7" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="120.0" y="148.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Ethernet header</text>
+<text x="120.0" y="165.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">source MAC</text>
+<text x="120.0" y="182.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">destination MAC</text>
+<rect x="210" y="122" width="610" height="78" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="515.0" y="165.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve"></text>
+<rect x="220" y="132" width="165" height="58" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="302.5" y="156.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">IP header</text>
+<text x="302.5" y="173.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">source + dest. IP, TTL</text>
+<rect x="395" y="132" width="165" height="58" rx="7" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="477.5" y="156.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">TCP / UDP header</text>
+<text x="477.5" y="173.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">ports, checksum</text>
+<rect x="570" y="132" width="240" height="58" rx="7" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="690.0" y="156.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Your data</text>
+<text x="690.0" y="173.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">e.g. an HTTP request</text>
+<rect x="835" y="122" width="120" height="78" rx="7" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="895.0" y="156.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Trailer</text>
+<text x="895.0" y="173.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">CRC check</text>
+<rect x="30" y="280" width="460" height="68" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="40" y="301.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start" xml:space="preserve">MAC addresses change at every hop</text>
+<text x="40" y="318.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="start" xml:space="preserve">Each router removes the old frame and builds a new one</text>
+<text x="40" y="335.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="start" xml:space="preserve">for the next link.</text>
+<rect x="510" y="280" width="460" height="68" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="520" y="301.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="start" xml:space="preserve">IP addresses stay the same all the way</text>
+<text x="520" y="318.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="start" xml:space="preserve">They name the original sender and the final receiver</text>
+<text x="520" y="335.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="start" xml:space="preserve">(unless NAT rewrites them).</text>
+<text x="45" y="107" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">Frame (Layer 2): used on one link, rebuilt at every hop</text>
+<text x="515" y="254" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle">Packet (Layer 3): travels end to end, across networks</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
