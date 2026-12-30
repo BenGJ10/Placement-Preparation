@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Not a binary search tree</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every child is on the correct side of its parent, and still something is wrong.</text>
+<polyline points="231.1,124.8 165.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="268.9,124.8 334.5,176.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="342.1,212.2 316.5,252.1" fill="none" stroke="#DC2626" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="367.9,212.2 393.5,252.1" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<ellipse cx="250.0" cy="110.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="250.0" y="116.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5</text>
+<ellipse cx="145.0" cy="192.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="145.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="355.0" cy="192.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="355.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">8</text>
+<ellipse cx="302.5" cy="274.0" rx="24.0" ry="24.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="302.5" y="280.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">4</text>
+<ellipse cx="407.5" cy="274.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="407.5" y="280.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">9</text>
+<rect x="540" y="95" width="430" height="170" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="550" y="135.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">The whole right side of 5 must be larger than 5</text>
+<text x="550" y="155.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">4 &lt; 8, so it is correct for its parent.</text>
+<text x="550" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">But 4 &lt; 5, and it lies to the right of 5.</text>
+<text x="550" y="195.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve"></text>
+<text x="550" y="215.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Therefore pass a range downwards:</text>
+<text x="550" y="235.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">for this place, (5, 8) is permitted.</text>
+<text x="172.5" y="280" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#991B1B" text-anchor="start">4 &lt; 5 !</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
