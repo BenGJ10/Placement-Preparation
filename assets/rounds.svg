@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 214" width="1200" height="214" role="img" aria-labelledby="t d"><title id="t">A typical campus placement process</title><desc id="d">Shortlist, online test, coding round, CS core round, projects round and HR round. These notes help most with the online test, coding and CS core rounds.</desc>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 7;animation:dash 1.2s linear infinite}
+.flow-slow{stroke-dasharray:3 9;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-13}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.8);opacity:0}}
+.fade{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-40px,18px)}}
+.drift2{animation:drift2 16s ease-in-out infinite alternate}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(36px,-14px)}}
+.sweep{animation:sweep 5.5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-160px)}60%,100%{transform:translateX(760px)}}
+.act{animation:act 9.0s ease-in-out infinite}@keyframes act{0%{opacity:0}2%,15.0%{opacity:1}19.2%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#0F172A" flood-opacity=".08"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#E2E8F0"/></pattern>
+<radialGradient id="blobA"><stop offset="0" stop-color="#DBEAFE" stop-opacity=".95"/><stop offset="1" stop-color="#DBEAFE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobB"><stop offset="0" stop-color="#EDE9FE" stop-opacity=".9"/><stop offset="1" stop-color="#EDE9FE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobC"><stop offset="0" stop-color="#DCFCE7" stop-opacity=".85"/><stop offset="1" stop-color="#DCFCE7" stop-opacity="0"/></radialGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+
+</defs>
+<rect x=".75" y=".75" width="1198.5" height="212.5" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/><rect x=".75" y=".75" width="1198.5" height="212.5" rx="18" fill="url(#dots)" opacity=".55"/>
+<g class="drift"><circle cx="1050" cy="40" r="180" fill="url(#blobA)"/></g>
+<g class="drift2"><circle cx="120" cy="200" r="150" fill="url(#blobB)"/></g>
+<g class="fade" style="animation-delay:0.0s">
+<g filter="url(#sh)"><rect x="26.0" y="36" width="168" height="124" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="act" style="animation-delay:0.00s" x="26.0" y="36" width="168" height="124" rx="16" fill="#64748B" fill-opacity=".06" stroke="#64748B" stroke-width="2.5" opacity="0"/>
+<rect x="40.0" y="50" width="36" height="36" rx="10" fill="#64748B"/>
+<g transform="translate(47.0 57.0) scale(0.9167)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+  <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" />
+  <path d="M9 9l1 0" />
+  <path d="M9 13l6 0" />
+  <path d="M9 17l6 0" /></g>
+<text x="86.0" y="73.0" font-size="10.5" font-weight="800" fill="#64748B" text-anchor="start" letter-spacing="1.3">STEP 1</text>
+<text x="40.0" y="118.0" font-size="18" font-weight="800" fill="#0F172A" text-anchor="start">Shortlist</text>
+<text x="40.0" y="139.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Resume · CGPA · referral</text>
+</g>
+<path class="flow" d="M199.0 98 H213.0" stroke="#A5B4FC" stroke-width="2"/>
+<path d="M209.0 93 L215.0 98 L209.0 103" fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="fade" style="animation-delay:0.1s">
+<g filter="url(#sh)"><rect x="222.0" y="36" width="168" height="124" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="act" style="animation-delay:1.50s" x="222.0" y="36" width="168" height="124" rx="16" fill="#0284C7" fill-opacity=".06" stroke="#0284C7" stroke-width="2.5" opacity="0"/>
+<rect x="236.0" y="50" width="36" height="36" rx="10" fill="#0284C7"/>
+<g transform="translate(243.0 57.0) scale(0.9167)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 19l18 0" />
+  <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /></g>
+<text x="282.0" y="73.0" font-size="10.5" font-weight="800" fill="#0284C7" text-anchor="start" letter-spacing="1.3">STEP 2</text>
+<circle cx="372.0" cy="69" r="4" fill="#16A34A"/>
+<text x="236.0" y="118.0" font-size="18" font-weight="800" fill="#0F172A" text-anchor="start">Online test</text>
+<text x="236.0" y="139.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Aptitude · coding · MCQs</text>
+</g>
+<path class="flow" d="M395.0 98 H409.0" stroke="#A5B4FC" stroke-width="2"/>
+<path d="M405.0 93 L411.0 98 L405.0 103" fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="fade" style="animation-delay:0.2s">
+<g filter="url(#sh)"><rect x="418.0" y="36" width="168" height="124" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="act" style="animation-delay:3.00s" x="418.0" y="36" width="168" height="124" rx="16" fill="#4F46E5" fill-opacity=".06" stroke="#4F46E5" stroke-width="2.5" opacity="0"/>
+<rect x="432.0" y="50" width="36" height="36" rx="10" fill="#4F46E5"/>
+<g transform="translate(439.0 57.0) scale(0.9167)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M7 8l-4 4l4 4" />
+  <path d="M17 8l4 4l-4 4" />
+  <path d="M14 4l-4 16" /></g>
+<text x="478.0" y="73.0" font-size="10.5" font-weight="800" fill="#4F46E5" text-anchor="start" letter-spacing="1.3">STEP 3</text>
+<circle cx="568.0" cy="69" r="4" fill="#16A34A"/>
+<text x="432.0" y="118.0" font-size="18" font-weight="800" fill="#0F172A" text-anchor="start">Coding round</text>
+<text x="432.0" y="139.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">DSA, thinking aloud</text>
+</g>
+<path class="flow" d="M591.0 98 H605.0" stroke="#A5B4FC" stroke-width="2"/>
+<path d="M601.0 93 L607.0 98 L601.0 103" fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="fade" style="animation-delay:0.3s">
+<g filter="url(#sh)"><rect x="614.0" y="36" width="168" height="124" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="act" style="animation-delay:4.50s" x="614.0" y="36" width="168" height="124" rx="16" fill="#C026D3" fill-opacity=".06" stroke="#C026D3" stroke-width="2.5" opacity="0"/>
+<rect x="628.0" y="50" width="36" height="36" rx="10" fill="#C026D3"/>
+<g transform="translate(635.0 57.0) scale(0.9167)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15.5 13a3.5 3.5 0 0 0 -3.5 3.5v1a3.5 3.5 0 0 0 7 0v-1.8" />
+  <path d="M8.5 13a3.5 3.5 0 0 1 3.5 3.5v1a3.5 3.5 0 0 1 -7 0v-1.8" />
+  <path d="M17.5 16a3.5 3.5 0 0 0 0 -7h-.5" />
+  <path d="M19 9.3v-2.8a3.5 3.5 0 0 0 -7 0" />
+  <path d="M6.5 16a3.5 3.5 0 0 1 0 -7h.5" />
+  <path d="M5 9.3v-2.8a3.5 3.5 0 0 1 7 0v10" /></g>
+<text x="674.0" y="73.0" font-size="10.5" font-weight="800" fill="#C026D3" text-anchor="start" letter-spacing="1.3">STEP 4</text>
+<circle cx="764.0" cy="69" r="4" fill="#16A34A"/>
+<text x="628.0" y="118.0" font-size="18" font-weight="800" fill="#0F172A" text-anchor="start">CS core</text>
+<text x="628.0" y="139.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">OS · DBMS · CN · OOPs</text>
+</g>
+<path class="flow" d="M787.0 98 H801.0" stroke="#A5B4FC" stroke-width="2"/>
+<path d="M797.0 93 L803.0 98 L797.0 103" fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="fade" style="animation-delay:0.4s">
+<g filter="url(#sh)"><rect x="810.0" y="36" width="168" height="124" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="act" style="animation-delay:6.00s" x="810.0" y="36" width="168" height="124" rx="16" fill="#EA580C" fill-opacity=".06" stroke="#EA580C" stroke-width="2.5" opacity="0"/>
+<rect x="824.0" y="50" width="36" height="36" rx="10" fill="#EA580C"/>
+<g transform="translate(831.0 57.0) scale(0.9167)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 7m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2" />
+  <path d="M12 12l0 .01" />
+  <path d="M3 13a20 20 0 0 0 18 0" /></g>
+<text x="870.0" y="73.0" font-size="10.5" font-weight="800" fill="#EA580C" text-anchor="start" letter-spacing="1.3">STEP 5</text>
+<text x="824.0" y="118.0" font-size="18" font-weight="800" fill="#0F172A" text-anchor="start">Projects</text>
+<text x="824.0" y="139.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Your work, some design</text>
+</g>
+<path class="flow" d="M983.0 98 H997.0" stroke="#A5B4FC" stroke-width="2"/>
+<path d="M993.0 93 L999.0 98 L993.0 103" fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="fade" style="animation-delay:0.5s">
+<g filter="url(#sh)"><rect x="1006.0" y="36" width="168" height="124" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="act" style="animation-delay:7.50s" x="1006.0" y="36" width="168" height="124" rx="16" fill="#16A34A" fill-opacity=".06" stroke="#16A34A" stroke-width="2.5" opacity="0"/>
+<rect x="1020.0" y="50" width="36" height="36" rx="10" fill="#16A34A"/>
+<g transform="translate(1027.0 57.0) scale(0.9167)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+  <path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25" />
+  <path d="M12.5 15.5l2 2" />
+  <path d="M15 13l2 2" /></g>
+<text x="1066.0" y="73.0" font-size="10.5" font-weight="800" fill="#16A34A" text-anchor="start" letter-spacing="1.3">STEP 6</text>
+<text x="1020.0" y="118.0" font-size="18" font-weight="800" fill="#0F172A" text-anchor="start">HR round</text>
+<text x="1020.0" y="139.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Motivation · fit · offer</text>
+</g>
+<circle cx="375" cy="187.5" r="4" fill="#16A34A"/>
+<text x="387.0" y="192.0" font-size="12.5" font-weight="500" fill="#64748B" text-anchor="start">Where these notes help most. The order and number of rounds vary by company.</text>
+<text x="1178" y="202" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8" text-anchor="end" letter-spacing="0.6">bengj</text>
+</svg>
