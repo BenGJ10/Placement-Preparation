@@ -28,7 +28,6 @@ TILES = {
     "user": ("user", "#475569"),
     "host": ("device-desktop", "#0EA5E9"),
     "server": ("server", "#EA580C"),
-    "app": ("server-bolt", "#EA580C"),
     "router": ("router", "#7C3AED"),
     "switch": ("network", "#0891B2"),
     "bridge": ("building-bridge-2", "#0891B2"),
@@ -53,6 +52,21 @@ TILES = {
     "video": ("video", "#DB2777"),
     "game": ("device-gamepad-2", "#7C3AED"),
     "dot": ("point", "#0EA5E9"),
+    "cpu": ("cpu", "#0F766E"),
+    "ram": ("cpu-2", "#0F766E"),
+    "disk": ("database", "#0369A1"),
+    "file": ("file-text", "#16A34A"),
+    "app": ("app-window", "#2563EB"),
+    "gear": ("settings", "#475569"),
+    "power": ("power", "#DC2626"),
+    "chip": ("cpu", "#7C3AED"),
+    "users": ("users", "#475569"),
+    "box": ("box", "#0EA5E9"),
+    "clock": ("clock", "#D97706"),
+    "car": ("car", "#2563EB"),
+    "ghost": ("ghost", "#64748B"),
+    "code": ("code", "#0F172A"),
+    "philosopher": ("user", "#7C3AED"),
 }
 
 
@@ -345,7 +359,7 @@ class Diagram:
                      f'verticalAlign=middle;fontColor=#AAB7B8;" vertex="1" parent="1">'
                      f'<mxGeometry x="{self.w - 92}" y="{self.h - 22}" width="80" height="16" as="geometry"/></mxCell>')
         body = "".join(cells)
-        return (f'<mxfile host="Electron" type="device"><diagram id="{self.name}" name="{escape(self.title)}">'
+        return (f'<mxfile host="Electron" type="device"><diagram id="{self.name}" name="{html.escape(self.title, quote=True)}">'
                 f'<mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" '
                 f'arrows="1" fold="1" page="1" pageScale="1" pageWidth="{self.w}" pageHeight="{self.h}" '
                 f'background="#FFFFFF" math="0" shadow="0"><root>{body}</root></mxGraphModel></diagram></mxfile>\n')
