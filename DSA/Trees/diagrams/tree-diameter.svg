@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Diameter: one value goes up, another one is remembered</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">At node 2, the path bends: 1 + 2 = 3 edges. The parent can only extend one arm.</text>
+<polyline points="261.0,123.0 180.6,177.9" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="299.0,123.0 379.4,177.9" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="146.4,210.6 114.8,253.8" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="173.6,210.6 205.2,253.8" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="227.9,295.6 241.4,332.5" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="280.0" cy="110.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="280.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="160.0" cy="192.0" rx="23.0" ry="23.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="160.0" y="198.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="400.0" cy="192.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="400.0" y="198.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="100.0" cy="274.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="100.0" y="280.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">4</text>
+<ellipse cx="220.0" cy="274.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="220.0" y="280.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<ellipse cx="250.0" cy="356.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="250.0" y="362.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="570" y="95" width="405" height="100" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="580" y="130.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Updated: best = max(best, 1 + 2) = 3</text>
+<text x="580" y="150.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">This path is a candidate for the answer.</text>
+<text x="580" y="170.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">It bends, so nobody can extend it.</text>
+<rect x="570" y="215" width="405" height="100" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="580" y="250.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Returned: max(1, 2) + 1 = 3 nodes</text>
+<text x="580" y="270.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">The longer arm including node 2.</text>
+<text x="580" y="290.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">The parent continues to count with it.</text>
+<text x="48.0" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="start">left arm 1</text>
+<text x="194.0" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="start">right arm 2</text>
+<text x="500" y="404" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">At node 1: 3 + 1 = 4 edges, namely 7 → 5 → 2 → 1 → 3. That is the final answer.</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
