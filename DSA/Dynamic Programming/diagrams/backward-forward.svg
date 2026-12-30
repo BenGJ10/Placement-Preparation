@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">One row: the direction decides</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Only one number: 3. Which sums are possible? dp[s] = dp[s] or dp[s − 3].</text>
+<polyline points="227.0,93.0 227.0,77.0 441.0,77.0 441.0,93.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="457.0,93.0 457.0,77.0 671.0,77.0 671.0,93.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="910.0,119.0 810.0,119.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="227.0,243.0 227.0,227.0 441.0,227.0 441.0,243.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="457.0,243.0 457.0,227.0 671.0,227.0 671.0,243.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="810.0,269.0 910.0,269.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="190" y="95" width="74" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="227.0" y="125.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="264" y="95" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="301.0" y="125.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="338" y="95" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="375.0" y="125.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="412" y="95" width="74" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="449.0" y="125.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="486" y="95" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="523.0" y="125.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="560" y="95" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="597.0" y="125.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="634" y="95" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="671.0" y="125.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="708" y="95" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="745.0" y="125.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="190" y="245" width="74" height="48" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="227.0" y="275.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="264" y="245" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="301.0" y="275.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="338" y="245" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="375.0" y="275.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="412" y="245" width="74" height="48" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="449.0" y="275.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="486" y="245" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="523.0" y="275.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="560" y="245" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="597.0" y="275.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="634" y="245" width="74" height="48" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="671.0" y="275.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="708" y="245" width="74" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="745.0" y="275.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<text x="170" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">backwards</text>
+<text x="227.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="301.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">1</text>
+<text x="375.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">2</text>
+<text x="449.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">3</text>
+<text x="523.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">4</text>
+<text x="597.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">5</text>
+<text x="671.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">6</text>
+<text x="745.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">7</text>
+<text x="190" y="185" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">dp[6] looks at dp[3] before it is changed: the 3 is used once</text>
+<text x="170" y="274.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">forwards</text>
+<text x="227.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="301.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">1</text>
+<text x="375.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">2</text>
+<text x="449.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">3</text>
+<text x="523.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">4</text>
+<text x="597.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">5</text>
+<text x="671.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">6</text>
+<text x="745.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">7</text>
+<text x="190" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">dp[6] looks at the new dp[3]: the 3 is used twice</text>
+<text x="500" y="380" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Backwards: each item once (0/1). Forwards: any number of times (unbounded).</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
