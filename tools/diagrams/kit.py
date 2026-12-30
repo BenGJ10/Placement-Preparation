@@ -127,3 +127,41 @@ def uml(d, id, x, y, w, name, fields=(), methods=(), kind="class", tag=None, siz
             d.box(id + part, x, y + h, w, ph, "\n".join(rows), fill="#FFFFFF", stroke=stroke, color="#1E293B", mono=True, align="left", size=size)
             h += ph
     return h
+
+
+def inherit(d, parent, bus, children, dashed=False):
+    """Children joined on one horizontal line (y = bus) that ends in a hollow triangle at the parent (x, y)."""
+    px, py = parent
+    for x, y in children:
+        d.line([(x, y), (x, bus)], dashed=dashed)
+    xs = [x for x, _ in children] + [px]
+    d.line([(min(xs), bus), (max(xs), bus)], dashed=dashed)
+    d.line([(px, bus), (px, py)], head="inherit", dashed=dashed)
+
+
+def arr(d, a, b, color=HOT, width=2, dashed=False):
+    d.line([a, b], color=color, width=width, arrow=True, dashed=dashed)
+
+
+def obj(d, id, x, y, w, name, fields, kind="object"):
+    """An object on the heap: title and field values. Returns its height."""
+    return uml(d, id, x, y, w, name, fields, (), kind, tag="")
+
+
+def var(d, id, x, y, name, w=110, h=40, kind="grey"):
+    """A variable on the stack that holds a reference."""
+    f, s, c = _UML[kind]
+    d.box(id, x, y, w, h, name, fill=f, stroke=s, color=c, header=True, size=13)
+
+
+def chip(d, id, x, y, w, h, text, kind, size=12, header=True, dashed=False):
+    f, s, c = _UML[kind]
+    d.box(id, x, y, w, h, text, fill=f, stroke=s, color=c, header=header, size=size, dashed=dashed)
+
+
+def steps(d, items, y=100, x=30, w=215, gap=25, h=120):
+    """Boxes in a row joined by arrows. items = [(text, style)]."""
+    for i, (text, style) in enumerate(items):
+        d.box(f"st{i}", x + i * (w + gap), y, w, h, text, **style)
+        if i:
+            arr(d, (x + i * (w + gap) - gap + 1, y + h / 2), (x + i * (w + gap) - 2, y + h / 2), width=2.4)

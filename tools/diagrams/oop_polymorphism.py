@@ -1,19 +1,10 @@
 """Diagrams for OOPs/Polymorphism."""
 from gen import Diagram
 from kit import *
-from kit import uml, _UML
+from kit import _UML
 
 SUBJECT_DIR = "OOPs"
 W = 1000
-
-
-def inherit(d, parent, bus, children, dashed=False):
-    """Children joined on one horizontal line (y = bus) that ends in a hollow triangle at the parent (x, y)."""
-    px, py = parent
-    for x, y in children:
-        if x != px:
-            d.line([(x, y), (x, bus), (px, bus)], dashed=dashed)
-    d.line([(px, max(y for x, y in children) if any(x == px for x, _ in children) else bus), (px, py)], head="inherit", dashed=dashed)
 
 
 def overriding(OUT):
@@ -95,5 +86,48 @@ def overriding(OUT):
     d.write(OUT)
 
 
+
+def polymorphism(OUT):
+    C = lambda s, **k: dict(s, **dict(dict(align="center"), **k))
+    d = Diagram("polymorphism-kinds", "Two kinds of polymorphism", W, 390, "The same name each time. The difference is who chooses, and when.")
+    chip(d, "p", 380, 78, 240, 44, "Polymorphism", "grey", 16); d.line([(440, 122), (440, 142), (257, 142), (257, 160)], arrow=True); d.line([(560, 122), (560, 142), (742, 142), (742, 160)], arrow=True)
+    chip(d, "a", 57, 162, 400, 48, "Overloading\ncompile time, early binding", "class", 14); chip(d, "b", 542, 162, 400, 48, "Overriding\nrun time, late binding", "sub", 14)
+    d.box("a1", 57, 220, 400, 70, "print(int n)\nprint(String s)\nprint(String s, int copies)", **CODE); d.box("b1", 542, 220, 400, 70, "Payment.pay()\n  UpiPayment.pay()\n  CardPayment.pay()", **CODE)
+    d.box("a2", 57, 300, 400, 58, "The compiler chooses\nby the arguments: print(\"hello\") → print(String)", **BLUEBOX); d.box("b2", 542, 300, 400, 58, "The JVM chooses\nby the object: p.pay() → CardPayment.pay()", **OKBOX); d.write(OUT)
+
+    d = Diagram("polymorphic-call", "The caller knows only the common type", W, 370, "total += e.salary();   The same line works for every kind of employee.")
+    chip(d, "c", 40, 165, 210, 66, "Payroll\nList<Employee>", "grey", 14); h = uml(d, "e", 390, 85, 220, "Employee", (), ["+ salary() {abstract}"], "abstract"); d.line([(250, 185), (320, 185), (320, 120), (390, 120)], head="uses", dashed=True)
+    for i, (n, m, k) in enumerate((("FullTime", "return base", "sub"), ("Hourly", "return hours × rate", "sub"), ("Intern", "return 10000", "sub"), ("Freelancer", "added later", "object"))): uml(d, f"k{i}", 285 + i * 178, 255, 166, n, (), [m], k, tag="", size=11)
+    inherit(d, (500, 85 + h), 222, [(368 + i * 178, 255) for i in range(4)])
+    d.box("n", 690, 90, 280, 78, "A new kind of employee\nPayroll doesn't change. If salary() is\nmissing, the compiler says so.", **OKBOX); d.note(145, 262, "knows none of the\nclasses on the right", size=12, color="#166534", weight="bold", anchor="middle"); d.write(OUT)
+
+    d = Diagram("overload-resolution", "f(5): which version is called?", W, 330, "The compiler goes through the phases and stops at the first one that has a match.")
+    for i, (n, a, e, k) in enumerate((("0  Exact match", "f(int)", "nothing to convert", "sub"), ("1  Widening", "f(long), f(double)", "int → long → float → double", "class"), ("2  Boxing", "f(Integer), f(Object)", "int → Integer → Object", "abstract"), ("3  Varargs", "f(int...)", "the last resort", "interface"))):
+        x = 30 + i * 240; chip(d, f"h{i}", x, 85, 215, 42, n, k, 15); d.box(f"c{i}", x, 135, 215, 44, a, **C(CODE, size=13)); d.box(f"e{i}", x, 187, 215, 40, e, **C(STEP, header=False))
+        if i: d.line([(x - 24, 106), (x - 2, 106)], color=HOT, width=2.4, arrow=True)
+    d.box("n", 30, 248, 935, 50, "Several matches in the same phase? The most specific one wins: String before Object. If none is more specific, the call is ambiguous and doesn't compile.", **C(WARN, header=False, size=12)); d.write(OUT)
+
+    d = Diagram("invoke-instructions", "What the compiler writes into the bytecode", W, 350, "Two instructions leave the decision to the JVM, two have already decided.")
+    d.group("l", "plain", 25, 75, 465, 245, "Late binding: the object decides"); d.group("r", "plain", 510, 75, 465, 245, "Early binding: already decided")
+    for i, (n, a, k) in enumerate((("invokevirtual", "payment.pay()        type is a class", "sub"), ("invokeinterface", "list.add(\"Ben\")      type is an interface", "sub"), ("invokespecial", "new Upi(), super.pay()", "grey"), ("invokestatic", "Math.max(3, 7)", "grey"))):
+        x = 45 + (i // 2) * 485; y = 110 + (i % 2) * 105; chip(d, f"i{i}", x, y, 425, 38, n, k, 15); d.box(f"e{i}", x, y + 44, 425, 38, a, **CODE)
+    d.write(OUT)
+
+    d = Diagram("method-table", "How the table of Dog is built", W, 360, "An overridden method replaces the entry in the same position. New methods are added at the end.")
+    d.group("a", "plain", 60, 75, 330, 250, "Table of Animal"); d.group("b", "plain", 610, 75, 330, 250, "Table of Dog")
+    for i, (m, c, e, k) in enumerate((("0  eat", "Animal.eat", "Dog.eat", "interface"), ("1  sleep", "Animal.sleep", "Animal.sleep", "class"), ("2  bark", None, "Dog.bark", "sub"))):
+        y = 112 + i * 66
+        if c: chip(d, f"a{i}", 80, y, 290, 50, f"{m}\n→ {c}", "class", 14)
+        chip(d, f"b{i}", 630, y, 290, 50, f"{m}\n→ {e}", k, 14); d.line([(372, y + 25), (628, y + 25)], color=("#EA580C", "#2563EB", "#16A34A")[i], width=2, arrow=True, dashed=i != 0) if c else None
+        d.note(500, y + 16, ("replaced", "copied", "new")[i], size=13, color=("#9A3412", "#1E3A8A", "#166534")[i], weight="bold", anchor="middle")
+    d.note(225, 292, "a.eat() means: run entry 0\nof the object's table", size=12, anchor="middle"); d.write(OUT)
+
+    d = Diagram("double-dispatch", "Double dispatch: two calls, two decisions", W, 330, "Shape first = new Circle(), second = new Square();   first.meet(second)")
+    for i, (x, t, k) in enumerate(((40, "Caller\nfirst.meet(second)", "grey"), (375, "Circle.meet(other)\nreturn other.meetCircle()", "class"), (710, "Square.meetCircle()\n\"circle meets square\"", "sub"))): chip(d, f"b{i}", x, 115, 250, 66, t, k, 14)
+    arr(d, (290, 148), (373, 148), HOT, 2.6); arr(d, (625, 148), (708, 148), HOT, 2.6); d.note(332, 105, "① decided by first", size=12, color=HOT, weight="bold", anchor="middle"); d.note(667, 105, "② decided by second", size=12, color=HOT, weight="bold", anchor="middle")
+    d.box("n1", 375, 205, 250, 70, "Now it is clear:\nthe first one is a circle, and this\nis passed on in the method name", **C(BLUEBOX)); d.box("n2", 710, 205, 250, 70, "Now both are known:\na circle meets a square", **C(OKBOX)); d.box("n0", 40, 205, 250, 70, "A single call\nwould look only at the object\nbefore the dot", **C(WARN)); d.write(OUT)
+
+
 def build(root):
     overriding(root / "Polymorphism" / "diagrams")
+    polymorphism(root / "Polymorphism" / "diagrams")

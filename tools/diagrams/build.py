@@ -6,7 +6,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parent.parent
-MODULES = ["cn_basics", "cn_lower_layers", "cn_upper_layers", "os_basics", "os_scheduling", "os_memory"]
+MODULES = ["cn_basics", "cn_lower_layers", "cn_upper_layers", "os_basics", "os_scheduling", "os_memory",
+           "oop_basics", "oop_inheritance", "oop_polymorphism", "oop_design"]
 
 for name in sys.argv[1:] or MODULES:
     mod = importlib.import_module(name)

@@ -153,10 +153,10 @@ def banner():
 
 # --------------------------------------------------------------------------------------- roadmap
 SUBJECTS = [
-    ("OOPs", "Classes, inheritance, polymorphism", "Virtual functions · Keywords", "Smart pointers · SOLID", "components", "#7C3AED"),
+    ("OOPs", "Classes, inheritance, polymorphism", "Interfaces · SOLID", "Design patterns, all in Java", "components", "#7C3AED"),
     ("DSA", "Arrays, linked lists, trees, graphs", "Sorting · Searching · Recursion", "Dynamic programming patterns", "binary-tree-2", "#4F46E5"),
     ("DBMS", "ER model, keys, normalization", "SQL · Joins · Indexes", "Transactions · Locking", "database", "#C026D3"),
-    ("Operating Systems", "Processes, scheduling, memory", "Synchronization · Deadlocks", "Paging · Virtual memory", "cpu", "#EA580C"),
+    ("Operating Systems", "Processes, scheduling, memory", "Synchronization · Deadlocks", "Paging · File systems", "cpu", "#EA580C"),
     ("Computer Networks", "OSI and TCP/IP, IP addressing", "Subnetting · Routing · TCP/UDP", "DNS · HTTP/HTTPS · DHCP", "world", "#0284C7"),
     ("System Design", "Scalability, caching, databases", "Architecture patterns", "Case studies (separate repo)", "sitemap", "#16A34A"),
 ]
