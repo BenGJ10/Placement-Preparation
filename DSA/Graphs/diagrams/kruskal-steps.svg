@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Kruskal: the cheapest edge first</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Edges sorted by weight. Take an edge if it connects two different groups.</text>
+<rect x="50" y="90" width="110" height="33" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="105.0" y="111.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A – C</text>
+<rect x="170" y="90" width="50" height="33" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="195.0" y="111.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="50" y="131" width="110" height="33" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="105.0" y="152.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">B – C</text>
+<rect x="170" y="131" width="50" height="33" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="195.0" y="152.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="50" y="172" width="110" height="33" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="105.0" y="193.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D – E</text>
+<rect x="170" y="172" width="50" height="33" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="195.0" y="193.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="50" y="213" width="110" height="33" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="105.0" y="234.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">A – B</text>
+<rect x="170" y="213" width="50" height="33" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="195.0" y="234.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="50" y="254" width="110" height="33" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="105.0" y="275.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">B – D</text>
+<rect x="170" y="254" width="50" height="33" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="195.0" y="275.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="50" y="295" width="110" height="33" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="105.0" y="316.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B – E</text>
+<rect x="170" y="295" width="50" height="33" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="195.0" y="316.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="50" y="336" width="110" height="33" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="105.0" y="357.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">C – D</text>
+<rect x="170" y="336" width="50" height="33" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="195.0" y="357.9" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">8</text>
+<text x="245" y="112" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">take</text>
+<text x="560" y="112" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">{A C} {B} {D} {E}</text>
+<text x="245" y="153" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">take</text>
+<text x="560" y="153" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">{A B C} {D} {E}</text>
+<text x="245" y="194" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">take</text>
+<text x="560" y="194" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">{A B C} {D E}</text>
+<text x="245" y="235" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="start">skip: same group</text>
+<text x="560" y="235" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">{A B C} {D E}</text>
+<text x="245" y="276" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">take: finished, 4 edges</text>
+<text x="560" y="276" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">{A B C D E}</text>
+<text x="245" y="317" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">not needed any more</text>
+<text x="560" y="317" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="245" y="358" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">not needed any more</text>
+<text x="560" y="358" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="560" y="82" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">groups in Union-Find</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
