@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The terms of a tree</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every node except the root has exactly one parent.</text>
+<polyline points="320.2,116.6 221.6,174.4" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="359.8,116.6 458.4,174.4" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="185.1,204.5 146.2,250.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="214.9,204.5 253.8,250.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="465.1,204.5 426.2,250.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="279.0,290.2 295.2,328.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="40.0,105.0 640.0,105.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="40.0,187.0 640.0,187.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="40.0,269.0 640.0,269.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="40.0,351.0 640.0,351.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<ellipse cx="340.0" cy="105.0" rx="23.0" ry="23.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="340.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="200.0" cy="187.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="200.0" y="193.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="480.0" cy="187.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="480.0" y="193.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<ellipse cx="130.0" cy="269.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="130.0" y="275.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="270.0" cy="269.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="270.0" y="275.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">E</text>
+<ellipse cx="410.0" cy="269.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="410.0" y="275.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">F</text>
+<ellipse cx="305.0" cy="351.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="305.0" y="357.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">G</text>
+<rect x="740" y="90" width="235" height="250" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="750" y="134.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Looking at B</text>
+<text x="750" y="153.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">parent: A</text>
+<text x="750" y="172.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">children: D and E</text>
+<text x="750" y="191.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">sibling: C</text>
+<text x="750" y="210.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">ancestor: A</text>
+<text x="750" y="229.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">subtree: B, D, E, G</text>
+<text x="750" y="248.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">depth: 1 (from above)</text>
+<text x="750" y="267.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">height: 2 (down to G)</text>
+<text x="750" y="286.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve"></text>
+<text x="750" y="305.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Green: leaves</text>
+<text x="655" y="110" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">depth 0</text>
+<text x="655" y="192" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">depth 1</text>
+<text x="655" y="274" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">depth 2</text>
+<text x="655" y="356" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">depth 3</text>
+<text x="372.0" y="98" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">root</text>
+<text x="442.0" y="261" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">leaf</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

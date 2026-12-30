@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Asking the children</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">depth(node) = max(left, right) + 1. The answers come from the bottom to the top.</text>
+<polyline points="281.2,123.3 200.4,180.5" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="318.8,123.3 399.6,180.5" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="193.3,213.8 225.6,259.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<ellipse cx="300.0" cy="110.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="300.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="180.0" cy="195.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="180.0" y="201.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="420.0" cy="195.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="420.0" y="201.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="240.0" cy="280.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="240.0" y="286.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="640" y="90" width="335" height="200" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="650" y="128.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Always the same recipe</text>
+<text x="650" y="147.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">1. Empty tree: return 0</text>
+<text x="650" y="166.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">2. l = answer of the left child</text>
+<text x="650" y="185.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">3. r = answer of the right child</text>
+<text x="650" y="204.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">4. combine them: max(l, r) + 1</text>
+<text x="650" y="223.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="650" y="242.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">For the sum: l + r + value</text>
+<text x="650" y="261.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">For the number of nodes: l + r + 1</text>
+<text x="330.0" y="116" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">returns 3</text>
+<text x="210.0" y="201" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">returns 2</text>
+<text x="450.0" y="201" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">returns 1</text>
+<text x="270.0" y="286" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">returns 1</text>
+<text x="300" y="350" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Node 1 only sees two numbers: 2 and 1. It doesn't need to know more.</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
