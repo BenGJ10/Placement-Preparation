@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="479" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The child may promise more, never less</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Everyone who works with a Payment must be able to work with any child of it. All three rules follow from this.</text>
+<rect x="25" y="75" width="306" height="330" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Access: same or wider</text>
+<rect x="347" y="75" width="306" height="330" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="357" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Return type: same or a subtype</text>
+<rect x="669" y="75" width="306" height="330" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="679" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Checked exceptions: same, fewer or none</text>
+<polyline points="49.0,245.0 49.0,116.0" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="307.0,116.0 307.0,245.0" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="70" y="112" width="215" height="34" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="177.5" y="133.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">public</text>
+<rect x="70" y="158" width="215" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="177.5" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">protected</text>
+<rect x="70" y="204" width="215" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="177.5" y="225.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">package (no keyword)</text>
+<rect x="70" y="250" width="215" height="34" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="177.5" y="271.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">private: can't be overridden</text>
+<rect x="367" y="112" width="266" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="500.0" y="136.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Parent:  Shape copy()</text>
+<rect x="367" y="164" width="266" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="500.0" y="188.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓  Circle copy()    a Circle is a Shape</text>
+<rect x="367" y="212" width="266" height="40" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="500.0" y="236.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕  Object copy()    not always a Shape</text>
+<rect x="367" y="260" width="266" height="40" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="500.0" y="284.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕  int → long    primitives must match</text>
+<rect x="689" y="112" width="266" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="822.0" y="136.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Parent:  read() throws IOException</text>
+<rect x="689" y="164" width="266" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="822.0" y="188.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓  throws FileNotFoundException, or nothing</text>
+<rect x="689" y="212" width="266" height="40" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="822.0" y="236.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕  throws Exception    wider</text>
+<rect x="689" y="260" width="266" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="822.0" y="284.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓  unchecked ones are always allowed</text>
+<rect x="39" y="322" width="278" height="70" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Why? Code that may call pay() on a</text>
+<text x="49" y="361.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Payment must not find it locked when</text>
+<text x="49" y="378.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">the object is a child.</text>
+<rect x="361" y="322" width="278" height="70" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="371" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Why? The caller stores the result in</text>
+<text x="371" y="361.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">a Shape variable. Called covariant</text>
+<text x="371" y="378.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">return type.</text>
+<rect x="683" y="322" width="278" height="70" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="693" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Why? The caller has a catch block for</text>
+<text x="693" y="361.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">IOException only. A bigger surprise</text>
+<text x="693" y="378.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">would go uncaught.</text>
+<text x="49" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#16A34A" text-anchor="middle">ok</text>
+<text x="307" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="middle">no</text>
+<text x="500" y="438" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Name and parameters must be exactly the same. Otherwise it is a new method (overloading), and @Override reports it.</text>
+<text x="988" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
