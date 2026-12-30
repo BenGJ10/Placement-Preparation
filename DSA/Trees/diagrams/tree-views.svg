@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Rows and columns</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Left child: column − 1. Right child: column + 1.</text>
+<polyline points="140.0,90.0 140.0,350.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="240.0,90.0 240.0,350.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="340.0,90.0 340.0,350.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="440.0,90.0 440.0,350.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="540.0,90.0 540.0,350.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="322.2,136.1 259.3,192.6" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="357.8,136.1 420.7,192.6" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="222.2,226.1 159.3,282.6" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="256.2,227.7 304.5,280.8" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="423.8,227.7 375.5,280.8" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="457.8,226.1 520.7,282.6" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="340.0" cy="120.0" rx="24.0" ry="24.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="340.0" y="126.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="240.0" cy="210.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="240.0" y="216.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="440.0" cy="210.0" rx="24.0" ry="24.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="440.0" y="216.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="140.0" cy="300.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="140.0" y="306.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">4</text>
+<ellipse cx="322.0" cy="300.0" rx="18.0" ry="18.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="322.0" y="306.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5</text>
+<ellipse cx="358.0" cy="300.0" rx="18.0" ry="18.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="358.0" y="306.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">6</text>
+<ellipse cx="540.0" cy="300.0" rx="24.0" ry="24.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="540.0" y="306.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="640" y="85" width="335" height="74" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="650" y="117.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Right view: 1 3 7 (green)</text>
+<text x="650" y="136.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">the last one of each level</text>
+<rect x="640" y="172" width="335" height="74" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="650" y="204.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Top view: 4 2 1 3 7</text>
+<text x="650" y="223.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">the first one of each column</text>
+<rect x="640" y="259" width="335" height="74" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="650" y="291.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Bottom view: 4 2 6 3 7</text>
+<text x="650" y="310.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">the last one of each column</text>
+<text x="140" y="372" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">−2</text>
+<text x="240" y="372" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">−1</text>
+<text x="340" y="372" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">0</text>
+<text x="440" y="372" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">1</text>
+<text x="540" y="372" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">2</text>
+<text x="60" y="377" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">column</text>
+<text x="640" y="372" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">5 and 6 share column 0.</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
