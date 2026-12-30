@@ -1,293 +1,300 @@
 # Understand Backtracking
 
-Backtracking is a recursive technique where we:
-
-* build solution step by step
-* check validity at each step
-* if invalid, undo the choice (backtrack)
-
-It is used when we need to explore all valid combinations/permutations/configurations.
+> **TL;DR:** Backtracking tries out all possibilities systematically: **choose** something, **explore** further, **undo** the choice. It is a depth-first search through the tree of decisions. If you notice early that a path can't work, you cut it off (**pruning**). It solves subsets, permutations, combinations, N-Queens and Sudoku. Exponential, therefore only for small inputs.
 
 ---
 
-## Backtracking vs Recursion
+## 1. The Idea
 
-All backtracking uses recursion, but not all recursion is backtracking.
-
-Recursion:
-
-* solves smaller subproblems
-
-Backtracking:
-
-* tries choices
-* validates constraints
-* undoes choices
-
----
-
-## Core Pattern
+You are in a maze. At every junction, you choose a path. If it turns out to be a dead end, you go back to the last junction and take the next one. The crucial point is **going back**: afterwards, everything has to be as it was before.
 
 ```cpp
 void backtrack(state) {
-    if (goal reached) {
-        save answer;
-        return;
-    }
-
-    for (choice in possible choices) {
-        if (!isValid(choice, state)) continue;
-
-        apply(choice, state);      // choose
-        backtrack(updated state);  // explore
-        undo(choice, state);       // un-choose
+    if (finished) { save the solution; return; }
+    for (each possible choice) {
+        if (not allowed) continue;          // pruning
+        make the choice;                    // 1. choose
+        backtrack(next state);              // 2. explore
+        undo the choice;                    // 3. undo
     }
 }
 ```
 
-The `undo` step is the heart of backtracking.
+Three questions lead to every solution: **What do I choose at each level? What are the options? When am I finished?**
 
 ---
 
-## Mental Model
+## 2. Subsets
 
-Think of decision tree:
+*All subsets of {1, 2, 3}.* For each element there are two options: in or out.
 
-* each level = decision position
-* each branch = one choice
-* leaves = complete configurations
+![Each path through the tree is one subset](diagrams/subsets-tree.svg)
 
-Backtracking = DFS on this decision tree with pruning.
-
----
-
-## Example 1: Generate All Subsets
-
-### Problem
-
-Given array `nums`, return all subsets.
-
-### Code
+<sub>Editable source: [`subsets-tree.drawio`](diagrams/subsets-tree.drawio)</sub>
 
 ```cpp
-void solve(int idx, vector<int>& nums, vector<int>& cur, vector<vector<int>>& ans) {
-    if (idx == nums.size()) {
-        ans.push_back(cur);
-        return;
-    }
-
-    // not pick
-    solve(idx + 1, nums, cur, ans);
-
-    // pick
-    cur.push_back(nums[idx]);
-    solve(idx + 1, nums, cur, ans);
-    cur.pop_back(); // undo
-}
-```
-
-Complexity:
-
-* Time: `O(2^n * n)` (to store subsets)
-* Space: `O(n)` recursion stack (excluding output)
-
----
-
-## Example 2: Permutations
-
-### Idea
-
-At each index, choose one unused element.
-
-### Code
-
-```cpp
-void permute(vector<int>& nums, vector<int>& cur, vector<int>& used, vector<vector<int>>& ans) {
-    if (cur.size() == nums.size()) {
-        ans.push_back(cur);
-        return;
-    }
-
-    for (int i = 0; i < nums.size(); i++) {
-        if (used[i]) continue;
-
-        used[i] = 1;
-        cur.push_back(nums[i]);
-
-        permute(nums, cur, used, ans);
-
-        cur.pop_back();   // undo
-        used[i] = 0;      // undo
+void subsets(const vector<int>& a, int start, vector<int>& current, vector<vector<int>>& out) {
+    out.push_back(current);                              // every node is a solution
+    for (int i = start; i < a.size(); i++) {
+        current.push_back(a[i]);                         // choose
+        subsets(a, i + 1, current, out);                 // only elements after it
+        current.pop_back();                              // undo
     }
 }
 ```
 
-Complexity: `O(n! * n)`
-
----
-
-## Example 3: N-Queens
-
-### Problem
-
-Place `n` queens on `n x n` board such that no two attack each other.
-
-Choices:
-
-* place queen in one valid column of current row
-
-Constraints:
-
-* same column
-* main diagonal
-* anti-diagonal
-
-Pruning invalid placements is critical.
-
----
-
-## Backtracking + Pruning
-
-Backtracking without pruning explores huge search space.
-
-Pruning means:
-
-* reject impossible branch early
-* avoid exploring full subtree
-
-For N-Queens, if a queen placement is unsafe, stop immediately.
-
----
-
-## Example 4: Sudoku Solver
-
-Backtracking approach:
-
-1. find empty cell
-2. try digits 1..9
-3. check row/col/subgrid validity
-4. recurse
-5. if failure, undo and try next digit
-
-This is classic constraint satisfaction.
-
----
-
-## Backtracking State Design
-
-Good state design improves speed:
-
-* current path / board
-* index/position
-* constraint tracking arrays/sets
-
-Examples:
-
-* `used[]` for permutations
-* `col[]`, `diag1[]`, `diag2[]` for N-Queens
-* bitmasks for fast validity checks
-
----
-
-## Duplicate Handling Pattern
-
-In problems with duplicates (e.g., Subsets II, Permutations II):
-
-1. sort input
-2. skip duplicates carefully
-
-Example condition:
-
 ```cpp
-if (i > idx && nums[i] == nums[i - 1]) continue;
+vector<int> a = {1, 2, 3}, current;
+vector<vector<int>> out;
+subsets(a, 0, current, out);
+for (auto& s : out) { cout << "{"; for (int x : s) cout << x; cout << "} "; }
+cout << "\n";
 ```
 
-This prevents repeated outputs.
+```text
+{} {1} {12} {123} {13} {2} {23} {3}
+```
+
+**What is `start` for?** It ensures that {1, 2} arises but not also {2, 1}. Since only later elements are taken, each subset appears once. There are 2ⁿ subsets, and the time is O(n · 2ⁿ).
 
 ---
 
-## Backtracking vs DP
+## 3. Permutations
 
-| Aspect | Backtracking | DP |
-|--------|--------------|----|
-| Goal | enumerate/search | optimize/count |
-| State reuse | usually little | explicit memoization |
-| Nature | tree exploration | overlapping subproblems |
-| Typical output | all valid answers | best value / number of ways |
+*All orders.* Now the order matters, so at each level, **all unused** elements are options:
 
-Sometimes both combine (memoized DFS).
+```cpp
+void permute(vector<int>& a, int pos, vector<vector<int>>& out) {
+    if (pos == a.size()) { out.push_back(a); return; }
+    for (int i = pos; i < a.size(); i++) {
+        swap(a[pos], a[i]);                              // a[i] comes to this position
+        permute(a, pos + 1, out);
+        swap(a[pos], a[i]);                              // undo
+    }
+}
+```
+
+n! orders, O(n · n!) time. n = 10 is still possible (3.6 million), n = 13 isn't any more.
 
 ---
 
-## How to Identify Backtracking Problems
+## 4. Combinations with a Sum
 
-Look for:
+*Which combinations of {2, 3, 6, 7} have the sum 7? Each number may be used any number of times.*
 
-* “Generate all...”
-* “Find all possible...”
-* “Can we place/arrange... under constraints?”
-* “Return all combinations/permutations/subsets”
+```cpp
+void combine(const vector<int>& a, int start, int rest,
+             vector<int>& cur, vector<vector<int>>& out) {
+    if (rest == 0) { out.push_back(cur); return; }
+    for (int i = start; i < a.size(); i++) {
+        if (a[i] > rest) break;                          // pruning: a is sorted
+        cur.push_back(a[i]);
+        combine(a, i, rest - a[i], cur, out);            // i and not i + 1: may be used again
+        cur.pop_back();
+    }
+}
+```
 
-If output size itself is exponential, backtracking is often expected.
+```cpp
+vector<int> a = {2, 3, 6, 7}, cur;
+vector<vector<int>> out;
+combine(a, 0, 7, cur, out);
+for (auto& s : out) { for (int x : s) cout << x << " "; cout << "| "; }
+cout << "\n";
+```
+
+```text
+2 2 3 | 7 |
+```
+
+**A single character decides:**
+
+| Next call | Meaning |
+|---|---|
+| `i + 1` | Each element at most once |
+| `i` | Any number of times |
+| `0` with a "used" list | Order matters |
+
+---
+
+## 5. Duplicates in the Input
+
+*Subsets of {1, 2, 2} without repetition.* Sort, and at **the same level** skip equal values:
+
+```cpp
+void uniqueSubsets(const vector<int>& a, int start,
+                   vector<int>& cur, vector<vector<int>>& out) {
+    out.push_back(cur);
+    for (int i = start; i < a.size(); i++) {
+        if (i > start && a[i] == a[i - 1]) continue;     // same value, same level
+        cur.push_back(a[i]);
+        uniqueSubsets(a, i + 1, cur, out);
+        cur.pop_back();
+    }
+}
+```
+
+**Why `i > start` and not `i > 0`?** The first 2 may be followed by the second 2 at the *next* level ({2, 2} is a valid subset). Only two branches with the same value next to each other would be a repetition.
+
+---
+
+## 6. N-Queens
+
+*Place n queens on an n × n board so that none attacks another.* In every row there is exactly one, so each level decides about a row. For fast checking, remember occupied columns and diagonals:
+
+![A solution for four queens, and what the diagonals have in common](diagrams/n-queens.svg)
+
+<sub>Editable source: [`n-queens.drawio`](diagrams/n-queens.drawio)</sub>
+
+- Diagonal ↘: row − column is constant
+- Diagonal ↙: row + column is constant
+
+```cpp
+int queens(int n, int row, vector<bool>& col, vector<bool>& d1, vector<bool>& d2) {
+    if (row == n) return 1;
+    int count = 0;
+    for (int c = 0; c < n; c++) {
+        if (col[c] || d1[row - c + n] || d2[row + c]) continue;          // attacked
+        col[c] = d1[row - c + n] = d2[row + c] = true;
+        count += queens(n, row + 1, col, d1, d2);
+        col[c] = d1[row - c + n] = d2[row + c] = false;                  // undo
+    }
+    return count;
+}
+int totalQueens(int n) {
+    vector<bool> col(n), d1(2 * n), d2(2 * n);
+    return queens(n, 0, col, d1, d2);
+}
+```
+
+```cpp
+cout << totalQueens(4) << " " << totalQueens(8) << "\n";
+```
+
+```text
+2 92
+```
+
+**What does pruning bring?** For n = 8, there are 8⁸ ≈ 16.8 million arrangements with one queen per row. Because hopeless ones are cut off immediately, only about 2,000 positions are visited.
+
+**Sudoku** works in the same way: choice = digit for the next empty cell, allowed = not yet in the row, column and box.
+
+---
+
+## 7. Searching in a Grid
+
+*Can the word be found in the grid of letters?* Mark the visited cell so that it isn't used twice, and restore it afterwards:
+
+```cpp
+bool find(vector<string>& g, const string& w, int r, int c, int k) {
+    if (k == w.size()) return true;
+    if (r < 0 || c < 0 || r >= g.size() || c >= g[0].size() || g[r][c] != w[k]) return false;
+    char saved = g[r][c];
+    g[r][c] = '#';                                                       // visited
+    bool ok = find(g, w, r + 1, c, k + 1) || find(g, w, r - 1, c, k + 1)
+           || find(g, w, r, c + 1, k + 1) || find(g, w, r, c - 1, k + 1);
+    g[r][c] = saved;                                                     // undo
+    return ok;
+}
+bool wordSearch(vector<string> g, const string& w) {
+    for (int r = 0; r < g.size(); r++)
+        for (int c = 0; c < g[0].size(); c++)
+            if (find(g, w, r, c, 0)) return true;
+    return false;
+}
+```
+
+---
+
+## 8. Backtracking or Dynamic Programming?
+
+| | Backtracking | DP |
+|---|---|---|
+| Asked for | **All** solutions, or one concrete one | The **number**, the **best** value, yes/no |
+| Same subproblems | Rarely | Often: store them |
+| Effort | Exponential | Usually polynomial |
+| n | ≤ about 20 | Up to thousands |
+
+"Give me *all* combinations" → backtracking. "*How many* combinations are there?" → DP.
 
 ---
 
 ## Common Mistakes
 
-* forgetting undo step
-* wrong base condition
-* modifying shared container incorrectly
-* not pruning invalid states
-* duplicate outputs due to no sorting/skip logic
-* copying large state too often (slow)
+| Mistake | Consequence |
+|---|---|
+| Forgetting to undo | Later solutions contain remains of earlier ones |
+| Saving a reference to `current` | All results change together. Save a copy |
+| `i + 1` and `i` mixed up | Elements are used too often or too rarely |
+| Pruning too late | Unnecessary work. Check before the call |
 
 ---
 
-## Interview Questions
+## Practice
 
-### Q1. Why is backtracking usually exponential?
-
-Because it explores a branching decision tree.
-
----
-
-### Q2. What is pruning?
-
-Cutting branches early when constraints fail.
-
----
-
-### Q3. Why do we undo after recursive call?
-
-To restore state before trying next choice.
-
----
-
-### Q4. When should we use backtracking vs DP?
-
-Use backtracking for enumeration/constraints; use DP for repeated subproblems with optimal/count objective.
+| # | Problem | Difficulty |
+|--:|---|---|
+| 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium |
+| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium |
+| 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium |
+| 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium |
+| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium |
+| 77 | [Combinations](https://leetcode.com/problems/combinations/) | Medium |
+| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium |
+| 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium |
+| 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium |
+| 93 | [Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/) | Medium |
+| 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium |
+| 37 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard |
+| 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard |
 
 ---
 
-## Practice Problems
+## Key Takeaways
 
-* [Subsets](https://leetcode.com/problems/subsets/)
-* [Subsets II](https://leetcode.com/problems/subsets-ii/)
-* [Permutations](https://leetcode.com/problems/permutations/)
-* [Permutations II](https://leetcode.com/problems/permutations-ii/)
-* [Combination Sum](https://leetcode.com/problems/combination-sum/)
-* [N-Queens](https://leetcode.com/problems/n-queens/)
-* [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/)
-* [Word Search](https://leetcode.com/problems/word-search/)
+- Choose, explore, undo.
+
+- `i + 1`: once. `i`: any number of times. All unused ones: permutations.
+
+- Duplicates: sort and skip equal values at the same level.
+
+- Pruning early is what makes it fast.
+
+---
+
+## Test yourself
+
+<details>
+<summary>1. What are the three steps of backtracking?</summary>
+
+Make a choice, explore further, undo the choice.
+</details>
+
+<details>
+<summary>2. How many subsets and how many permutations does a set with n elements have?</summary>
+
+2ⁿ subsets and n! permutations.
+</details>
+
+<details>
+<summary>3. How do you avoid repetitions when the input contains duplicates?</summary>
+
+Sort, and skip an element that equals its predecessor at the same level: `i > start && a[i] == a[i-1]`.
+</details>
+
+<details>
+<summary>4. How do you recognize a diagonal in N-Queens?</summary>
+
+On one kind, row − column is constant, on the other one row + column.
+</details>
+
+<details>
+<summary>5. When do you use DP instead of backtracking?</summary>
+
+When only the number or the best value is asked for and the same subproblems occur repeatedly.
+</details>
 
 ---
 
-## Summary
-
-* Backtracking = choose -> explore -> undo
-* Best modeled as DFS over decision tree
-* Pruning is essential for performance
-* State design and duplicate handling are key
-* One of the most frequently asked recursion topics
-
----
+[← Prev: Introduction to Recursion](Introduction%20to%20Recursion.md) · [Subject index](../README.md) · [Next: Recursion to Iteration →](Recursion%20to%20Iteration.md)

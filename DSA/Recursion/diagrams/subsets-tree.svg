@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">All subsets of {1, 2, 3}</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">At each node, the current set is saved. Then add one of the later elements.</text>
+<polyline points="500.0,118.0 260.0,167.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="500.0,118.0 570.0,167.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="500.0,118.0 790.0,167.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="260.0,203.0 150.0,252.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="260.0,203.0 370.0,252.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="570.0,203.0 570.0,252.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="150.0,288.0 150.0,337.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="452" y="82" width="96" height="36" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="105.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">{}</text>
+<rect x="212" y="167" width="96" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="260.0" y="190.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">{1}</text>
+<rect x="522" y="167" width="96" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="570.0" y="190.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">{2}</text>
+<rect x="742" y="167" width="96" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="790.0" y="190.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">{3}</text>
+<rect x="102" y="252" width="96" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="150.0" y="275.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">{1,2}</text>
+<rect x="322" y="252" width="96" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="370.0" y="275.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">{1,3}</text>
+<rect x="522" y="252" width="96" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="570.0" y="275.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">{2,3}</text>
+<rect x="102" y="337" width="96" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="150.0" y="360.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">{1,2,3}</text>
+<rect x="700" y="260" width="270" height="110" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="710" y="291.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Only later elements</text>
+<text x="710" y="310.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">{2, 1} would be the same as {1, 2}.</text>
+<text x="710" y="329.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The variable `start` prevents it.</text>
+<text x="710" y="348.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">2³ = 8 nodes, 8 subsets</text>
+<text x="390.0" y="144.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="start">+1</text>
+<text x="545.0" y="144.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="start">+2</text>
+<text x="655.0" y="144.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="start">+3</text>
+<text x="215.0" y="229.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="start">+2</text>
+<text x="325.0" y="229.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="start">+3</text>
+<text x="580.0" y="229.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="start">+3</text>
+<text x="160.0" y="314.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="start">+3</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
