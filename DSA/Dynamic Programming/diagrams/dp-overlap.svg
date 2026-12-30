@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The same questions again and again</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">ways(5) = ways(4) + ways(3). Orange and violet: calculated several times.</text>
+<polyline points="91.0,316.0 45.0,350.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="91.0,316.0 137.0,350.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="183.0,248.0 91.0,282.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="183.0,248.0 229.0,282.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="367.0,248.0 321.0,282.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="367.0,248.0 413.0,282.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="275.0,180.0 183.0,214.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="275.0,180.0 367.0,214.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="551.0,248.0 505.0,282.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="551.0,248.0 597.0,282.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="643.0,180.0 551.0,214.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="643.0,180.0 689.0,214.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="459.0,112.0 275.0,146.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="459.0,112.0 643.0,146.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="14.0" y="350.0" width="62" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="45.0" y="371.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">ways(1)</text>
+<rect x="106.0" y="350.0" width="62" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="137.0" y="371.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">ways(0)</text>
+<rect x="60.0" y="282.0" width="62" height="34" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="91.0" y="303.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">ways(2)</text>
+<rect x="198.0" y="282.0" width="62" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="229.0" y="303.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">ways(1)</text>
+<rect x="152.0" y="214.0" width="62" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="183.0" y="235.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">ways(3)</text>
+<rect x="290.0" y="282.0" width="62" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="321.0" y="303.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">ways(1)</text>
+<rect x="382.0" y="282.0" width="62" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="413.0" y="303.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">ways(0)</text>
+<rect x="336.0" y="214.0" width="62" height="34" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="367.0" y="235.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">ways(2)</text>
+<rect x="244.0" y="146.0" width="62" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="275.0" y="167.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">ways(4)</text>
+<rect x="474.0" y="282.0" width="62" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="505.0" y="303.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">ways(1)</text>
+<rect x="566.0" y="282.0" width="62" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="597.0" y="303.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">ways(0)</text>
+<rect x="520.0" y="214.0" width="62" height="34" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="551.0" y="235.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">ways(2)</text>
+<rect x="658.0" y="214.0" width="62" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="689.0" y="235.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">ways(1)</text>
+<rect x="612.0" y="146.0" width="62" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="643.0" y="167.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">ways(3)</text>
+<rect x="428.0" y="78.0" width="62" height="34" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="459.0" y="99.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">ways(5)</text>
+<rect x="740" y="80" width="235" height="80" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="750" y="106.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Without remembering</text>
+<text x="750" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">15 calls for ways(5)</text>
+<text x="750" y="144.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">2.7 million for ways(30)</text>
+<rect x="740" y="180" width="235" height="62" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="750" y="206.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">With remembering</text>
+<text x="750" y="225.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">6 and 31 calculations</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

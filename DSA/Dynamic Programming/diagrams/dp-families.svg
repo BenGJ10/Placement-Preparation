@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Families of DP problems</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">What does somebody need to know in order to continue? This is the state.</text>
+<rect x="25" y="85" width="230" height="38" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="140.0" y="109.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Linear</text>
+<rect x="25" y="125" width="230" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="140.0" y="149.4" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dp[i]</text>
+<rect x="265" y="85" width="230" height="38" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="380.0" y="109.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Grid</text>
+<rect x="265" y="125" width="230" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="380.0" y="149.4" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dp[row][col]</text>
+<rect x="505" y="85" width="230" height="38" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="620.0" y="109.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Knapsack</text>
+<rect x="505" y="125" width="230" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="620.0" y="149.4" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dp[i][sum]</text>
+<rect x="745" y="85" width="230" height="38" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="860.0" y="109.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Two strings</text>
+<rect x="745" y="125" width="230" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="860.0" y="149.4" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dp[i][j]</text>
+<rect x="25" y="245" width="230" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="140.0" y="269.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Ending at i</text>
+<rect x="25" y="285" width="230" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="140.0" y="309.4" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dp[i]</text>
+<rect x="265" y="245" width="230" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="380.0" y="269.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">State machine</text>
+<rect x="265" y="285" width="230" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="380.0" y="309.4" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dp[day][state]</text>
+<rect x="505" y="245" width="230" height="38" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="620.0" y="269.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Range</text>
+<rect x="505" y="285" width="230" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="620.0" y="309.4" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dp[left][right]</text>
+<rect x="745" y="245" width="230" height="38" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="860.0" y="269.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Tree or set</text>
+<rect x="745" y="285" width="230" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="860.0" y="309.4" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">dp[node], dp[mask]</text>
+<text x="140" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">stairs, robber, coins</text>
+<text x="380" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">paths, squares</text>
+<text x="620" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">partition, target sum</text>
+<text x="860" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">LCS, edit distance</text>
+<text x="140" y="347" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">longest increasing subseq.</text>
+<text x="380" y="347" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">stocks</text>
+<text x="620" y="347" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">matrix chain, balloons</text>
+<text x="860" y="347" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="middle">robber III, salesman</text>
+<text x="500" y="402" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">Time = number of states × work per state</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
