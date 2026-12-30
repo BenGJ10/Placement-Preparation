@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">User mode and kernel mode</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The CPU itself enforces the border. Dangerous instructions work only in kernel mode.</text>
+<rect x="30" y="75" width="940" height="140" rx="6" fill="#F3F7FF" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="start">User mode: restricted</text>
+<rect x="30" y="265" width="940" height="140" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="283" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Kernel mode: full access to the hardware</text>
+<polyline points="300.0,188.0 300.0,300.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="500.0,302.0 500.0,190.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="60" y="115" width="155" height="70" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="137.5" y="145.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Browser</text>
+<text x="137.5" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">own memory only</text>
+<rect x="230" y="115" width="155" height="70" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="307.5" y="145.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Editor</text>
+<text x="307.5" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">own memory only</text>
+<rect x="400" y="115" width="155" height="70" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="477.5" y="145.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Game</text>
+<text x="477.5" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">own memory only</text>
+<rect x="60" y="305" width="495" height="70" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="307.5" y="335.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Kernel</text>
+<text x="307.5" y="352.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">scheduler, memory manager, file systems, device drivers</text>
+<rect x="600" y="105" width="345" height="92" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="610" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Not allowed here</text>
+<text x="610" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">talk to devices directly, turn off interrupts,</text>
+<text x="610" y="163.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">change page tables. Trying it raises an error,</text>
+<text x="610" y="180.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">and the kernel usually ends the program.</text>
+<rect x="600" y="295" width="345" height="92" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="610" y="319.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Why two modes?</text>
+<text x="610" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">A crash in user mode ends one program.</text>
+<text x="610" y="353.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">A crash in kernel mode stops the whole</text>
+<text x="610" y="370.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">machine (blue screen, kernel panic).</text>
+<text x="310" y="244" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">system call, interrupt or error</text>
+<text x="510" y="244" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start">return</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

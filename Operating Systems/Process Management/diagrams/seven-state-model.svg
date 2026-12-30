@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The seven-state model: with swapping</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">When RAM is short, the medium-term scheduler moves whole processes to disk.</text>
+<rect x="30" y="75" width="940" height="190" rx="6" fill="#F3F7FF" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="start">In main memory</text>
+<rect x="30" y="290" width="940" height="125" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="308" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Swapped out to disk</text>
+<rect x="50" y="120" width="150" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="125.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">New</text>
+<rect x="250" y="120" width="150" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="325.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Ready</text>
+<rect x="500" y="120" width="150" height="46" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="575.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Running</text>
+<rect x="790" y="120" width="150" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="865.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Terminated</text>
+<rect x="640" y="200" width="150" height="46" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="715.0" y="227.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Blocked</text>
+<rect x="250" y="335" width="150" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="325.0" y="362.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Suspended Ready</text>
+<rect x="640" y="335" width="150" height="46" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="715.0" y="362.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Suspended Blocked</text>
+<polyline points="203.0,143.0 247.0,143.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="403.0,143.0 497.0,143.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="653.0,143.0 787.0,143.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="620.5,169.0 669.5,197.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="630.4" y="173.0" width="29.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="645.0" y="188.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">I/O</text>
+<polyline points="637.0,223.0 460.0,223.0 368.9,169.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="517.9" y="213.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="548.5" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">I/O done</text>
+<polyline points="325.0,169.0 325.0,332.0" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="278.4" y="240.5" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="325.0" y="255.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">swap in / out</text>
+<polyline points="715.0,249.0 715.0,332.0" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="684.4" y="280.5" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="715.0" y="295.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">swap out</text>
+<polyline points="637.0,358.0 403.0,358.0" fill="none" stroke="#16A34A" stroke-width="2" marker-end="url(#arrg)"/>
+<rect x="444.6" y="348.0" width="150.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="520.0" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">I/O done while on disk</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

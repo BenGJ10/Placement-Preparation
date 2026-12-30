@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Reading a file: function calls or messages?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The same request in a monolithic kernel and in a microkernel.</text>
+<rect x="30" y="75" width="940" height="125" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">Monolithic: 1 trip into the kernel</text>
+<rect x="30" y="220" width="940" height="145" rx="6" fill="#F0FBFD" stroke="#0891B2" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="238" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="start">Microkernel: several messages and process switches</text>
+<rect x="55" y="115" width="135" height="56" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="122.5" y="138.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">App</text>
+<text x="122.5" y="155.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">read()</text>
+<rect x="308" y="115" width="135" height="56" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="375.5" y="147.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">File system</text>
+<rect x="561" y="115" width="135" height="56" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="628.5" y="147.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Disk driver</text>
+<rect x="814" y="115" width="135" height="56" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="881.5" y="147.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Disk</text>
+<rect x="60" y="252" width="165" height="50" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="142.5" y="272.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">App</text>
+<text x="142.5" y="289.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">read()</text>
+<rect x="370" y="252" width="165" height="50" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="452.5" y="272.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">File server</text>
+<text x="452.5" y="289.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">(a process)</text>
+<rect x="680" y="252" width="165" height="50" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="762.5" y="272.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Disk driver</text>
+<text x="762.5" y="289.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">(a process)</text>
+<rect x="60" y="318" width="785" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="452.5" y="338.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Microkernel: passes every message on</text>
+<polyline points="193.0,143.0 305.0,143.0" fill="none" stroke="#545B64" stroke-width="2" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="208.8" y="133.0" width="80.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="249.0" y="148.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">system call</text>
+<polyline points="446.0,143.0 558.0,143.0" fill="none" stroke="#545B64" stroke-width="2" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="455.4" y="133.0" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="502.0" y="148.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">function call</text>
+<polyline points="699.0,143.0 811.0,143.0" fill="none" stroke="#545B64" stroke-width="2" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="228.0,277.0 367.0,277.0" fill="none" stroke="#EA580C" stroke-width="2" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="270.1" y="267.0" width="54.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="297.5" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">message</text>
+<polyline points="538.0,277.0 677.0,277.0" fill="none" stroke="#EA580C" stroke-width="2" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="580.1" y="267.0" width="54.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="607.5" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">message</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

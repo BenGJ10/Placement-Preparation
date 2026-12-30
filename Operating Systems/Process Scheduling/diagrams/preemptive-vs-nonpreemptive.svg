@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A short, urgent job arrives while a long one is running</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">P1 needs 10 ms. P2 is urgent, needs 2 ms and arrives at time 3.</text>
+<polyline points="366.0,80.0 366.0,275.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="180" y="95" width="620" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="490.0" y="119.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="800" y="95" width="124" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="862.0" y="119.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="180" y="161" width="744" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="552.0" y="182.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">P2 waits 7 ms: nobody may interrupt P1. Fine for a report that prints at night, bad for a mouse click.</text>
+<rect x="180" y="235" width="186" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="273.0" y="259.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="366" y="235" width="124" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="428.0" y="259.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="490" y="235" width="434" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="707.0" y="259.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="180" y="301" width="744" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="552.0" y="322.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">P2 runs at once. P1 finishes 2 ms later, plus the small cost of two extra context switches.</text>
+<text x="30" y="121" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Non-preemptive</text>
+<text x="180" y="150" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="800" y="150" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">10</text>
+<text x="924" y="150" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">12</text>
+<text x="30" y="261" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Preemptive</text>
+<text x="180" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="366" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">3</text>
+<text x="490" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">5</text>
+<text x="924" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">12</text>
+<text x="372" y="88" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">P2 arrives</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

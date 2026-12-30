@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Safe, unsafe and deadlocked</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">An unsafe state is not yet a deadlock. It means that the system can no longer rule one out.</text>
+<rect x="30" y="85" width="420" height="280" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="240.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve"></text>
+<rect x="230" y="120" width="200" height="210" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="330.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve"></text>
+<rect x="270" y="200" width="120" height="100" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="330.0" y="255.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">Deadlock</text>
+<rect x="500" y="108" width="90" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="545.0" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Process</text>
+<rect x="590" y="108" width="90" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="635.0" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Maximum</text>
+<rect x="680" y="108" width="90" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="725.0" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Has now</text>
+<rect x="770" y="108" width="110" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="825.0" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Still needs</text>
+<rect x="500" y="136" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="545.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">P0</text>
+<rect x="590" y="136" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="635.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="680" y="136" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="725.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="770" y="136" width="110" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="825.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="500" y="164" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="545.0" y="182.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="590" y="164" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="635.0" y="182.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="680" y="164" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="725.0" y="182.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="770" y="164" width="110" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="825.0" y="182.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="500" y="192" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="545.0" y="210.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="590" y="192" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="635.0" y="210.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">9</text>
+<rect x="680" y="192" width="90" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="725.0" y="210.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="770" y="192" width="110" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="825.0" y="210.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="500" y="236" width="470" height="60" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="510" y="261.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Free: 3 → safe</text>
+<text x="510" y="278.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">P1 (needs 2) finishes → 5 free, P0 (needs 5) finishes → 10 free, then P2</text>
+<rect x="500" y="306" width="470" height="60" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="510" y="331.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Now give 1 more to P2 → free: 2 → unsafe</text>
+<text x="510" y="348.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">P1 finishes → 4 free. But P0 needs 5 and P2 needs 6: nobody can go on</text>
+<text x="120" y="230" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534" text-anchor="middle">Safe</text>
+<text x="330" y="160" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#92400E" text-anchor="middle">Unsafe</text>
+<text x="500" y="98" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">12 tape drives, 3 processes</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

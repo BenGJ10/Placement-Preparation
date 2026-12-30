@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Kinds of computer memory</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">RAM is the workbench, ROM holds the start-up instructions, and the disk is the cupboard.</text>
+<polyline points="500.0,134.0 280.0,160.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="500.0,134.0 805.0,160.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="280.0,214.0 145.0,250.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="280.0,214.0 415.0,250.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="145.0,304.0 85.0,340.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="145.0,304.0 210.0,340.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="415.0,304.0 330.0,340.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="415.0,304.0 420.0,340.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="415.0,304.0 515.0,340.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="415.0,304.0 615.0,340.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="400" y="80" width="200" height="54" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="111.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Memory</text>
+<rect x="180" y="160" width="200" height="54" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="280.0" y="182.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Primary</text>
+<text x="280.0" y="199.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">the CPU reads it directly</text>
+<rect x="690" y="160" width="230" height="54" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="805.0" y="182.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Secondary</text>
+<text x="805.0" y="199.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">HDD, SSD, optical disc</text>
+<rect x="60" y="250" width="170" height="54" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="145.0" y="272.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">RAM</text>
+<text x="145.0" y="289.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">volatile</text>
+<rect x="330" y="250" width="170" height="54" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="415.0" y="272.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">ROM</text>
+<text x="415.0" y="289.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">keeps its content</text>
+<rect x="30" y="340" width="110" height="54" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="85.0" y="362.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">SRAM</text>
+<text x="85.0" y="379.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">CPU cache</text>
+<rect x="155" y="340" width="110" height="54" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="210.0" y="362.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">DRAM</text>
+<text x="210.0" y="379.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">main memory</text>
+<rect x="290" y="340" width="80" height="54" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="330.0" y="362.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">PROM</text>
+<text x="330.0" y="379.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">once</text>
+<rect x="380" y="340" width="80" height="54" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="420.0" y="362.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">EPROM</text>
+<text x="420.0" y="379.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">UV light</text>
+<rect x="470" y="340" width="90" height="54" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="515.0" y="362.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">EEPROM</text>
+<text x="515.0" y="379.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">electrical</text>
+<rect x="570" y="340" width="90" height="54" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="615.0" y="362.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Flash</text>
+<text x="615.0" y="379.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">in blocks</text>
+<rect x="700" y="250" width="270" height="144" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="710" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">How each one stores a bit</text>
+<text x="710" y="292.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">SRAM: a flip-flop of about 6 transistors.</text>
+<text x="710" y="309.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Fast, needs no refresh, takes more space.</text>
+<text x="710" y="326.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve"></text>
+<text x="710" y="343.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">DRAM: one transistor and a tiny capacitor.</text>
+<text x="710" y="360.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">The charge leaks, so it is refreshed</text>
+<text x="710" y="377.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">many times a second.</text>
+<text x="500" y="424" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Flash is a kind of EEPROM. It also stores the data in SSDs, USB sticks and phones.</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

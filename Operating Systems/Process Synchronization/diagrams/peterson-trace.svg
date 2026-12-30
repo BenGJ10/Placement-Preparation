@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="459" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Peterson's solution when both want to enter at once</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">flag says "I want in". turn says "but you may go first". Whoever writes turn last has to wait.</text>
+<rect x="30" y="85" width="50" height="33" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="55.0" y="105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">step</text>
+<rect x="80" y="85" width="230" height="33" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="195.0" y="105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">P0</text>
+<rect x="310" y="85" width="230" height="33" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="425.0" y="105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="540" y="85" width="100" height="33" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="590.0" y="105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">flag[0]</text>
+<rect x="640" y="85" width="100" height="33" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="690.0" y="105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">flag[1]</text>
+<rect x="740" y="85" width="70" height="33" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="775.0" y="105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">turn</text>
+<rect x="30" y="118" width="50" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55.0" y="138.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="80" y="118" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="195.0" y="138.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">flag[0] = true</text>
+<rect x="310" y="118" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="138.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="540" y="118" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="138.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="640" y="118" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="138.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="740" y="118" width="70" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="775.0" y="138.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="30" y="151" width="50" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55.0" y="171.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="80" y="151" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="195.0" y="171.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="310" y="151" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="171.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">flag[1] = true</text>
+<rect x="540" y="151" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="171.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="640" y="151" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="171.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="740" y="151" width="70" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="775.0" y="171.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="30" y="184" width="50" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55.0" y="204.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="80" y="184" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="195.0" y="204.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">turn = 1</text>
+<rect x="310" y="184" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="204.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="540" y="184" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="204.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="640" y="184" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="204.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="740" y="184" width="70" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="775.0" y="204.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="30" y="217" width="50" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55.0" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="80" y="217" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="195.0" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="310" y="217" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">turn = 0</text>
+<rect x="540" y="217" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="640" y="217" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="740" y="217" width="70" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="775.0" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="30" y="250" width="50" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55.0" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="80" y="250" width="230" height="33" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="195.0" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">flag[1] but turn is 0: enters</text>
+<rect x="310" y="250" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="540" y="250" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="640" y="250" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="740" y="250" width="70" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="775.0" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="30" y="283" width="50" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55.0" y="303.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="80" y="283" width="230" height="33" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="195.0" y="303.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">in the critical section</text>
+<rect x="310" y="283" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="303.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">flag[0] and turn 0: waits</text>
+<rect x="540" y="283" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="303.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="640" y="283" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="303.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="740" y="283" width="70" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="775.0" y="303.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="30" y="316" width="50" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="80" y="316" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="195.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">flag[0] = false</text>
+<rect x="310" y="316" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="540" y="316" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="640" y="316" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="740" y="316" width="70" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="775.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="30" y="349" width="50" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55.0" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">8</text>
+<rect x="80" y="349" width="230" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="195.0" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="310" y="349" width="230" height="33" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="425.0" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">flag[0] is false: enters</text>
+<rect x="540" y="349" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="640" y="349" width="100" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">T</text>
+<rect x="740" y="349" width="70" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="775.0" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="830" y="85" width="145" height="296" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="840" y="143.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Why it is safe</text>
+<text x="840" y="160.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Both can't pass the</text>
+<text x="840" y="177.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">loop together: turn</text>
+<text x="840" y="194.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">has only one value,</text>
+<text x="840" y="211.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">0 or 1.</text>
+<text x="840" y="228.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="840" y="245.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Why nobody waits</text>
+<text x="840" y="262.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">for ever</text>
+<text x="840" y="279.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">When P0 comes back</text>
+<text x="840" y="296.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">it sets turn = 1,</text>
+<text x="840" y="313.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">which lets P1 go</text>
+<text x="840" y="330.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">first.</text>
+<text x="500" y="412" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">P1 wrote turn last (step 4), so P1 is the polite one: P0 enters first.</text>
+<text x="500" y="434" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">T = true, F = false. The loop is: while (flag[other] &amp;&amp; turn == other) wait;</text>
+<text x="988" y="451" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

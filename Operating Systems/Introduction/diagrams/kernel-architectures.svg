@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="479" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Monolithic, microkernel and hybrid</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The question is always the same: how much runs in kernel mode?</text>
+<rect x="30" y="75" width="304" height="375" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Monolithic: Linux, BSD</text>
+<rect x="348" y="75" width="304" height="375" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="358" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Microkernel: QNX, Minix, seL4</text>
+<rect x="666" y="75" width="304" height="375" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="676" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Hybrid: Windows NT, macOS</text>
+<polyline points="38.0,236.0 326.0,236.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="356.0,236.0 644.0,236.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="674.0,236.0 962.0,236.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="42" y="105" width="278" height="31" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="181.0" y="124.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Applications</text>
+<rect x="42" y="245" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="110.0" y="264.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Scheduler</text>
+<rect x="184" y="245" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="252.0" y="264.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Memory</text>
+<rect x="42" y="281" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="110.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">File systems</text>
+<rect x="184" y="281" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="252.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Network</text>
+<rect x="42" y="317" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="110.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Device drivers</text>
+<rect x="184" y="317" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="252.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">IPC</text>
+<rect x="42" y="370" width="280" height="68" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="52" y="392.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Fast: parts call each other directly</text>
+<text x="52" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">A faulty driver can stop the whole</text>
+<text x="52" y="424.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">system.</text>
+<rect x="360" y="105" width="136" height="31" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="428.0" y="124.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Applications</text>
+<rect x="502" y="105" width="136" height="31" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="570.0" y="124.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">File server</text>
+<rect x="360" y="141" width="136" height="31" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="428.0" y="160.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Network server</text>
+<rect x="502" y="141" width="136" height="31" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="570.0" y="160.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Driver</text>
+<rect x="360" y="177" width="278" height="31" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="499.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Driver</text>
+<rect x="360" y="245" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="428.0" y="264.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Scheduler</text>
+<rect x="502" y="245" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="570.0" y="264.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Memory</text>
+<rect x="360" y="281" width="278" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="499.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">IPC</text>
+<rect x="360" y="370" width="280" height="68" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="370" y="392.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Robust: a crashed driver is restarted</text>
+<text x="370" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Every request becomes messages</text>
+<text x="370" y="424.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">between processes, which costs time.</text>
+<rect x="678" y="105" width="136" height="31" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="746.0" y="124.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Applications</text>
+<rect x="820" y="105" width="136" height="31" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="888.0" y="124.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Some drivers</text>
+<rect x="678" y="141" width="278" height="31" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="817.0" y="160.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Some services</text>
+<rect x="678" y="245" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="746.0" y="264.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Scheduler</text>
+<rect x="820" y="245" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="888.0" y="264.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Memory</text>
+<rect x="678" y="281" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="746.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">File systems</text>
+<rect x="820" y="281" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="888.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Network</text>
+<rect x="678" y="317" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="746.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Most drivers</text>
+<rect x="820" y="317" width="136" height="31" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="888.0" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">IPC</text>
+<rect x="678" y="370" width="280" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="688" y="392.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">A compromise: structured like a micro-</text>
+<text x="688" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">kernel, but most parts stay in the</text>
+<text x="688" y="424.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">kernel for speed.</text>
+<text x="168" y="228" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#DC2626" text-anchor="middle">user mode</text>
+<text x="500" y="228" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#DC2626" text-anchor="middle">user mode</text>
+<text x="818" y="228" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#DC2626" text-anchor="middle">user mode</text>
+<text x="988" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">First fit, best fit, worst fit</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Holes of 100, 500, 200, 300 and 600 KB. Four processes arrive: 212, 417, 112 and 426 KB.</text>
+<rect x="200" y="95" width="34.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="217.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">100</text>
+<rect x="248.0" y="95" width="170.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="333.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="248.0" y="95" width="72.08" height="50" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="284.04" y="124.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">212</text>
+<rect x="320.08" y="95" width="38.080000000000005" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="339.12" y="124.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">112</text>
+<rect x="432.0" y="95" width="68.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="466.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">200</text>
+<rect x="514.0" y="95" width="102.00000000000001" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="565.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">300</text>
+<rect x="630.0" y="95" width="204.00000000000003" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="732.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="630.0" y="95" width="141.78" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="700.89" y="124.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">417</text>
+<rect x="850" y="101" width="125" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="912.5" y="124.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">426 KB must wait</text>
+<rect x="200" y="193" width="34.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="217.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">100</text>
+<rect x="248.0" y="193" width="170.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="333.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="248.0" y="193" width="141.78" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="318.89" y="222.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">417</text>
+<rect x="432.0" y="193" width="68.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="466.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="432.0" y="193" width="38.080000000000005" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="451.04" y="222.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">112</text>
+<rect x="514.0" y="193" width="102.00000000000001" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="565.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="514.0" y="193" width="72.08" height="50" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="550.04" y="222.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">212</text>
+<rect x="630.0" y="193" width="204.00000000000003" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="732.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="630.0" y="193" width="144.84" height="50" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="702.42" y="222.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">426</text>
+<rect x="850" y="199" width="125" height="38" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="912.5" y="222.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">all four fit</text>
+<rect x="200" y="291" width="34.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="217.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">100</text>
+<rect x="248.0" y="291" width="170.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="333.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="248.0" y="291" width="141.78" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="318.89" y="320.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">417</text>
+<rect x="432.0" y="291" width="68.0" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="466.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">200</text>
+<rect x="514.0" y="291" width="102.00000000000001" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="565.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">300</text>
+<rect x="630.0" y="291" width="204.00000000000003" height="50" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="732.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="630.0" y="291" width="72.08" height="50" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="666.04" y="320.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">212</text>
+<rect x="702.08" y="291" width="38.080000000000005" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="721.12" y="320.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">112</text>
+<rect x="850" y="297" width="125" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="912.5" y="320.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">426 KB must wait</text>
+<text x="30" y="119" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">First fit</text>
+<text x="30" y="137" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">the first hole that is </text><text x="30" y="152" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">big enough</text>
+<text x="418.0" y="160" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">176 left</text>
+<text x="834.0" y="160" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">183 left</text>
+<text x="30" y="217" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Best fit</text>
+<text x="30" y="235" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">the smallest hole that is </text><text x="30" y="250" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">big enough</text>
+<text x="418.0" y="258" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">83 left</text>
+<text x="500.0" y="258" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">88 left</text>
+<text x="616.0" y="258" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">88 left</text>
+<text x="834.0" y="258" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">174 left</text>
+<text x="30" y="315" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Worst fit</text>
+<text x="30" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">the largest hole</text>
+<text x="418.0" y="356" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">83 left</text>
+<text x="834.0" y="356" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">276 left</text>
+<text x="500" y="398" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Best fit wins here, but not always: it leaves many tiny holes. First fit is the fastest and works about as well in practice.</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

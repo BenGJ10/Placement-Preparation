@@ -54,3 +54,56 @@ def sequence(d, actors, rows, top=80, step=44, gap=40, prefix="s", width=140, he
                 d.note(xb + 8 * s, y + 5, "✕ lost", size=12, color=BAD, weight="bold", anchor="start" if s > 0 else "end")
         y += step
     return y
+
+
+# ---------------------------------------------------------------- operating systems
+PROC = {"P1": ("#DBEAFE", "#3B82F6"), "P2": ("#DCFCE7", "#22C55E"), "P3": ("#FFEDD5", "#F97316"), "P4": ("#F3E8FF", "#A855F7"),
+        "P5": ("#FCE7F3", "#EC4899"), "idle": ("#F8FAFC", "#CBD5E1")}
+
+
+def gantt(d, x, y, segments, scale, h=40, prefix="g", ticks=True, size=13):
+    """Gantt chart. segments = [(process, start, end)]; scale = pixels per time unit. Returns the right edge."""
+    for i, (n, a, b) in enumerate(segments):
+        fill, stroke = PROC.get(n, PROC["idle"])
+        d.box(f"{prefix}{i}", x + a * scale, y, (b - a) * scale, h, n, fill=fill, stroke=stroke, color="#0F172A", header=True, size=size)
+    if ticks:
+        for t in sorted({s for _, a, b in segments for s in (a, b)}):
+            d.note(x + t * scale, y + h + 15, str(t), size=11, color=GREY, anchor="middle")
+    return x + segments[-1][2] * scale
+
+
+def column(d, prefix, x, y, w, cells):
+    """Stacked boxes, for memory pictures. cells = [(height, text, style)]. Returns the y below the last one."""
+    for i, (h, text, style) in enumerate(cells):
+        d.box(f"{prefix}{i}", x, y, w, h, text, **style)
+        y += h
+    return y
+
+
+def table(d, prefix, x, y, widths, rows, h=30, head=None, hot=(), size=12, mono=False):
+    """A simple table. head = column titles; hot = {(row, col)} cells to highlight."""
+    if head:
+        cx = x
+        for c, (w, t) in enumerate(zip(widths, head)):
+            d.box(f"{prefix}h{c}", cx, y, w, h, t, fill="#1E293B", stroke="#1E293B", color="#F1F5F9", header=True, size=size); cx += w
+        y += h
+    for r, row_ in enumerate(rows):
+        cx = x
+        for c, (w, t) in enumerate(zip(widths, row_)):
+            st = dict(OKBOX, align="center") if (r, c) in hot else dict(INFO, align="center", header=c == 0)
+            d.box(f"{prefix}{r}_{c}", cx, y, w, h, str(t), **dict(st, size=size, mono=mono)); cx += w
+        y += h
+    return y
+
+
+FREE = dict(fill="#F8FAFC", stroke="#94A3B8", color="#64748B", dashed=True, size=12)
+KERNEL = dict(fill="#1E293B", stroke="#1E293B", color="#F1F5F9", header=True, size=12)
+
+
+def proc(n, **kw):
+    fill, stroke = PROC[n]
+    return dict(dict(fill=fill, stroke=stroke, color="#0F172A", header=True, size=12), **kw)
+
+
+def state(d, id, x, y, label, kind="app", w=120, h=48):
+    d.box(id, x, y, w, h, label, **layer(kind, size=13))

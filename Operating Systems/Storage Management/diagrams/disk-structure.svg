@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Inside a hard disk</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Access time = seek time + rotational delay + transfer time</text>
+<circle cx="230" cy="235" r="140" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="230" cy="235" r="112" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="230" cy="235" r="84" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="230" cy="235" r="56" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="230" cy="235" r="22" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.2"/>
+<circle cx="230" cy="235" r="98" fill="none" stroke="#EA580C" stroke-width="4"/>
+<polyline points="254.0,235.0 370.0,235.0" fill="none" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="247.0,252.0 329.0,334.0" fill="none" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="230.0,259.0 230.0,375.0" fill="none" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="213.0,252.0 131.0,334.0" fill="none" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="206.0,235.0 90.0,235.0" fill="none" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="213.0,218.0 131.0,136.0" fill="none" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="230.0,211.0 230.0,95.0" fill="none" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="247.0,218.0 329.0,136.0" fill="none" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="440.0,110.0 300.0,166.0" fill="none" stroke="#0F172A" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="388.0,246.0 330.0,240.0" fill="none" stroke="#EA580C" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="388.0,326.0 300.0,300.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="580" y="85" width="395" height="74" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="590" y="109.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Seek time: 3 – 10 ms</text>
+<text x="590" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">The arm moves to the right track. The largest part,</text>
+<text x="590" y="143.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">and the one that disk scheduling can reduce.</text>
+<rect x="580" y="169" width="395" height="74" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="590" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Rotational delay: about 4 ms</text>
+<text x="590" y="210.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Wait until the sector turns under the head. At 7,200 rpm one</text>
+<text x="590" y="227.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">turn takes 60,000 / 7,200 = 8.3 ms, on average half of that.</text>
+<rect x="580" y="253" width="395" height="74" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="590" y="285.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Transfer time: well under 1 ms</text>
+<text x="590" y="302.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Read the data while the sector passes.</text>
+<text x="446" y="104" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">arm with the head</text>
+<text x="392" y="250" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">track</text>
+<text x="392" y="330" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="start">sector: a piece of a track</text>
+<text x="580" y="360" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">An SSD has no moving parts: about 0.1 ms, no matter where the data is.</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

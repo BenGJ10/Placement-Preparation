@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="449" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Fixed and variable partitions</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The same three processes: A needs 60 KB, B needs 90 KB, C needs 40 KB.</text>
+<polyline points="42.0,102.0 258.0,102.0" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="42.0,172.0 258.0,172.0" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="42.0,242.0 258.0,242.0" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="42.0,312.0 258.0,312.0" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="42.0,382.0 258.0,382.0" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="50" y="102" width="200" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="150.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">A   60 KB</text>
+<rect x="50" y="144" width="200" height="28" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="150.0" y="162.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">40 KB wasted</text>
+<rect x="50" y="172" width="200" height="63" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="150.0" y="207.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">B   90 KB</text>
+<rect x="50" y="235" width="200" height="10" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="150.0" y="244.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="50" y="245" width="200" height="28" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="150.0" y="263.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">C   40 KB</text>
+<rect x="50" y="273" width="200" height="42" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="150.0" y="298.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">60 KB wasted</text>
+<rect x="50" y="315" width="200" height="70" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="150.0" y="354.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">free partition</text>
+<rect x="430" y="102" width="200" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="530.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">A   60 KB</text>
+<rect x="430" y="144" width="200" height="63" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="530.0" y="179.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">B   90 KB</text>
+<rect x="430" y="207" width="200" height="28" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="530.0" y="225.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">C   40 KB</text>
+<rect x="430" y="235" width="200" height="150" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="530.0" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">free: 210 KB in one piece</text>
+<rect x="262" y="150" width="150" height="170" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="272" y="179.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">The borders never</text>
+<text x="272" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">move. The unused</text>
+<text x="272" y="213.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">rest of each part</text>
+<text x="272" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">is lost: internal</text>
+<text x="272" y="247.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">fragmentation.</text>
+<text x="272" y="264.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve"></text>
+<text x="272" y="281.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">D with 120 KB can</text>
+<text x="272" y="298.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">never run.</text>
+<rect x="650" y="102" width="320" height="130" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="660" y="137.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Each process gets exactly what it needs.</text>
+<text x="660" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Nothing is wasted inside.</text>
+<text x="660" y="171.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="660" y="188.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">But when processes come and go, holes appear</text>
+<text x="660" y="205.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">between them: external fragmentation.</text>
+<rect x="700" y="250" width="110" height="30" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="755.0" y="269.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="700" y="280" width="110" height="45" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="755.0" y="306.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">hole 90</text>
+<rect x="700" y="325" width="110" height="24" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="755.0" y="341.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="700" y="349" width="110" height="34" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="755.0" y="370.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="700" y="383" width="110" height="34" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="755.0" y="404.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">hole 80</text>
+<text x="150" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Fixed: 4 × 100 KB</text>
+<text x="530" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Variable</text>
+<text x="825" y="300" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">after B has left and</text><text x="825" y="315" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">E has arrived: a process</text><text x="825" y="330" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">with 150 KB doesn't fit,</text><text x="825" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">although 170 are free</text>
+<text x="988" y="441" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

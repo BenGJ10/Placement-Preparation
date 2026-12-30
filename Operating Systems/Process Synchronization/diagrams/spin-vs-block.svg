@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Spinning or sleeping while a lock is taken</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">T1 holds the lock, T2 wants it. Two CPU cores.</text>
+<polyline points="660.0,81.0 660.0,169.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="660.0,246.0 660.0,334.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="180" y="85" width="480" height="30" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="420.0" y="104.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">T1 holds the lock</text>
+<rect x="180" y="127" width="180" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="270.0" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">runs</text>
+<rect x="360" y="127" width="300" height="36" rx="7" fill="#FCE7F3" stroke="#EC4899" stroke-width="1.4"/>
+<text x="510.0" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">spins: burns CPU</text>
+<rect x="660" y="127" width="240" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="780.0" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">critical section</text>
+<rect x="180" y="177" width="780" height="36" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="570.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">T2 enters the moment the lock is free. Best if the wait is shorter than two context switches (a few µs).</text>
+<rect x="180" y="250" width="480" height="30" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="420.0" y="269.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">T1 holds the lock</text>
+<rect x="180" y="292" width="180" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="270.0" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">runs</text>
+<rect x="360" y="292" width="60" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="390.0" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">switch</text>
+<rect x="420" y="292" width="240" height="36" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="540.0" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">asleep: another thread uses the core</text>
+<rect x="660" y="292" width="60" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690.0" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">switch</text>
+<rect x="720" y="292" width="240" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="840.0" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">critical section</text>
+<rect x="180" y="342" width="780" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="570.0" y="364.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">T2 starts a little later, but its core does useful work in the meantime. Best for long or unknown waits.</text>
+<text x="30" y="143" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Spinlock</text>
+<text x="30" y="161" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">T2 keeps asking</text>
+<text x="168" y="102" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">T1</text>
+<text x="168" y="148" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">T2</text>
+<text x="30" y="308" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Blocking lock</text>
+<text x="30" y="326" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">T2 goes to sleep</text>
+<text x="168" y="267" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">T1</text>
+<text x="168" y="313" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="end">T2</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
