@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The connection breaks. What now?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">800 were withdrawn in Mumbai. Delhi doesn't know it and is asked for the balance.</text>
+<polyline points="352.0,135.0 460.0,135.0" fill="none" stroke="#DC2626" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="540.0,135.0 648.0,135.0" fill="none" stroke="#DC2626" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="865.0,138.0 813.0,138.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<path d="M190,102 v66 a80.0,12 0 0 0 160,0 v-66" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/><ellipse cx="270.0" cy="102" rx="80.0" ry="12" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="270.0" y="142.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Mumbai</text>
+<text x="270.0" y="160.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">200</text>
+<path d="M650,102 v66 a80.0,12 0 0 0 160,0 v-66" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/><ellipse cx="730.0" cy="102" rx="80.0" ry="12" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="730.0" y="142.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Delhi</text>
+<text x="730.0" y="160.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">1000</text>
+<rect x="90" y="240" width="390" height="120" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="285.0" y="263.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">CP: consistent</text>
+<text x="285.0" y="284.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<text x="285.0" y="305.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">"I can't answer at the moment."</text>
+<text x="285.0" y="326.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<text x="285.0" y="347.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">money, locks, stock</text>
+<rect x="520" y="240" width="390" height="120" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="715.0" y="263.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">AP: available</text>
+<text x="715.0" y="284.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve"></text>
+<text x="715.0" y="305.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">"1000" (perhaps outdated)</text>
+<text x="715.0" y="326.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve"></text>
+<text x="715.0" y="347.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">likes, shopping cart, timeline</text>
+<text x="500" y="145" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#DC2626" text-anchor="middle">✕</text>
+<text x="870" y="125" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#545B64" text-anchor="start">Balance?</text>
+<text x="500" y="393" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">There is no third possibility as long as the connection is interrupted.</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
