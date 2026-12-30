@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="309" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">0–1 BFS: a deque instead of a heap</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The deque stays sorted by distance, because there are only the distances d and d + 1 in it.</text>
+<polyline points="365.0,208.0 365.0,186.0" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="215.0,156.0 324.0,156.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="790.0,156.0 686.0,156.0" fill="none" stroke="#2563EB" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="330" y="130" width="70" height="52" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="365.0" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="400" y="130" width="70" height="52" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="435.0" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="470" y="130" width="70" height="52" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="505.0" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="540" y="130" width="70" height="52" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="575.0" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="610" y="130" width="70" height="52" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="645.0" y="162.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">3</text>
+<text x="365.0" y="223" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="middle">taken next: distance 2</text>
+<text x="40" y="146" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#166534" text-anchor="start">cost 0:</text>
+<text x="40" y="168" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">distance 2, to the front</text>
+<text x="800" y="146" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="start">cost 1:</text>
+<text x="800" y="168" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">distance 3, to the back</text>
+<text x="500" y="285" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Everything in O(V + E), without the log factor of a heap.</text>
+<text x="988" y="301" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

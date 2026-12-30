@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="309" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Relaxing an edge</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Is it cheaper to reach v via u?</text>
+<polyline points="122.9,177.8 225.3,123.2" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="272.9,122.2 375.3,176.8" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="126.0,190.0 372.0,190.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="602.9,177.8 705.3,123.2" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="752.9,122.2 855.3,176.8" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="606.0,190.0 852.0,190.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="455.0,165.0 530.0,165.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<ellipse cx="100.0" cy="190.0" rx="26.0" ry="26.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="100.0" y="196.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">S</text>
+<ellipse cx="250.0" cy="110.0" rx="26.0" ry="26.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="250.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">u</text>
+<ellipse cx="400.0" cy="190.0" rx="26.0" ry="26.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="400.0" y="196.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">v</text>
+<ellipse cx="580.0" cy="190.0" rx="26.0" ry="26.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="580.0" y="196.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">S</text>
+<ellipse cx="730.0" cy="110.0" rx="26.0" ry="26.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="730.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">u</text>
+<ellipse cx="880.0" cy="190.0" rx="26.0" ry="26.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="880.0" y="196.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">v</text>
+<text x="165.0" y="140.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#94A3B8" text-anchor="middle">5</text>
+<text x="337.0" y="140.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#94A3B8" text-anchor="middle">3</text>
+<text x="250.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#94A3B8" text-anchor="middle">12</text>
+<text x="288" y="104" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="start">dist = 5</text>
+<text x="370" y="246" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#9A3412" text-anchor="start">dist = 12</text>
+<text x="645.0" y="140.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="middle">5</text>
+<text x="817.0" y="140.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="middle">3</text>
+<text x="730.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#94A3B8" text-anchor="middle">12</text>
+<text x="768" y="104" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="start">dist = 5</text>
+<text x="850" y="246" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#166534" text-anchor="start">dist = 8</text>
+<text x="500" y="288" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">5 + 3 = 8 is less than 12: improve dist[v], and remember u as the predecessor.</text>
+<text x="988" y="301" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
