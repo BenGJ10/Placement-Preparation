@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Ben moves out. Does Asha move with him?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">One Address object is shared by two customers.</text>
+<rect x="25" y="75" width="465" height="230" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Changeable: ben.address.city = "Delhi"</text>
+<rect x="510" y="75" width="465" height="230" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Immutable: ben gets a new Address</text>
+<polyline points="190.0,155.0 288.0,172.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="190.0,245.0 288.0,192.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="675.0,145.0 773.0,140.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="675.0,235.0 773.0,230.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="45" y="110" width="145" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="117.5" y="130.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="45" y="142" width="145" height="29" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="55" y="160.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">address ●</text>
+<rect x="45" y="200" width="145" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="117.5" y="220.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="45" y="232" width="145" height="29" rx="7" fill="#FFFFFF" stroke="#F97316" stroke-width="1.4"/>
+<text x="55" y="250.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">address ●</text>
+<rect x="530" y="110" width="145" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="602.5" y="130.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="530" y="142" width="145" height="29" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="540" y="160.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">address ●</text>
+<rect x="530" y="200" width="145" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="602.5" y="220.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="530" y="232" width="145" height="29" rx="7" fill="#FFFFFF" stroke="#F97316" stroke-width="1.4"/>
+<text x="540" y="250.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">address ●</text>
+<rect x="290" y="150" width="180" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="380.0" y="170.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Address</text>
+<rect x="290" y="182" width="180" height="29" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="300" y="200.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">city = "Delhi"</text>
+<rect x="775" y="110" width="180" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="865.0" y="130.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Address</text>
+<rect x="775" y="142" width="180" height="29" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="785" y="160.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">city = "Pune"</text>
+<rect x="775" y="200" width="180" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="865.0" y="220.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Address</text>
+<rect x="775" y="232" width="180" height="29" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="785" y="250.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">city = "Delhi"</text>
+<text x="258" y="288" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">Both live in Delhi now</text>
+<text x="742" y="288" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">Asha stays in Pune</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
