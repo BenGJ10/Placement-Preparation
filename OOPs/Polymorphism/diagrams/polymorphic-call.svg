@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The caller knows only the common type</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">total += e.salary();   The same line works for every kind of employee.</text>
+<polyline points="250.0,185.0 320.0,185.0 320.0,120.0 390.0,120.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polyline points="379.0,126.0 390.0,120.0 379.0,114.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="368.0,255.0 368.0,222.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="546.0,255.0 546.0,222.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="724.0,255.0 724.0,222.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="902.0,255.0 902.0,222.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="368.0,222.0 902.0,222.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="500.0,222.0 500.0,175.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/><polygon points="508.0,175.0 500.0,160.0 492.0,175.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="40" y="165" width="210" height="66" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="145.0" y="193.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Payroll</text>
+<text x="145.0" y="212.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">List&lt;Employee&gt;</text>
+<rect x="390" y="85" width="220" height="46" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="500.0" y="103.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Employee</text>
+<text x="500.0" y="121.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">«abstract»</text>
+<rect x="390" y="131" width="220" height="29" rx="7" fill="#FFFFFF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="400" y="149.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ salary() {abstract}</text>
+<rect x="285" y="255" width="166" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="368.0" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">FullTime</text>
+<rect x="285" y="287" width="166" height="28" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="295" y="305.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">return base</text>
+<rect x="463" y="255" width="166" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="546.0" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Hourly</text>
+<rect x="463" y="287" width="166" height="28" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="473" y="305.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">return hours × rate</text>
+<rect x="641" y="255" width="166" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="724.0" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Intern</text>
+<rect x="641" y="287" width="166" height="28" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="651" y="305.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">return 10000</text>
+<rect x="819" y="255" width="166" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="902.0" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Freelancer</text>
+<rect x="819" y="287" width="166" height="28" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="829" y="305.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">added later</text>
+<rect x="690" y="90" width="280" height="78" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="700" y="116.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">A new kind of employee</text>
+<text x="700" y="133.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Payroll doesn't change. If salary() is</text>
+<text x="700" y="150.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">missing, the compiler says so.</text>
+<text x="145" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">knows none of the</text><text x="145" y="277" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">classes on the right</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
