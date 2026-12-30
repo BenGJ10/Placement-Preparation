@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="479" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The same table, split in two ways</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Test: is the common column a key of one of the parts?</text>
+<rect x="25" y="75" width="465" height="380" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Split by dept: lossless</text>
+<rect x="510" y="75" width="465" height="380" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Split by city: lossy</text>
+<polyline points="257.0,240.0 257.0,285.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="742.0,238.0 742.0,259.0" fill="none" stroke="#DC2626" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="45" y="125" width="40" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="65.0" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="85" y="125" width="75" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="122.5" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="160" y="125" width="70" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="195.0" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="45" y="152" width="40" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="65.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="85" y="152" width="75" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="122.5" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="160" y="152" width="70" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="195.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="45" y="179" width="40" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="65.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="85" y="179" width="75" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="122.5" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="160" y="179" width="70" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="195.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="45" y="206" width="40" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="65.0" y="223.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="85" y="206" width="75" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="122.5" y="223.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="160" y="206" width="70" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="195.0" y="223.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">ECE</text>
+<rect x="325" y="125" width="70" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="360.0" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="395" y="125" width="75" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="432.5" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">city</text>
+<rect x="325" y="152" width="70" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="360.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="395" y="152" width="75" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="432.5" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="325" y="179" width="70" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="360.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">ECE</text>
+<rect x="395" y="179" width="75" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="432.5" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="125" y="290" width="40" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="145.0" y="307.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="165" y="290" width="75" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="202.5" y="307.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="240" y="290" width="70" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="275.0" y="307.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="310" y="290" width="75" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="347.5" y="307.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">city</text>
+<rect x="125" y="317" width="40" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="145.0" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="165" y="317" width="75" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="202.5" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="240" y="317" width="70" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="275.0" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="310" y="317" width="75" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="347.5" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="125" y="344" width="40" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="145.0" y="361.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="165" y="344" width="75" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="202.5" y="361.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="240" y="344" width="70" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="275.0" y="361.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="310" y="344" width="75" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="347.5" y="361.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="125" y="371" width="40" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="145.0" y="388.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="165" y="371" width="75" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="202.5" y="388.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="240" y="371" width="70" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="275.0" y="388.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">ECE</text>
+<rect x="310" y="371" width="75" height="27" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="347.5" y="388.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="530" y="125" width="40" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="550.0" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="570" y="125" width="75" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="607.5" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="645" y="125" width="70" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="680.0" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">city</text>
+<rect x="530" y="152" width="40" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="550.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="570" y="152" width="75" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="607.5" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="645" y="152" width="70" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="680.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="530" y="179" width="40" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="550.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="570" y="179" width="75" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="607.5" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="645" y="179" width="70" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="680.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="530" y="206" width="40" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="550.0" y="223.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="570" y="206" width="75" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="607.5" y="223.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="645" y="206" width="70" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="680.0" y="223.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="810" y="125" width="70" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="845.0" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="880" y="125" width="75" height="27" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="917.5" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">city</text>
+<rect x="810" y="152" width="70" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="845.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="880" y="152" width="75" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="917.5" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="810" y="179" width="70" height="27" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="845.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">ECE</text>
+<rect x="880" y="179" width="75" height="27" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="917.5" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="610" y="262" width="40" height="23" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="630.0" y="277.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="650" y="262" width="75" height="23" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="687.5" y="277.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="725" y="262" width="70" height="23" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="760.0" y="277.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="795" y="262" width="75" height="23" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="832.5" y="277.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">city</text>
+<rect x="610" y="285" width="40" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="630.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="650" y="285" width="75" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="687.5" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="725" y="285" width="70" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="760.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="795" y="285" width="75" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="832.5" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="610" y="308" width="40" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="630.0" y="323.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="650" y="308" width="75" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="687.5" y="323.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="725" y="308" width="70" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="760.0" y="323.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">ECE</text>
+<rect x="795" y="308" width="75" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="832.5" y="323.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="610" y="331" width="40" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="630.0" y="346.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="650" y="331" width="75" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="687.5" y="346.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="725" y="331" width="70" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="760.0" y="346.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="795" y="331" width="75" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="832.5" y="346.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="610" y="354" width="40" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="630.0" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="650" y="354" width="75" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="687.5" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="725" y="354" width="70" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="760.0" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">ECE</text>
+<rect x="795" y="354" width="75" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="832.5" y="369.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="610" y="377" width="40" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="630.0" y="392.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="650" y="377" width="75" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="687.5" y="392.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="725" y="377" width="70" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="760.0" y="392.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">CSE</text>
+<rect x="795" y="377" width="75" height="23" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="832.5" y="392.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Pune</text>
+<rect x="610" y="400" width="40" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="630.0" y="415.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="650" y="400" width="75" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="687.5" y="415.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="725" y="400" width="70" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="760.0" y="415.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">ECE</text>
+<rect x="795" y="400" width="75" height="23" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="832.5" y="415.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Pune</text>
+<text x="277" y="180" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#545B64" text-anchor="middle">⋈</text>
+<text x="257" y="435" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">3 rows, as before</text>
+<text x="762" y="180" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#545B64" text-anchor="middle">⋈</text>
+<text x="742" y="443" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">6 rows, three are invented</text>
+<text x="988" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
