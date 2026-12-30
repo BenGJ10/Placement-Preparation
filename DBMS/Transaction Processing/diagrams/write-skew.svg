@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Write skew</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Rule: at least one doctor must be on call. Both sign off at the same time.</text>
+<polyline points="130.0,132.0 788.0,132.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="130.0,222.0 930.0,222.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="30" y="110" width="100" height="44" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="80.0" y="137.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Meera</text>
+<rect x="164.6" y="110" width="110.80000000000001" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="220.0" y="136.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">2 on call? ✓</text>
+<rect x="456.0" y="110" width="96.0" height="44" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="504.0" y="136.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Meera: off</text>
+<rect x="747.4" y="110" width="81.2" height="44" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="788.0" y="136.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">COMMIT ✓</text>
+<rect x="30" y="200" width="100" height="44" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="80.0" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Ravi</text>
+<rect x="306.6" y="200" width="110.80000000000001" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="362.0" y="226.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">2 on call? ✓</text>
+<rect x="601.7" y="200" width="88.60000000000001" height="44" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="646.0" y="226.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Ravi: off</text>
+<rect x="889.4" y="200" width="81.2" height="44" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="930.0" y="226.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">COMMIT ✓</text>
+<rect x="330" y="280" width="340" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="500.0" y="311.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">0 doctors on call</text>
+<text x="500" y="353" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="middle">Different rows, so there is no direct conflict. Only Serializable (or a lock) notices it.</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
