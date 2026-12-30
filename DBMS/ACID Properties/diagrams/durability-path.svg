@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Where is my data really?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Everything left of the red line is lost in a power failure.</text>
+<polyline points="222.0,155.0 285.0,155.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="470.0,155.0 533.0,155.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="718.0,155.0 781.0,155.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="752.0,85.0 752.0,250.0" fill="none" stroke="#DC2626" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="378.0,202.0 378.0,300.0 870.0,300.0 870.0,203.0" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="40" y="110" width="180" height="90" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="130.0" y="150.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Program</text>
+<text x="130.0" y="170.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">UPDATE …</text>
+<rect x="288" y="110" width="180" height="90" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="378.0" y="140.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Buffer pool</text>
+<text x="378.0" y="160.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">RAM of the</text>
+<text x="378.0" y="180.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">database</text>
+<rect x="536" y="110" width="180" height="90" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="626.0" y="150.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Cache of the OS</text>
+<text x="626.0" y="170.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">also RAM!</text>
+<rect x="784" y="110" width="180" height="90" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="874.0" y="150.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">Disk / SSD</text>
+<text x="874.0" y="170.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">survives</text>
+<text x="752" y="270" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">power failure</text>
+<text x="560" y="292" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle">fsync of the log at COMMIT</text>
+<text x="500" y="340" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="middle">Only then does the database say "OK". The data pages follow later.</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
