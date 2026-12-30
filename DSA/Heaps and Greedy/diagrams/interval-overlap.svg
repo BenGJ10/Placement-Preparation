@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Do two intervals overlap?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">It is easier to ask when they do not.</text>
+<rect x="25" y="75" width="300" height="220" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">No overlap</text>
+<rect x="340" y="75" width="635" height="220" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="350" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Overlap: three kinds, one rule</text>
+<rect x="45" y="115" width="110" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="100.0" y="137.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="190" y="155" width="110" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="245.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="360" y="115" width="120" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="420.0" y="137.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="420" y="155" width="120" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="480.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="570" y="115" width="180" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="660.0" y="137.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="615" y="155" width="80" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="655.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="850" y="115" width="105" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="902.5" y="137.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="790" y="155" width="110" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="845.0" y="177.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">B</text>
+<text x="175" y="230" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle">one ends before</text>
+<text x="175" y="250" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle">the other begins</text>
+<text x="657" y="235" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#0F172A" text-anchor="middle">A.start &lt; B.end  and  B.start &lt; A.end</text>
+<text x="657" y="262" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle">common part: from max(starts) to min(ends)</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
