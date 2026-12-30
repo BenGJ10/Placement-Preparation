@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="359" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The scheduler decides, the dispatcher acts</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Both are part of the kernel and run one after the other.</text>
+<polyline points="270.0,240.0 270.0,256.0 710.0,256.0 710.0,240.0" fill="none" stroke="#DC2626" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="510.0,290.0 510.0,306.0 710.0,306.0 710.0,290.0" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linejoin="round"/>
+<rect x="30" y="100" width="200" height="124" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="130.0" y="149.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Timer interrupt</text>
+<text x="130.0" y="166.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">P1's time slice</text>
+<text x="130.0" y="183.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">is over</text>
+<rect x="270" y="100" width="200" height="124" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="370.0" y="140.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Scheduler</text>
+<text x="370.0" y="157.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">looks at the ready</text>
+<text x="370.0" y="174.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">queue: P2, P4, P5</text>
+<text x="370.0" y="191.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">and picks P4</text>
+<rect x="510" y="100" width="200" height="124" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="610.0" y="132.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Dispatcher</text>
+<text x="610.0" y="149.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">saves P1's registers</text>
+<text x="610.0" y="166.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">loads P4's registers</text>
+<text x="610.0" y="183.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">switches the memory map</text>
+<text x="610.0" y="200.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">jumps to P4's code</text>
+<rect x="750" y="100" width="200" height="124" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="850.0" y="157.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">P4 runs</text>
+<text x="850.0" y="174.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">in user mode</text>
+<polyline points="233.0,162.0 267.0,162.0" fill="none" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arrg)"/>
+<polyline points="473.0,162.0 507.0,162.0" fill="none" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arrg)"/>
+<polyline points="713.0,162.0 747.0,162.0" fill="none" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arrg)"/>
+<text x="490" y="276" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">overhead: no user program makes progress here</text>
+<text x="610" y="326" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle">dispatch latency</text>
+<text x="988" y="351" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
