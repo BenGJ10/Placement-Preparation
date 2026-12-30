@@ -34,6 +34,8 @@ The notes are being moved to this shape, one subject at a time. New lessons shou
 ## 2. Diagrams
 
 - Every diagram is original, saved as an SVG, and carries the `bengj` mark at the bottom right.
+- Lesson diagrams live in `<Subject>/<Section>/diagrams/`, as `name.svg` (shown on GitHub) and `name.drawio` (editable source). **Commit both.**
+- They are built with `python3 tools/diagrams/build.py`; see [tools/README.md](tools/README.md). You can also edit the `.drawio` file at [app.diagrams.net](https://app.diagrams.net) and export it over the `.svg`.
 - README graphics (`assets/*.svg`) are generated. Edit `tools/readme_assets.py`, then run:
 
 ```bash
