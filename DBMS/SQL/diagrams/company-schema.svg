@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The sample database</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Used in all SQL lessons. PK = primary key, FK = foreign key.</text>
+<polyline points="400.0,182.0 303.0,150.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="400.0,363.0 303.0,345.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="540.0,300.0 540.0,268.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="680.0,195.0 725.0,195.0 725.0,140.0 683.0,140.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="60" y="110" width="240" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="180.0" y="131.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">departments</text>
+<rect x="60" y="142" width="240" height="66" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="70" y="161.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id      INT   PK</text>
+<text x="70" y="179.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">name    TEXT</text>
+<text x="70" y="197.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">city    TEXT</text>
+<rect x="400" y="95" width="280" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="540.0" y="116.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">employees</text>
+<rect x="400" y="127" width="280" height="138" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="410" y="146.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id          INT   PK</text>
+<text x="410" y="164.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">name        TEXT</text>
+<text x="410" y="182.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">dept_id     INT   FK</text>
+<text x="410" y="200.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">manager_id  INT   FK</text>
+<text x="410" y="218.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">salary      NUMERIC</text>
+<text x="410" y="236.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">hired       DATE</text>
+<text x="410" y="254.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">email       TEXT</text>
+<rect x="400" y="300" width="280" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="540.0" y="321.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">works_on</text>
+<rect x="400" y="332" width="280" height="66" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="410" y="351.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">emp_id      INT   FK</text>
+<text x="410" y="369.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">project_id  INT   FK</text>
+<text x="410" y="387.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">hours       INT</text>
+<rect x="60" y="300" width="240" height="32" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="180.0" y="321.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">projects</text>
+<rect x="60" y="332" width="240" height="66" rx="7" fill="#FFFFFF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="70" y="351.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id      INT   PK</text>
+<text x="70" y="369.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">name    TEXT</text>
+<text x="70" y="387.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">budget  NUMERIC</text>
+<rect x="735" y="235" width="240" height="130" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="745" y="270.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Special cases on purpose</text>
+<text x="745" y="287.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve"></text>
+<text x="745" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Tara: no department</text>
+<text x="745" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Research: no employees</text>
+<text x="745" y="338.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Ben = Kiran: same salary</text>
+<text x="735" y="172" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">manager is also</text><text x="735" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">an employee</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
