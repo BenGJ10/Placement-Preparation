@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">How the TCP/IP model maps to the OSI model</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Same journey, fewer boxes: TCP/IP folds the top three OSI layers into one.</text>
+<rect x="30" y="100" width="200" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="130.0" y="127.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">7  Application</text>
+<rect x="30" y="152" width="200" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="130.0" y="179.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">6  Presentation</text>
+<rect x="30" y="204" width="200" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="130.0" y="231.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5  Session</text>
+<rect x="30" y="256" width="200" height="46" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="130.0" y="283.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">4  Transport</text>
+<rect x="30" y="308" width="200" height="46" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="130.0" y="335.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">3  Network</text>
+<rect x="30" y="360" width="200" height="46" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="130.0" y="387.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">2  Data Link</text>
+<rect x="30" y="412" width="200" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="130.0" y="439.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">1  Physical</text>
+<rect x="275" y="100" width="200" height="150" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="375.0" y="179.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5  Application</text>
+<rect x="275" y="256" width="200" height="46" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="375.0" y="283.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">4  Transport</text>
+<rect x="275" y="308" width="200" height="46" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="375.0" y="335.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">3  Network</text>
+<rect x="275" y="360" width="200" height="46" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="375.0" y="387.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">2  Data Link</text>
+<rect x="275" y="412" width="200" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="375.0" y="439.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">1  Physical</text>
+<rect x="520" y="100" width="200" height="150" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="620.0" y="179.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Application</text>
+<rect x="520" y="256" width="200" height="46" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="620.0" y="283.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Transport</text>
+<rect x="520" y="308" width="200" height="46" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="620.0" y="335.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Internet</text>
+<rect x="520" y="360" width="200" height="98" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="620.0" y="413.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Network Access</text>
+<rect x="765" y="100" width="205" height="150" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="867.5" y="162.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">HTTP, HTTPS, DNS</text>
+<text x="867.5" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">SMTP, IMAP, FTP</text>
+<text x="867.5" y="196.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">SSH, DHCP, TLS</text>
+<rect x="765" y="256" width="205" height="46" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="867.5" y="283.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">TCP, UDP</text>
+<rect x="765" y="308" width="205" height="46" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="867.5" y="335.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">IP, ICMP, IGMP, ARP*</text>
+<rect x="765" y="360" width="205" height="98" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="867.5" y="404.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">Ethernet, Wi-Fi, PPP</text>
+<text x="867.5" y="421.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">copper, fibre, radio</text>
+<text x="130" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">OSI · 7 layers</text>
+<text x="375" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">TCP/IP · 5 layers</text>
+<text x="620" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">TCP/IP · 4 layers</text>
+<text x="850" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Protocols</text>
+<text x="500" y="484" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">* ARP sits between the Network and Data Link layers, so books place it in either one.</text>
+<text x="988" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
