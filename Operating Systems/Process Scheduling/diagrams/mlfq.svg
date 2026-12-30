@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Multilevel feedback queue: the scheduler learns</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">New processes start at the top. Whoever uses a full time slice moves down.</text>
+<polyline points="464.0,123.0 560.0,123.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="464.0,218.0 560.0,218.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="400.0,153.0 400.0,187.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="464.0,313.0 560.0,313.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="400.0,248.0 400.0,282.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="30.0,123.0 126.0,123.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="126.0,313.0 80.0,313.0 80.0,140.0 126.0,140.0" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="130" y="95" width="330" height="56" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="295.0" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Q0   ·   Round Robin, 4 ms</text>
+<rect x="130" y="190" width="330" height="56" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="295.0" y="223.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Q1   ·   Round Robin, 8 ms</text>
+<rect x="130" y="285" width="330" height="56" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="295.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Q2   ·   FCFS</text>
+<rect x="590" y="85" width="380" height="92" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="600" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Text editor: 1 ms of work, then waits for a key</text>
+<text x="600" y="135.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">It always gives the CPU back before its slice ends,</text>
+<text x="600" y="152.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">so it stays in Q0 and reacts at once.</text>
+<rect x="590" y="189" width="380" height="92" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="600" y="222.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Video encoder: needs 500 ms of CPU</text>
+<text x="600" y="239.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Uses 4 ms in Q0, 8 ms in Q1, then lands in Q2 and</text>
+<text x="600" y="256.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">works there in the background.</text>
+<rect x="590" y="293" width="380" height="76" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="600" y="318.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="start" xml:space="preserve">Priority boost</text>
+<text x="600" y="335.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="start" xml:space="preserve">From time to time everybody returns to Q0, so the</text>
+<text x="600" y="352.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="start" xml:space="preserve">encoder can't starve.</text>
+<text x="512" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">CPU</text>
+<text x="512" y="210" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">CPU</text>
+<text x="412" y="176" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">used the whole slice</text>
+<text x="512" y="305" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">CPU</text>
+<text x="412" y="271" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">used the whole slice</text>
+<text x="34" y="114" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start">new</text>
+<text x="22" y="232" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="start">boost</text>
+<text x="22" y="248" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#5B21B6" text-anchor="start">every 1 s</text>
+<text x="500" y="412" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">The scheduler never has to know the burst times. It learns them by watching.</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
