@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="359" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Who takes part?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each part has one clear task.</text>
+<polyline points="420.0,143.0 140.0,188.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="473.0,143.0 380.0,188.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="526.0,143.0 620.0,188.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="579.0,143.0 860.0,188.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="380.0,257.0 380.0,288.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="620.0,257.0 620.0,288.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="380" y="85" width="240" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="500.0" y="108.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Transaction manager</text>
+<text x="500.0" y="127.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">begin, commit, abort</text>
+<rect x="30" y="190" width="220" height="66" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="140.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Lock manager</text>
+<text x="140.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">who may go on,</text>
+<text x="140.0" y="247.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">who has to wait</text>
+<rect x="270" y="190" width="220" height="66" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="380.0" y="218.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Log manager</text>
+<text x="380.0" y="237.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">writes the log</text>
+<rect x="510" y="190" width="220" height="66" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="620.0" y="218.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Buffer manager</text>
+<text x="620.0" y="237.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">pages in memory</text>
+<rect x="750" y="190" width="220" height="66" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="860.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Recovery manager</text>
+<text x="860.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">cleans up after</text>
+<text x="860.0" y="247.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">a crash</text>
+<path d="M320,300.4 v31.2 a60.0,10.4 0 0 0 120,0 v-31.2" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/><ellipse cx="380.0" cy="300.4" rx="60.0" ry="10.4" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="380.0" y="331.1" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Log</text>
+<path d="M560,300.4 v31.2 a60.0,10.4 0 0 0 120,0 v-31.2" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/><ellipse cx="620.0" cy="300.4" rx="60.0" ry="10.4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="620.0" y="331.1" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Data files</text>
+<text x="988" y="351" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
