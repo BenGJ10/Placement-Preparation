@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Sorting three elements by comparing</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every comparison has two answers. The six possible orders need a tree with six leaves.</text>
+<polyline points="500.0,118.0 270.0,165.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="500.0,118.0 730.0,165.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="270.0,203.0 130.0,250.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="270.0,203.0 400.0,250.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,203.0 600.0,250.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,203.0 870.0,250.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,288.0 330.0,335.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,288.0 470.0,335.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="870.0,288.0 800.0,335.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="870.0,288.0 940.0,335.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="450" y="80" width="100" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="500.0" y="104.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">a &lt; b ?</text>
+<rect x="220" y="165" width="100" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="270.0" y="189.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">b &lt; c ?</text>
+<rect x="78" y="250" width="104" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="130.0" y="273.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">a b c</text>
+<rect x="350" y="250" width="100" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="400.0" y="274.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">a &lt; c ?</text>
+<rect x="680" y="165" width="100" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="730.0" y="189.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">a &lt; c ?</text>
+<rect x="278" y="335" width="104" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="330.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">a c b</text>
+<rect x="418" y="335" width="104" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="470.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">c a b</text>
+<rect x="548" y="250" width="104" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="600.0" y="273.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">b a c</text>
+<rect x="820" y="250" width="100" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="870.0" y="274.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">b &lt; c ?</text>
+<rect x="748" y="335" width="104" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="800.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">b c a</text>
+<rect x="888" y="335" width="104" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="940.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">c b a</text>
+<text x="369.0" y="139.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">yes</text>
+<text x="631.0" y="139.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">no</text>
+<text x="184.0" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">yes</text>
+<text x="351.0" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">no</text>
+<text x="649.0" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">yes</text>
+<text x="816.0" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">no</text>
+<text x="349.0" y="309.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">yes</text>
+<text x="451.0" y="309.5" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">no</text>
+<text x="819.0" y="310" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">yes</text>
+<text x="921.0" y="310" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">no</text>
+<text x="500" y="388" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">At least log₂(3!) = 2.58, so 3 comparisons in the worst case. In general: n log n.</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
