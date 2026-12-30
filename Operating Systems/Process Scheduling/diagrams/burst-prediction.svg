@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Guessing the next CPU burst with exponential averaging</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Prediction = ½ × last burst + ½ × last prediction (α = 0.5). The first guess is 10.</text>
+<circle cx="142.5" cy="234" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<circle cx="247.5" cy="266" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<circle cx="352.5" cy="234" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<circle cx="457.5" cy="266" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<circle cx="562.5" cy="122" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<circle cx="667.5" cy="122" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<circle cx="772.5" cy="122" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<circle cx="142.5" cy="170" r="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="247.5" cy="202.0" r="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="352.5" cy="234.0" r="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="457.5" cy="234.0" r="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="562.5" cy="250.0" r="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="667.5" cy="186.0" r="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="772.5" cy="154.0" r="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="877.5" cy="138.0" r="4" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<polyline points="90.0,85.0 90.0,330.0 930.0,330.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="90.0,266.0 919.5,266.0" fill="none" stroke="#F1F5F9" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="90.0,202.0 919.5,202.0" fill="none" stroke="#F1F5F9" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="90.0,138.0 919.5,138.0" fill="none" stroke="#F1F5F9" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="142.5,234.0 247.5,266.0 352.5,234.0 457.5,266.0 562.5,122.0 667.5,122.0 772.5,122.0" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="142.5,170.0 247.5,202.0 352.5,234.0 457.5,234.0 562.5,250.0 667.5,186.0 772.5,154.0 877.5,138.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="30" y="346" width="60" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="60.0" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">guess</text>
+<rect x="90" y="346" width="105" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="142.5" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="195" y="346" width="105" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="247.5" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">8</text>
+<rect x="300" y="346" width="105" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="352.5" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="405" y="346" width="105" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="457.5" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="510" y="346" width="105" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="562.5" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="615" y="346" width="105" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="667.5" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">9</text>
+<rect x="720" y="346" width="105" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="772.5" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">11</text>
+<rect x="825" y="346" width="105" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="877.5" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">12</text>
+<text x="80" y="270" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">4</text>
+<text x="80" y="206" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">8</text>
+<text x="80" y="142" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="end">12</text>
+<text x="604.5" y="108" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="start">real burst</text>
+<text x="678.0" y="210" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="start">guess</text>
+<text x="500" y="398" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">The guess follows the real bursts with a delay. Old bursts count less and less: ½, ¼, ⅛ …</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
