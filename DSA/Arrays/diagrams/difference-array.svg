@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Many updates of whole ranges</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">+5 on [1, 3] and +2 on [2, 5]. Only the beginning and the end of each range change.</text>
+<polyline points="200.0,234.0 640.0,234.0" fill="none" stroke="#2563EB" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="170" y="85" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="207.0" y="114.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="244" y="85" width="74" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="281.0" y="114.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">+5</text>
+<rect x="318" y="85" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="355.0" y="114.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="392" y="85" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="429.0" y="114.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="466" y="85" width="74" height="46" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="503.0" y="114.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">−5</text>
+<rect x="540" y="85" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="577.0" y="114.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="614" y="85" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="651.0" y="114.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="170" y="169" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="207.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="244" y="169" width="74" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="281.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">+5</text>
+<rect x="318" y="169" width="74" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="355.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">+2</text>
+<rect x="392" y="169" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="429.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="466" y="169" width="74" height="46" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="503.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">−5</text>
+<rect x="540" y="169" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="577.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="614" y="169" width="74" height="46" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="651.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">−2</text>
+<rect x="170" y="253" width="74" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="207.0" y="282.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="244" y="253" width="74" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="281.0" y="282.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="318" y="253" width="74" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="355.0" y="282.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="392" y="253" width="74" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="429.0" y="282.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="466" y="253" width="74" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="503.0" y="282.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="540" y="253" width="74" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="577.0" y="282.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="614" y="253" width="74" height="46" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="651.0" y="282.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="745" y="85" width="230" height="118" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="755" y="111.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Begin of the range: + x</text>
+<text x="755" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">End + 1: − x</text>
+<text x="755" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve"></text>
+<text x="755" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">2 steps per update,</text>
+<text x="755" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">however long the range is.</text>
+<text x="162" y="113.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">+5 on [1, 3]</text>
+<text x="162" y="197.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">+2 on [2, 5]</text>
+<text x="162" y="281.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">running sum</text>
+<text x="207.0" y="314" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="281.0" y="314" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">1</text>
+<text x="355.0" y="314" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">2</text>
+<text x="429.0" y="314" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">3</text>
+<text x="503.0" y="314" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">4</text>
+<text x="577.0" y="314" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">5</text>
+<text x="651.0" y="314" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">6</text>
+<text x="655" y="238" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="start">add up from left to right</text>
+<text x="428" y="345" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle">Finished array: 0 5 7 7 2 2</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
