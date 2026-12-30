@@ -1,364 +1,205 @@
-# Sorting Algorithms — Overview
+# Sorting Overview
 
-Sorting is the process of arranging data **in a specific order** (usually ascending or descending).
-Sorting acts as a foundation for:
-
-* searching algorithms
-* greedy and DP problems
-* optimization in real systems
-* database indexing
-* ordering and ranking tasks
-
-Good knowledge of sorting includes understanding:
-
-* how algorithms work
-* time and space complexity
-* stability
-* practical use-cases
+> **TL;DR:** Simple methods (bubble, selection, insertion) need O(n²). Good ones (**merge, quick, heap**) need O(n log n), and with comparisons alone it can't be done faster. If the values are small integers, **counting, radix and bucket sort** get by without comparisons and reach O(n). In practice you call `sort()`, but interviewers ask for **stability**, **memory**, **worst case** and which method fits when.
 
 ---
 
-## Key Terms
+## 1. Why Learn It If sort() Exists?
 
-### Stable Sorting
-
-A sorting algorithm is **stable** if it preserves the **relative order of equal elements**.
-
-Example:
-Input → (5a, 3, 5b)
-Stable sorted output → (3, 5a, 5b)
-
-### In-place Sorting
-
-Uses **O(1) or O(log n)** extra memory.
-
-### Comparison vs Non-comparison sorting
-
-* Comparison based → use comparisons (O(n log n) lower bound)
-* Non-comparison based → use counts/buckets (can be O(n))
+- The ideas come back everywhere: *merging*, *partitioning*, *heap*, *divide and conquer*.
+- Many problems become easy **after** sorting: duplicates stand side by side, pairs can be found with [two pointers](../Arrays/Two%20Pointers%20Patterns.md), intervals can be merged.
+- "Explain quicksort" is still one of the most common questions.
 
 ---
 
-## Time Complexity Landscape
+## 2. Terms
 
-| Algorithm      | Best       | Average    | Worst      | Space    | Stable | Type           |
-| -------------- | ---------- | ---------- | ---------- | -------- | ------ | -------------- |
-| Bubble Sort    | O(n)       | O(n²)      | O(n²)      | O(1)     | Yes    | Comparison     |
-| Selection Sort | O(n²)      | O(n²)      | O(n²)      | O(1)     | No     | Comparison     |
-| Insertion Sort | O(n)       | O(n²)      | O(n²)      | O(1)     | Yes    | Comparison     |
-| Merge Sort     | O(n log n) | O(n log n) | O(n log n) | O(n)     | Yes    | Comparison     |
-| Quick Sort     | O(n log n) | O(n log n) | O(n²)      | O(log n) | No     | Comparison     |
-| Heap Sort      | O(n log n) | O(n log n) | O(n log n) | O(1)     | No     | Comparison     |
-| Counting Sort  | O(n+k)     | O(n+k)     | O(n+k)     | O(n+k)   | Yes    | Non-comparison |
-| Radix Sort     | O(d·(n+k)) | O(d·(n+k)) | O(d·(n+k)) | O(n+k)   | Yes    | Non-comparison |
-| Bucket Sort    | O(n)       | O(n)       | O(n²)      | O(n)     | Yes    | Non-comparison |
+### Stable
+
+A sorting method is **stable** if equal elements keep their original order.
+
+![Sorting by mark: stable keeps the order of the names](diagrams/stable-vs-unstable.svg)
+
+<sub>Editable source: [`stable-vs-unstable.drawio`](diagrams/stable-vs-unstable.drawio)</sub>
+
+Why does it matter? You have sorted a list by name and now sort it by mark. With a stable method, students with the same mark are still in alphabetical order.
+
+### In place
+
+Needs only little additional memory, usually O(1) or O(log n) for the recursion.
+
+### Adaptive
+
+Becomes faster if the data is already nearly sorted.
+
+### Comparison-based
+
+Only uses the question "is a < b?". Counting, radix and bucket sort use the *value* itself instead.
 
 ---
 
-## Bubble Sort
+## 3. All Methods at a Glance
 
-### Idea
+| Method | Best | Average | Worst | Memory | Stable |
+|---|---|---|---|---|:-:|
+| [Bubble](Bubble%20Sort.md) | O(n) | O(n²) | O(n²) | O(1) | ✓ |
+| [Selection](Selection%20Sort.md) | O(n²) | O(n²) | O(n²) | O(1) | ✗ |
+| [Insertion](Insertion%20Sort.md) | O(n) | O(n²) | O(n²) | O(1) | ✓ |
+| [Merge](Merge%20Sort.md) | O(n log n) | O(n log n) | O(n log n) | O(n) | ✓ |
+| [Quick](Quick%20Sort.md) | O(n log n) | O(n log n) | **O(n²)** | O(log n) | ✗ |
+| [Heap](Heap%20Sort.md) | O(n log n) | O(n log n) | O(n log n) | O(1) | ✗ |
+| [Counting](Counting%20Sort.md) | O(n + k) | O(n + k) | O(n + k) | O(n + k) | ✓ |
+| [Radix](Radix%20Sort.md) | O(d(n + b)) | O(d(n + b)) | O(d(n + b)) | O(n + b) | ✓ |
+| [Bucket](Bucket%20Sort.md) | O(n) | O(n) | O(n²) | O(n) | ✓ |
 
-Repeatedly swap adjacent elements if they are in the wrong order.
+*k = range of values, d = number of digits, b = base*
 
-### C++ Code
+**Memory aid for "not stable":** the methods that swap over long distances, namely **selection, quick and heap**.
+
+---
+
+## 4. Why Not Faster Than n log n?
+
+There are n! possible orders of n elements. Each comparison has two answers, so it can at best halve the possibilities. To get from n! to 1, you need at least log₂(n!) ≈ n log₂ n comparisons.
+
+![Three elements have six orders, so at least three comparisons are needed](diagrams/decision-tree-sorting.svg)
+
+<sub>Editable source: [`decision-tree-sorting.drawio`](diagrams/decision-tree-sorting.drawio)</sub>
+
+For 3 elements: 3! = 6 orders. Two comparisons distinguish only 4 cases, so you need at least 3.
+
+Counting sort isn't a contradiction. It doesn't compare at all but uses the value as an index.
+
+---
+
+## 5. Which One When?
+
+| Situation | Method | Why |
+|---|---|---|
+| Nothing special | `sort()` (introsort) | Fast on average, guaranteed O(n log n) |
+| Order of equal elements must remain | `stable_sort()` (merge) | Stable |
+| Very small (n < 20) or nearly sorted | Insertion | Little overhead |
+| Hardly any memory, guaranteed time | Heap | O(1) memory |
+| Linked list | Merge | Needs no index access |
+| Larger than the memory | External merge sort | Reads from the front to the back |
+| Integers in a small range | Counting | O(n) |
+| Long numbers, many of them | Radix | O(d · n) |
+| Only the k largest | Heap or quickselect | You don't have to sort everything |
+
+### What is behind sort()?
+
+- **C++ `std::sort`: introsort.** Starts with quicksort. If the recursion gets too deep, it switches to heapsort (no O(n²)), and it finishes small parts with insertion sort. Not stable.
+- **Python and Java (objects): Timsort.** A merge sort that uses parts that are already sorted. Stable.
+- **Java (primitive types):** quicksort with two pivots. Here stability doesn't matter, since two equal numbers can't be told apart.
+
+---
+
+## 6. Problems That Become Easy Through Sorting
+
+**Merge intervals:** sort by start, and then everything that overlaps stands side by side. See [Intervals](../Heaps%20and%20Greedy/Intervals.md).
+
+**Largest number from {3, 30, 34, 5, 9}:** the solution is only the right comparator. Is "3" + "30" larger or "30" + "3"?
 
 ```cpp
-void bubbleSort(vector<int>& a) {
-    int n = a.size();
-    for (int i = 0; i < n-1; i++) {
-        bool swapped = false;
-        for (int j = 0; j < n-i-1; j++) {
-            if (a[j] > a[j+1]) {
-                swap(a[j], a[j+1]);
-                swapped = true;
-            }
-        }
-        if (!swapped) break;
-    }
+string largestNumber(const vector<int>& a) {
+    vector<string> s;
+    for (int x : a) s.push_back(to_string(x));
+    sort(s.begin(), s.end(), [](const string& x, const string& y) { return x + y > y + x; });
+    if (s[0] == "0") return "0";                              // only zeros
+    string result;
+    for (auto& x : s) result += x;
+    return result;
 }
 ```
 
-### Notes
-
-* rarely used in practice
-* useful for introducing sorting concepts
-
----
-
-## Selection Sort
-
-### Idea
-
-Repeatedly select the **minimum element** and place it in correct position.
-
-### C++ Code
-
 ```cpp
-void selectionSort(vector<int>& a) {
-    int n = a.size();
-    for (int i = 0; i < n-1; i++) {
-        int mn = i;
-        for (int j = i+1; j < n; j++)
-            if (a[j] < a[mn]) mn = j;
-        swap(a[i], a[mn]);
-    }
-}
+cout << largestNumber({3, 30, 34, 5, 9}) << "\n";
 ```
 
-### Notes
-
-* minimal swaps
-* not stable
-* used where memory writes are costly
-
----
-
-## Insertion Sort
-
-### Idea
-
-Build the sorted array one element at a time by inserting elements into their correct position.
-
-### C++ Code
-
-```cpp
-void insertionSort(vector<int>& a) {
-    for (int i = 1; i < a.size(); i++) {
-        int key = a[i];
-        int j = i - 1;
-        while (j >= 0 && a[j] > key) {
-            a[j+1] = a[j];
-            j--;
-        }
-        a[j+1] = key;
-    }
-}
-```
-
-### Notes
-
-* efficient for **small / nearly sorted arrays**
-* used inside hybrid sorts (like Timsort)
-
----
-
-## Efficient Sorting Algorithms
-
-## Merge Sort
-
-### Idea
-
-Divide array into two halves, sort each half, then merge.
-
-### Properties
-
-* time → O(n log n)
-* stable
-* not in-place (needs extra array)
-
-### C++ Code
-
-```cpp
-void merge(vector<int>& a, int l, int m, int r) {
-    vector<int> tmp;
-    int i=l, j=m+1;
-    while(i<=m && j<=r)
-        tmp.push_back(a[i] < a[j] ? a[i++] : a[j++]);
-    while(i<=m) tmp.push_back(a[i++]);
-    while(j<=r) tmp.push_back(a[j++]);
-    for(int k=0;k<tmp.size();k++)
-        a[l+k]=tmp[k];
-}
-
-void mergeSort(vector<int>& a, int l, int r) {
-    if(l>=r) return;
-    int m=(l+r)/2;
-    mergeSort(a,l,m);
-    mergeSort(a,m+1,r);
-    merge(a,l,m,r);
-}
+```text
+9534330
 ```
 
 ---
 
-## Quick Sort
+## Common Mistakes
 
-### Idea
-
-Choose a pivot and partition array into elements:
-
-* less than pivot
-* greater than pivot
-
-Recursively sort halves.
-
-### C++ Code (Lomuto Partition)
-
-```cpp
-int partition(vector<int>& a, int l, int r) {
-    int pivot = a[r];
-    int i = l;
-    for (int j = l; j < r; j++) {
-        if (a[j] < pivot) {
-            swap(a[i], a[j]);
-            i++;
-        }
-    }
-    swap(a[i], a[r]);
-    return i;
-}
-
-void quickSort(vector<int>& a, int l, int r) {
-    if (l < r) {
-        int p = partition(a, l, r);
-        quickSort(a, l, p-1);
-        quickSort(a, p+1, r);
-    }
-}
-```
-
-### Notes
-
-* average O(n log n)
-* worst O(n²)
-* in-place
-* not stable
-* used in competitive programming due to low constants
+| Mistake | Correct |
+|---|---|
+| "Quicksort is always O(n log n)" | O(n²) in the worst case, avoided by a random pivot |
+| "Counting sort is always the fastest" | Only if the range of values is small |
+| "`std::sort` is stable" | No. `std::stable_sort` is |
+| Comparator with `<=` | Undefined behaviour |
 
 ---
 
-## Heap Sort
+## Practice
 
-### Idea
+| # | Problem | Difficulty |
+|--:|---|---|
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy |
+| 1122 | [Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | Easy |
+| 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium |
+| 148 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium |
+| 179 | [Largest Number](https://leetcode.com/problems/largest-number/) | Medium |
+| 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium |
+| 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) 🔒 | Medium |
+| 274 | [H-Index](https://leetcode.com/problems/h-index/) | Medium |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium |
+| 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium |
+| 791 | [Custom Sort String](https://leetcode.com/problems/custom-sort-string/) | Medium |
+| 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | Medium |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard |
 
-Use a **binary heap** to extract maximum element repeatedly.
-
-### Outline
-
-1. build max heap
-2. repeatedly extract max
-3. place it at the end
-
-### Key Points
-
-* always O(n log n)
-* in-place
-* not stable
-
----
-
-## Non-Comparison Sorting Algorithms
-
-These use properties of numbers, not comparisons.
+🔒 = needs a LeetCode subscription
 
 ---
 
-## Counting Sort
+## Key Takeaways
 
-### Idea
+- With comparisons alone, nothing is faster than O(n log n).
 
-Count occurrences of each element.
+- Stable: bubble, insertion, merge, counting, radix. Not stable: selection, quick, heap.
 
-### Works When
+- Merge: stable and reliable, but O(n) memory. Quick: fast, with a bad worst case. Heap: O(1) memory.
 
-* elements are integers
-* small value range
-
-### Time
-
-O(n + k)
+- `std::sort` is introsort, a mixture of quick, heap and insertion sort.
 
 ---
 
-## Radix Sort
+## Test yourself
 
-### Idea
+<details>
+<summary>1. What does stable mean, and when do you need it?</summary>
 
-Sort digits from least significant to most significant using a stable sort.
+Equal elements keep their order. It matters when sorting by several criteria one after another.
+</details>
 
-Used for:
+<details>
+<summary>2. Why can't a comparison-based method be faster than O(n log n)?</summary>
 
-* integers
-* strings of same length
+There are n! orders, and each comparison can at best halve the number of possibilities. That requires log₂(n!) ≈ n log n comparisons.
+</details>
 
----
+<details>
+<summary>3. Which method does <code>std::sort</code> use?</summary>
 
-## Bucket Sort
+Introsort: quicksort, switching to heapsort if the recursion gets too deep, and insertion sort for small parts.
+</details>
 
-### Idea
+<details>
+<summary>4. Which O(n log n) method would you choose for a linked list?</summary>
 
-Distribute into buckets, sort each bucket, combine.
+Merge sort, because it needs no index access.
+</details>
 
-Used when data is uniformly distributed.
+<details>
+<summary>5. A million exam marks from 0 to 100. How do you sort them?</summary>
 
----
-
-## When to Use Which Sorting Algorithm
-
-| Situation                      | Best Choice          |
-| ------------------------------ | -------------------- |
-| Small / almost sorted          | Insertion sort       |
-| Always O(n log n) & stable     | Merge sort           |
-| Best practical general-purpose | Quick sort           |
-| Memory constrained             | Heap sort            |
-| Small integer range            | Counting sort        |
-| Big integers / strings         | Radix sort           |
-| CPU caches                     | Quick sort / Timsort |
-| Parallel sorting               | Merge sort           |
-
-Also note: **C++ std::sort** uses **Introsort**
-= QuickSort + HeapSort + InsertionSort hybrid.
+Counting sort: O(n + 101).
+</details>
 
 ---
 
-## Interview Questions
-
-### Q1. Why is merge sort stable but quick sort is not?
-
-Merge combines elements without swapping equal values across sides, preserving order. Partitioning in quicksort may reorder equal elements.
-
-### Q2. Why is O(n log n) the lower bound for comparison sorting?
-
-Because any comparison sorter must distinguish n! permutations, needing log₂(n!) ≈ n log n comparisons.
-
-### Q3. Why is quicksort used in practice despite worst case O(n²)?
-
-Average case is O(n log n) with small constants and good cache locality.
-
-### Q4. When does insertion sort beat quicksort?
-
-For very small arrays or nearly sorted data because of low overhead.
-
-### Q5. Why does counting sort beat comparison sorts?
-
-It does not rely on comparisons, so avoids O(n log n) lower bound when constraints allow.
-
----
-
-## LeetCode Problems Related to Sorting
-
-* [https://leetcode.com/problems/sort-colors/](https://leetcode.com/problems/sort-colors/)
-* [https://leetcode.com/problems/merge-intervals/](https://leetcode.com/problems/merge-intervals/)
-* [https://leetcode.com/problems/largest-number/](https://leetcode.com/problems/largest-number/)
-* [https://leetcode.com/problems/kth-largest-element-in-an-array/](https://leetcode.com/problems/kth-largest-element-in-an-array/)
-* [https://leetcode.com/problems/relative-sort-array/](https://leetcode.com/problems/relative-sort-array/)
-* [https://leetcode.com/problems/contains-duplicate/](https://leetcode.com/problems/contains-duplicate/)
-* [https://leetcode.com/problems/meeting-rooms-ii/](https://leetcode.com/problems/meeting-rooms-ii/)
-* [https://leetcode.com/problems/top-k-frequent-elements/](https://leetcode.com/problems/top-k-frequent-elements/)
-* [https://leetcode.com/problems/sort-characters-by-frequency/](https://leetcode.com/problems/sort-characters-by-frequency/)
-* [https://leetcode.com/problems/merge-k-sorted-lists/](https://leetcode.com/problems/merge-k-sorted-lists/)
-
----
-
-## Summary
-
-* Sorting is a fundamental building block for algorithms
-
-* Various algorithms exist with different trade-offs
-
-* Understanding when to use which algorithm is key for efficiency
-
-* Practice problems help solidify understanding and application
-
----
+[← Prev: Binary Search on Answer](../Searching%20Algorithms/Binary%20Search%20on%20Answer.md) · [Subject index](../README.md) · [Next: Bubble Sort →](Bubble%20Sort.md)

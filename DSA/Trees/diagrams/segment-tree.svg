@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A segment tree for sums</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Array: 2 1 5 3 4 6. Asked for: the sum from index 1 to 4.</text>
+<polyline points="500.0,105.0 270.0,185.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="500.0,105.0 730.0,185.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="270.0,185.0 170.0,265.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="270.0,185.0 370.0,265.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="730.0,185.0 630.0,265.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="730.0,185.0 830.0,265.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="170.0,265.0 110.0,345.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="170.0,265.0 230.0,345.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="630.0,265.0 570.0,345.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="630.0,265.0 690.0,345.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="452" y="82" width="96" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="500.0" y="100.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">21</text>
+<text x="500.0" y="118.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">[0, 5]</text>
+<rect x="222" y="162" width="96" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="270.0" y="180.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">8</text>
+<text x="270.0" y="198.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">[0, 2]</text>
+<rect x="682" y="162" width="96" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="730.0" y="180.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">13</text>
+<text x="730.0" y="198.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">[3, 5]</text>
+<rect x="122" y="242" width="96" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="170.0" y="260.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<text x="170.0" y="278.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">[0, 1]</text>
+<rect x="322" y="242" width="96" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="370.0" y="260.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<text x="370.0" y="278.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">[2]</text>
+<rect x="582" y="242" width="96" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="630.0" y="260.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">7</text>
+<text x="630.0" y="278.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">[3, 4]</text>
+<rect x="782" y="242" width="96" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="830.0" y="260.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">6</text>
+<text x="830.0" y="278.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">[5]</text>
+<rect x="62" y="322" width="96" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="110.0" y="340.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">2</text>
+<text x="110.0" y="358.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">[0]</text>
+<rect x="182" y="322" width="96" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="230.0" y="340.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">1</text>
+<text x="230.0" y="358.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">[1]</text>
+<rect x="522" y="322" width="96" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="570.0" y="340.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">3</text>
+<text x="570.0" y="358.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">[3]</text>
+<rect x="642" y="322" width="96" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="690.0" y="340.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">4</text>
+<text x="690.0" y="358.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">[4]</text>
+<text x="500" y="402" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#166534" text-anchor="middle">Three finished nodes are enough: 1 + 5 + 7 = 13</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

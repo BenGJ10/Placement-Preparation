@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Moving the root to a child</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Sum of all distances. n = 6 nodes, the root moves from 0 to 2.</text>
+<circle cx="365" cy="262" r="122" fill="#F0FDF4" stroke="#22C55E" stroke-width="2" stroke-dasharray="8 6"/>
+<circle cx="125" cy="188" r="88" fill="#FEF2F2" stroke="#EF4444" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="165.4,147.8 105.8,220.7" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="200.8,139.7 307.3,189.4" fill="none" stroke="#EA580C" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="319.0,220.2 282.0,288.1" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="337.6,221.7 361.8,291.4" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="350.6,210.3 437.6,253.8" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="180.0" cy="130.0" rx="23.0" ry="23.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="180.0" y="136.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">0</text>
+<ellipse cx="90.0" cy="240.0" rx="23.0" ry="23.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="90.0" y="246.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="330.0" cy="200.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="330.0" y="206.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="270.0" cy="310.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="270.0" y="316.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="370.0" cy="315.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="370.0" y="321.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">4</text>
+<ellipse cx="460.0" cy="265.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="460.0" y="271.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="580" y="105" width="395" height="190" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="590" y="135.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">answer(0) = 1 + 1 + 2 + 2 + 2 = 8</text>
+<text x="590" y="155.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve"></text>
+<text x="590" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">answer(2) = 8 − 4 + 2 = 6</text>
+<text x="590" y="195.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve"></text>
+<text x="590" y="215.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">In general, for a child w with size(w) nodes:</text>
+<text x="590" y="235.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">answer(w) = answer(v) − size(w) + (n − size(w))</text>
+<text x="590" y="255.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve"></text>
+<text x="590" y="275.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">One addition per edge, so O(n) for all nodes.</text>
+<text x="20" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="start">2 nodes: 1 farther away</text>
+<text x="400" y="125" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">4 nodes: 1 closer</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

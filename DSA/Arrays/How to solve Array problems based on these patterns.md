@@ -1,222 +1,197 @@
-# How to Solve Array Problems Using Core Patterns
+# How to Solve Array Problems
 
-Array problems become easy when you stop thinking in terms of random tricks and start mapping each question to a known pattern.
-
-This file gives a practical framework to identify and solve array questions using:
-
-* Two Pointers
-* Sliding Window
-* Prefix Sum
-* Difference Array
+> **TL;DR:** Don't look for a trick, look for the **pattern**. Four questions lead to it: Is it about a **contiguous** part? Is the array **sorted**, or may I sort it? Are there **negative** numbers? How large is **n**? This lesson shows the way from the task to the pattern, a procedure for the interview, and three problems solved step by step.
 
 ---
 
-## Step 1: Identify the Problem Type
+## 1. From the Task to the Pattern
 
-Before writing code, classify the question.
+![Decision tree for array problems](diagrams/array-decision.svg)
 
-### If the question says
+<sub>Editable source: [`array-decision.drawio`](diagrams/array-decision.drawio)</sub>
 
-* "pair", "triplet", "sorted array" -> think **Two Pointers**
-* "longest/shortest subarray", "at most k", "exact sum in window" -> think **Sliding Window**
-* "many range sum queries" -> think **Prefix Sum**
-* "many range updates" -> think **Difference Array**
-
-Most interview questions hide one of these keywords.
+| The task says | Pattern | Lesson |
+|---|---|---|
+| "Sorted", pair, triple | Two pointers | [Two Pointers](Two%20Pointers%20Patterns.md) |
+| "In place", remove, move | Read and write pointer | [Two Pointers](Two%20Pointers%20Patterns.md) |
+| Longest / shortest **contiguous** part with a condition | Sliding window | [Sliding Window](Sliding%20Window%20Patterns.md) |
+| Subarray with sum k, negative numbers possible | Prefix sum + hash map | [Prefix Sum](Prefix%20Sum%20Patterns.md) |
+| Many questions about range sums | Prefix sum | [Prefix Sum](Prefix%20Sum%20Patterns.md) |
+| Many range **updates** | Difference array | [Difference Array](Difference%20Array.md) |
+| Largest sum of a part | Kadane | [Classic Algorithms](Kadane%20and%20Classic%20Array%20Algorithms.md) |
+| Pair with a sum, **indices** wanted, unsorted | Hash map | [Hashing](../Strings%20and%20Hashing/Hashing.md) |
+| "Next larger element" | Monotonic stack | [Monotonic Stack](../Stacks%20and%20Queues/Monotonic%20Stack.md) |
+| k-th largest, top k | Heap or quickselect | [Heap](../Heaps%20and%20Greedy/Heap%20and%20Priority%20Queue.md) |
+| "Minimize the maximum" | Binary search on the answer | [Binary Search on Answer](../Searching%20Algorithms/Binary%20Search%20on%20Answer.md) |
+| Intervals, overlaps | Sort by start or end | [Intervals](../Heaps%20and%20Greedy/Intervals.md) |
 
 ---
 
-## Step 2: Pick the Right Pattern
+## 2. A Procedure for the Interview
 
-## A) Two Pointers
+1. **Repeat the task in your own words** and go through an example.
+2. **Ask about the limits:** How large is n? Negative numbers? Duplicates? Can the array be empty? May I change it?
+3. **Name the simple solution** and its complexity: "All pairs, O(n²)."
+4. **Look for the waste.** What is calculated repeatedly? What could be ruled out?
+5. **Choose the pattern** and explain *why* it is correct.
+6. **Write the code**, and speak while doing so.
+7. **Go through it by hand** with a small example, then with the edge cases.
+8. **State time and memory.**
 
-### Use when
+Step 4 is the most important one. Most patterns do nothing but avoid repeated work:
 
-* array is sorted (or can be sorted)
-* need pair/triplet relation
-* need in-place compaction/partition
+| Waste | Remedy |
+|---|---|
+| The same sum again and again | Prefix sum |
+| Neighbouring windows from scratch | Sliding window |
+| Searching for a partner | Hash map or sorting |
+| Comparisons whose result is already certain | Two pointers |
 
-### Template
+---
+
+## 3. Example 1: Two Sum
+
+*Unsorted, find the indices of two numbers with the sum target.*
+
+- **Simple:** all pairs, O(n²).
+- **Waste:** for each x, we search the whole array for target − x.
+- **Remedy:** remember what has been seen.
 
 ```cpp
-int l = 0, r = n - 1;
-while (l < r) {
-    // evaluate a[l], a[r]
-    // move l or r based on condition
-}
-```
-
-### Common examples
-
-* Two Sum in sorted array
-* 3Sum / 4Sum after sorting
-* Remove duplicates from sorted array
-
----
-
-## B) Sliding Window
-
-### Use when
-
-* question asks about contiguous subarray/substring
-* maintain dynamic segment while moving right
-
-### Fixed window template
-
-```cpp
-int k = ...;
-long long windowSum = 0;
-for (int i = 0; i < n; i++) {
-    windowSum += a[i];
-    if (i >= k) windowSum -= a[i - k];
-    if (i >= k - 1) {
-        // process current window
+vector<int> twoSum(const vector<int>& a, int target) {
+    unordered_map<int, int> position;
+    for (int i = 0; i < a.size(); i++) {
+        auto it = position.find(target - a[i]);
+        if (it != position.end()) return {it->second, i};
+        position[a[i]] = i;
     }
+    return {};
 }
 ```
 
-### Variable window template
+**Why not sort and use two pointers?** Sorting destroys the indices. If only the *values* or yes/no were asked for, it would be a good solution with O(1) memory.
+
+---
+
+## 4. Example 2: Longest Part with at Most k Zeros
+
+*An array of 0s and 1s. You may turn k zeros into ones. How long can a row of ones become?*
+
+Translate: *longest contiguous part with at most k zeros*. "Longest" + "contiguous" + "at most" → sliding window:
 
 ```cpp
-int l = 0;
-for (int r = 0; r < n; r++) {
-    // include a[r]
-    while (/* window invalid */) {
-        // remove a[l]
-        l++;
+int longestOnes(const vector<int>& a, int k) {
+    int l = 0, zeros = 0, best = 0;
+    for (int r = 0; r < a.size(); r++) {
+        zeros += a[r] == 0;
+        while (zeros > k) zeros -= a[l++] == 0;
+        best = max(best, r - l + 1);
     }
-    // best answer using [l..r]
+    return best;
 }
 ```
 
-### Common examples
-
-* Longest subarray with sum <= k
-* Minimum length subarray with sum >= target
-* Longest substring with at most k distinct characters
+The art was the translation and not the code.
 
 ---
 
-## C) Prefix Sum
+## 5. Example 3: the Same Question, Another Condition
 
-### Use when
+*Shortest part with a sum of at least k.*
 
-* repeated range sum queries are needed
-* subarray sum relation is easier with cumulative totals
+| Condition in the task | Solution | Complexity |
+|---|---|---|
+| Only **positive** numbers | Sliding window | O(n) |
+| Many different k, positive numbers | Prefix sums (sorted!) + binary search | O(log n) per start |
+| **Negative** numbers too | Prefix sums + monotonic deque | O(n) |
 
-### Formula
-
-Let `pref[i]` be sum of first `i` elements (1-based):
-
-`sum(l..r) = pref[r] - pref[l - 1]`
-
-### Template
-
-```cpp
-vector<long long> pref(n + 1, 0);
-for (int i = 1; i <= n; i++) {
-    pref[i] = pref[i - 1] + a[i - 1];
-}
-
-auto rangeSum = [&](int l, int r) {
-    return pref[r + 1] - pref[l];
-};
-```
-
-### Common examples
-
-* Range sum queries
-* Count subarrays with sum = k (with hash map)
-* Equilibrium index
+One word in the task ("positive") decides on the technique. So always read the limits first.
 
 ---
 
-## D) Difference Array
+## 6. Edge Cases to Test
 
-### Use when
-
-* many range increment/decrement operations
-* final array needed after all operations
-
-Instead of updating every index in `[l..r]`, do:
-
-* `diff[l] += val`
-* `diff[r + 1] -= val` (if in bounds)
-
-Then prefix sum over diff to reconstruct final values.
-
-### Template
-
-```cpp
-vector<long long> diff(n + 1, 0);
-
-for (auto &q : queries) {
-    int l = q[0], r = q[1], val = q[2];
-    diff[l] += val;
-    if (r + 1 < n) diff[r + 1] -= val;
-}
-
-vector<long long> ans(n);
-long long cur = 0;
-for (int i = 0; i < n; i++) {
-    cur += diff[i];
-    ans[i] = a[i] + cur;
-}
-```
-
----
-
-## Step 3: Dry Run with 5-6 Elements
-
-Before coding final solution:
-
-* dry run on small input
-* verify pointer/window movement
-* check boundaries (`0`, `n-1`, empty, single element)
-* verify duplicate handling if sorting involved
-
-This catches most bugs early.
-
----
-
-## Step 4: State Complexity Clearly
-
-In interviews always end with:
-
-* Time complexity
-* Space complexity
-* Why this is better than brute force
-
-Example:
-
-"Brute force is O(n^2). Using sliding window we process each element at most twice, so O(n) time and O(1) extra space."
+- Empty array, one element, two elements
+- All equal
+- Already sorted, sorted backwards
+- Only negative numbers
+- The answer is at the very beginning or at the very end
+- There is no solution
+- Very large values: overflow
 
 ---
 
 ## Common Mistakes
 
-* Forcing sliding window where negatives break monotonicity
-
-* Forgetting to sort before two pointers where required
-
-* Off-by-one errors in prefix/difference arrays
-
-* Updating answer before shrinking invalid window
-
-* Ignoring integer overflow (`int` vs `long long`)
+| Mistake | Better |
+|---|---|
+| Starting to write immediately | First the example, limits and simple solution |
+| Sliding window with negative numbers | Prefix sums |
+| Sorting although indices are needed | Hash map, or sort pairs (value, index) |
+| `int` for sums | `long long` |
+| Being silent for five minutes | Think aloud |
 
 ---
 
-## Quick Decision Checklist
+## Practice
 
-1. Is the subarray/segment contiguous? -> Sliding Window / Prefix
-
-2. Are there many range sums? -> Prefix Sum
-
-3. Are there many range updates? -> Difference Array
-
-4. Need pair/triplet relation? -> Two Pointers
-
-5. Input sorted or sortable? -> Two Pointers after sorting
+| # | Problem | Difficulty |
+|--:|---|---|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy |
+| 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Easy |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium |
+| 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium |
+| 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium |
+| 1423 | [Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/) | Medium |
+| 862 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard |
 
 ---
+
+## Key Takeaways
+
+- Contiguous? Sorted? Negative? How large? These four questions lead to the pattern.
+
+- Name the simple solution first, then look for the repeated work.
+
+- Many problems become easy once they are translated.
+
+- Test edge cases before you say "done".
+
+---
+
+## Test yourself
+
+<details>
+<summary>1. Which pattern suits "longest contiguous part with at most k …"?</summary>
+
+A sliding window with variable size.
+</details>
+
+<details>
+<summary>2. Why does the original Two Sum use a hash map and not two pointers?</summary>
+
+The array isn't sorted and the indices are asked for. Sorting would destroy them.
+</details>
+
+<details>
+<summary>3. The task contains negative numbers and asks for a subarray with sum k. What do you use?</summary>
+
+Prefix sums with a hash map.
+</details>
+
+<details>
+<summary>4. What should you do before writing code in an interview?</summary>
+
+Clarify the limits, go through an example, and name the simple solution with its complexity.
+</details>
+
+<details>
+<summary>5. How do you find the improvement over the simple solution?</summary>
+
+Look for work that is done repeatedly or comparisons whose result is already certain.
+</details>
+
+---
+
+[← Prev: Kadane and Classic Array Algorithms](Kadane%20and%20Classic%20Array%20Algorithms.md) · [Subject index](../README.md) · [Next: Hashing →](../Strings%20and%20Hashing/Hashing.md)

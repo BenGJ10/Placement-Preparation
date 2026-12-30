@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A red-black tree</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">No two reds in a row. Every path down contains the same number of black nodes.</text>
+<polyline points="330.2,119.6 211.6,177.5" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="369.8,119.6 488.4,177.5" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="174.2,203.4 127.2,249.2" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="205.8,203.4 252.8,249.2" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="494.2,203.4 447.2,249.2" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="525.8,203.4 572.8,249.2" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="120.0,285.6 139.0,322.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="580.0,285.6 561.0,322.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="600.0,285.6 619.0,322.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<ellipse cx="350.0" cy="110.0" rx="22.0" ry="22.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="350.0" y="115.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">13</text>
+<ellipse cx="190.0" cy="188.0" rx="22.0" ry="22.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="190.0" y="193.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">8</text>
+<ellipse cx="510.0" cy="188.0" rx="22.0" ry="22.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="510.0" y="193.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">17</text>
+<ellipse cx="110.0" cy="266.0" rx="22.0" ry="22.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="110.0" y="271.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="270.0" cy="266.0" rx="22.0" ry="22.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="270.0" y="271.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">11</text>
+<ellipse cx="430.0" cy="266.0" rx="22.0" ry="22.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="430.0" y="271.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">15</text>
+<ellipse cx="590.0" cy="266.0" rx="22.0" ry="22.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="590.0" y="271.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">25</text>
+<ellipse cx="150.0" cy="344.0" rx="22.0" ry="22.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="150.0" y="349.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">6</text>
+<ellipse cx="550.0" cy="344.0" rx="22.0" ry="22.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="550.0" y="349.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">22</text>
+<ellipse cx="630.0" cy="344.0" rx="22.0" ry="22.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="630.0" y="349.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">27</text>
+<rect x="700" y="95" width="275" height="230" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="710" y="148.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Black nodes on each path: 2</text>
+<text x="710" y="167.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">13 → 8 → 1 → 6:  13 and 1</text>
+<text x="710" y="186.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">13 → 8 → 11:  13 and 11</text>
+<text x="710" y="205.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">13 → 17 → 25 → 22:  13 and 25</text>
+<text x="710" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"></text>
+<text x="710" y="243.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">The shortest path: only black</text>
+<text x="710" y="262.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">The longest: red and black in turn</text>
+<text x="710" y="281.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">→ at most twice as long</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

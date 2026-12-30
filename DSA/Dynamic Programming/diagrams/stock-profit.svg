@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Any number of transactions: take every rise</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Prices 3 2 6 5 0 3.</text>
+<polyline points="80.0,80.0 80.0,310.0 790.0,310.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="126.4,212.5 216.7,237.0" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="246.5,229.5 347.1,120.0" fill="none" stroke="#16A34A" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="376.4,110.5 466.7,135.0" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="495.1,153.7 598.7,294.7" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="623.2,299.3 720.3,220.0" fill="none" stroke="#16A34A" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="110.0" cy="208.0" rx="17.0" ry="17.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="110.0" y="213.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="235.0" cy="242.0" rx="17.0" ry="17.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="235.0" y="247.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="360.0" cy="106.0" rx="17.0" ry="17.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="360.0" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">6</text>
+<ellipse cx="485.0" cy="140.0" rx="17.0" ry="17.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="485.0" y="145.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">5</text>
+<ellipse cx="610.0" cy="310.0" rx="17.0" ry="17.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="610.0" y="315.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">0</text>
+<ellipse cx="735.0" cy="208.0" rx="17.0" ry="17.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="735.0" y="213.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3</text>
+<text x="110" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">day 0</text>
+<text x="235" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">day 1</text>
+<text x="360" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">day 2</text>
+<text x="485" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">day 3</text>
+<text x="610" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">day 4</text>
+<text x="735" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">day 5</text>
+<text x="243" y="165" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#166534" text-anchor="start">+4</text>
+<text x="624" y="240" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#166534" text-anchor="start">+3</text>
+<text x="810" y="190" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#166534" text-anchor="start">4 + 3 = 7</text>
+<text x="810" y="220" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">Falling days are</text>
+<text x="810" y="238" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">simply left out.</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

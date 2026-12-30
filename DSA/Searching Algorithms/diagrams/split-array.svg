@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="319" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Split into at most 2 parts</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">7 2 5 10 8. Is a limit for the sum of each part sufficient? Fill greedily, begin a new part when it is full.</text>
+<rect x="170" y="90" width="91" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="215.5" y="118.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="261" y="90" width="26" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="274.0" y="118.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="287" y="90" width="65" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="319.5" y="118.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="376" y="90" width="130" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="441.0" y="118.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="530" y="90" width="104" height="46" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="582.0" y="118.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">8</text>
+<rect x="170" y="190" width="91" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="215.5" y="218.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="261" y="190" width="26" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="274.0" y="218.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="287" y="190" width="65" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="319.5" y="218.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="376" y="190" width="130" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="441.0" y="218.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="506" y="190" width="104" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="558.0" y="218.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">8</text>
+<text x="60" y="118" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">limit 17</text>
+<text x="261.0" y="154" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">= 14</text>
+<text x="441.0" y="154" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">= 10</text>
+<text x="582.0" y="154" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">= 8</text>
+<text x="655" y="118" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="start">3 parts: the limit is too small</text>
+<text x="60" y="218" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">limit 18</text>
+<text x="261.0" y="254" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">= 14</text>
+<text x="493.0" y="254" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">= 18</text>
+<text x="655" y="218" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">2 parts: 18 is sufficient, and the smallest</text>
+<text x="500" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Binary search between the largest element (10) and the total sum (32).</text>
+<text x="988" y="311" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

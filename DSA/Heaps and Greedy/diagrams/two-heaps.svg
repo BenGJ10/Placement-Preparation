@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The median between two heaps</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Numbers so far: 1 2 5 8. The smaller half on the left, the larger half on the right.</text>
+<rect x="40" y="80" width="400" height="190" rx="6" fill="#F3F8FC" stroke="#147EBA" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#147EBA" text-anchor="start">Max-heap: smaller half</text>
+<rect x="560" y="80" width="400" height="190" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="570" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">Min-heap: larger half</text>
+<polyline points="305.3,158.3 226.4,200.8" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="694.7,158.3 773.6,200.8" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="362.0,145.0 450.0,145.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="638.0,145.0 550.0,145.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<ellipse cx="330.0" cy="145.0" rx="28.0" ry="28.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="330.0" y="152.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="200.0" cy="215.0" rx="28.0" ry="28.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="200.0" y="222.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="670.0" cy="145.0" rx="28.0" ry="28.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="670.0" y="152.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">5</text>
+<ellipse cx="800.0" cy="215.0" rx="28.0" ry="28.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="800.0" y="222.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">8</text>
+<text x="500" y="150" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#166534" text-anchor="middle">3.5</text>
+<text x="500" y="172" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle">(2 + 5) / 2</text>
+<text x="500" y="312" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">The left heap has the same number of elements or one more. With an odd number, its top is the median.</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

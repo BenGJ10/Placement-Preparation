@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Kahn's algorithm</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The small number is the in-degree: how many requirements are still open.</text>
+<rect x="15" y="72" width="316" height="260" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="25" y="90" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Step 1</text>
+<rect x="341" y="72" width="316" height="260" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="351" y="90" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Step 2</text>
+<rect x="667" y="72" width="316" height="260" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="677" y="90" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Step 3</text>
+<polyline points="92.0,145.0 151.0,145.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="84.8,243.8 158.8,162.7" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="92.0,260.0 151.0,260.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="194.2,155.7 256.0,190.3" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="194.1,249.1 256.1,213.9" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="418.0,145.0 477.0,145.0" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="410.8,243.8 484.8,162.7" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="418.0,260.0 477.0,260.0" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="520.2,155.7 582.0,190.3" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="520.1,249.1 582.1,213.9" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="744.0,145.0 803.0,145.0" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="736.8,243.8 810.8,162.7" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="744.0,260.0 803.0,260.0" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="846.2,155.7 908.0,190.3" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="846.1,249.1 908.1,213.9" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<ellipse cx="70.0" cy="145.0" rx="22.0" ry="22.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="70.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="70.0" cy="260.0" rx="22.0" ry="22.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="70.0" y="265.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="175.0" cy="145.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="175.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<ellipse cx="175.0" cy="260.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="175.0" y="265.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="277.0" cy="202.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="277.0" y="207.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">E</text>
+<ellipse cx="396.0" cy="145.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="396.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="396.0" cy="260.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="396.0" y="265.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="501.0" cy="145.0" rx="22.0" ry="22.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="501.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">C</text>
+<ellipse cx="501.0" cy="260.0" rx="22.0" ry="22.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="501.0" y="265.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="603.0" cy="202.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="603.0" y="207.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">E</text>
+<ellipse cx="722.0" cy="145.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="722.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="722.0" cy="260.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="722.0" y="265.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="827.0" cy="145.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="827.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">C</text>
+<ellipse cx="827.0" cy="260.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="827.0" y="265.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="929.0" cy="202.0" rx="22.0" ry="22.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="929.0" y="207.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">E</text>
+<text x="88" y="125" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">0</text>
+<text x="88" y="240" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">0</text>
+<text x="193" y="125" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="start">2</text>
+<text x="193" y="240" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="start">1</text>
+<text x="295" y="182" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="start">2</text>
+<text x="173" y="318" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">A and B are ready</text>
+<text x="173" y="360" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle">result so far: –</text>
+<text x="519" y="125" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">0</text>
+<text x="519" y="240" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">0</text>
+<text x="621" y="182" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="start">2</text>
+<text x="499" y="318" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">C and D are now ready</text>
+<text x="499" y="360" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle">result so far: A B</text>
+<text x="947" y="182" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">0</text>
+<text x="825" y="318" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">only E is left</text>
+<text x="825" y="360" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle">result so far: A B C D</text>
+<text x="500" y="402" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Result: A B C D E. If nodes were left over whose number never reaches 0, there would be a cycle.</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

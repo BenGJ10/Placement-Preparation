@@ -1,280 +1,215 @@
 # Bucket Sort
 
-**Bucket Sort** is a non-comparison sorting algorithm that distributes elements into multiple **buckets**, sorts each bucket individually, and then concatenates the results.
-
-It is especially efficient when:
-
-* input is **uniformly distributed**
-* elements are real numbers or floats in a range (commonly `[0, 1)`)
-
-Bucket sort can achieve **average O(n)** time under reasonable assumptions.
+> **TL;DR:** Distribute the elements to **buckets** according to their value range, sort each bucket, and put them together. If the values are **evenly distributed**, each bucket contains only a few elements, and everything together is O(n) on average. If all land in one bucket, it becomes as slow as the method inside. The idea "bucket = frequency" solves *Top K Frequent Elements* in O(n).
 
 ---
 
-## Core Intuition
+## 1. The Idea
 
-Instead of comparing elements:
+Sorting post: first by city, then by district, then by street. Nobody compares a letter to Delhi with one to Pune. After a rough distribution, only small piles have to be sorted.
 
-1. **divide range into equal intervals** (buckets)
-2. **place each element in its corresponding bucket**
-3. **sort each bucket** (often with insertion sort)
-4. **concatenate all buckets in order**
+![Distribute, sort each bucket, put together](diagrams/bucket-sort.svg)
 
-If numbers are uniformly distributed, each bucket has few elements → sorting is cheap.
+<sub>Editable source: [`bucket-sort.drawio`](diagrams/bucket-sort.drawio)</sub>
 
 ---
 
-## When Bucket Sort Works Best
-
-Bucket sort is ideal when:
-
-* values lie in a **known, limited range**
-* values are **uniformly or near-uniformly distributed**
-* input includes **fractions / decimals / floating values**
-* approximate linear time performance is desired
-
-Examples:
-
-* sorting marks in range [0, 100]
-* sorting probabilities in [0,1)
-* hash-based grouping tasks
-* graphics and numeric simulation
-
----
-
-## Difference from Similar Algorithms
-
-| Algorithm     | Key Idea                                     |
-| ------------- | -------------------------------------------- |
-| Counting Sort | counts occurrences                           |
-| Radix Sort    | sorts digit by digit                         |
-| Bucket Sort   | groups values into buckets and sorts buckets |
-
-Bucket sort **can use counting sort or insertion sort internally**.
-
----
-
-## Bucket Sort Algorithm Steps
-
-1. Create `k` empty buckets
-2. Insert each element into appropriate bucket
-3. Sort each bucket individually
-4. Concatenate all buckets in order
-
----
-
-## Example (numbers in range [0,1))
-
-Array:
-
-```
-0.12 0.42 0.33 0.25 0.87 0.56
-```
-
-Buckets (size = 0.2 for demonstration)
-
-```
-[0.0–0.2): 0.12
-[0.2–0.4): 0.25 0.33
-[0.4–0.6): 0.42 0.56
-[0.6–0.8): —
-[0.8–1.0): 0.87
-```
-
-Sort each bucket and concatenate:
-
-```
-0.12 | 0.25 0.33 | 0.42 0.56 | 0.87
-```
-
----
-
-## Bucket Sort Implementation (C++)
-
-### Sorting floats in range `[0,1)`
+## 2. Decimal Numbers from 0 to 1
 
 ```cpp
-void bucketSort(vector<double>& a) {
+void bucketSort(vector<double>& a) {                    // values in [0, 1)
     int n = a.size();
-    if (n <= 0) return;
-
     vector<vector<double>> buckets(n);
-
-    // 1. Distribute elements into buckets
-    for (double x : a) {
-        int idx = n * x;                // bucket index
-        buckets[idx].push_back(x);
-    }
-
-    // 2. Sort each bucket individually
-    for (int i = 0; i < n; i++) {
-        sort(buckets[i].begin(), buckets[i].end());
-    }
-
-    // 3. Concatenate buckets
-    int k = 0;
-    for (int i = 0; i < n; i++) {
-        for (double x : buckets[i]) {
-            a[k++] = x;
-        }
+    for (double x : a) buckets[(int)(x * n)].push_back(x);         // 1. distribute
+    int i = 0;
+    for (auto& b : buckets) {
+        sort(b.begin(), b.end());                                  // 2. sort (small)
+        for (double x : b) a[i++] = x;                             // 3. put together
     }
 }
 ```
-
----
-
-## Bucket Sort for Integers in Known Range
-
-Generalized using mapping formula:
-
-```
-bucket_index = (value − min) / bucket_size
-```
-
-### Example Implementation
 
 ```cpp
-void bucketSortIntegers(vector<int>& a, int bucketSize = 5) {
+vector<double> a = {0.78, 0.17, 0.39, 0.26, 0.72, 0.94, 0.21, 0.12, 0.23, 0.68};
+bucketSort(a);
+for (double x : a) cout << x << " ";
+cout << "\n";
+```
+
+```text
+0.12 0.17 0.21 0.23 0.26 0.39 0.68 0.72 0.78 0.94
+```
+
+With ten elements, 0.78 lands in bucket ⌊0.78 · 10⌋ = 7, together with 0.72.
+
+For any range, first convert: `index = (x − min) / (max − min) · (n − 1)`.
+
+```cpp
+void bucketSortRange(vector<double>& a) {
     if (a.empty()) return;
-
-    int mn = *min_element(a.begin(), a.end());
-    int mx = *max_element(a.begin(), a.end());
-
-    int bucketCount = (mx - mn) / bucketSize + 1;
-
-    vector<vector<int>> buckets(bucketCount);
-
-    // distribute
-    for (int x : a) {
-        int idx = (x - mn) / bucketSize;
-        buckets[idx].push_back(x);
-    }
-
-    // sort buckets (insertion sort or std::sort)
-    for (auto& b : buckets)
+    int n = a.size();
+    double low = *min_element(a.begin(), a.end()), high = *max_element(a.begin(), a.end());
+    if (low == high) return;                                       // all equal
+    vector<vector<double>> buckets(n);
+    for (double x : a) buckets[(int)((x - low) / (high - low) * (n - 1))].push_back(x);
+    int i = 0;
+    for (auto& b : buckets) {
         sort(b.begin(), b.end());
-
-    // concatenate
-    int k = 0;
-    for (auto& b : buckets)
-        for (int x : b)
-            a[k++] = x;
+        for (double x : b) a[i++] = x;
+    }
 }
 ```
 
 ---
 
-## Complexity Analysis
+## 3. Complexity
 
-### Time Complexity
+| Case | Time | When |
+|---|---|---|
+| Average | O(n) | Even distribution, about n buckets |
+| Worst | O(n²) with insertion sort in the buckets, O(n log n) with `sort` | Everything in one bucket |
 
-| Case           | Complexity |
-| -------------- | ---------- |
-| Best / Average | O(n)       |
-| Worst          | O(n²)      |
+Memory O(n). **Stable**, if the method within the buckets is stable (insertion sort or `stable_sort`; the code above with `sort` isn't).
 
-Worst case happens when:
+**Why O(n)?** With n elements in n buckets, there is one element per bucket on average. Even though some have two or three, sorting them costs only a constant amount on average.
 
-* all elements fall into **one bucket**
-* bucket sorting degenerates to quadratic sorting
+![Even distribution compared with everything in one bucket](diagrams/bucket-distribution.svg)
 
-### Space Complexity
+<sub>Editable source: [`bucket-distribution.drawio`](diagrams/bucket-distribution.drawio)</sub>
 
-* O(n + k)
-  where k = number of buckets
+Everything depends on the **distribution**. Incomes, for example, are extremely uneven: 99% of the people would land in the first bucket.
 
 ---
 
-## Stability
+## 4. The Most Useful Application: Buckets by Frequency
 
-Bucket sort is **stable if bucket sorting is stable**.
+*The k most frequent elements.* With a heap, it is O(n log k). But the frequency lies between 1 and n, so it can be an index:
 
-For example:
+```cpp
+vector<int> topKFrequent(const vector<int>& a, int k) {
+    unordered_map<int, int> count;
+    for (int x : a) count[x]++;
+    vector<vector<int>> buckets(a.size() + 1);          // buckets[f] = all with frequency f
+    for (auto& [x, f] : count) buckets[f].push_back(x);
+    vector<int> result;
+    for (int f = a.size(); f > 0 && result.size() < k; f--)
+        for (int x : buckets[f])
+            if (result.size() < k) result.push_back(x);
+    return result;
+}
+```
 
-* using insertion sort → stable
-* using std::sort (not stable in C++) → not stable
-
----
-
-## Advantages
-
-* linear time on average when distribution is good
-* good for floating-point values
-* highly parallelizable (each bucket can be sorted independently)
-* conceptually simple
-
----
-
-## Disadvantages
-
-* needs extra memory for buckets
-* relies on good distribution
-* performance degrades if data is skewed
-* requires knowledge of input range
+O(n), and that is often the follow-up question: "Can you do it without a heap?"
 
 ---
 
-## Practical Applications
+## 5. Maximum Gap
 
-* distribution sort
-* hashing-based partitioning
-* external sorting design inspiration
-* uniform random data sorting
-* load-balancing problems
+*The largest difference between neighbours in sorted order, in O(n).* Another beautiful bucket idea. n numbers between min and max have n − 1 gaps, so the largest is **at least** the average (max − min)/(n − 1). If the buckets are no wider than that, you don't have to look for it *within* a bucket. So you only need the minimum and maximum of each one:
 
----
-
-## Common Interview Pitfalls
-
-* assuming O(n) always (it is data dependent)
-* forgetting range assumption
-* buckets too large or too small
-* ignoring stability requirement
-* not handling skewed distribution
-
----
-
-## Interview Questions
-
-### Q1. When is bucket sort better than counting sort?
-
-When input contains **fractional/real numbers** or large range with uniform distribution.
-
----
-
-### Q2. Why is bucket sort not always O(n)?
-
-Because worst case degenerates when elements land in the **same bucket**.
+```cpp
+int maximumGap(const vector<int>& a) {
+    int n = a.size();
+    if (n < 2) return 0;
+    int low = *min_element(a.begin(), a.end()), high = *max_element(a.begin(), a.end());
+    int width = max(1, (high - low) / (n - 1)), m = (high - low) / width + 1;
+    vector<int> mn(m, INT_MAX), mx(m, INT_MIN);
+    for (int x : a) {
+        int b = (x - low) / width;
+        mn[b] = min(mn[b], x);
+        mx[b] = max(mx[b], x);
+    }
+    int best = 0, previous = low;
+    for (int b = 0; b < m; b++) {
+        if (mn[b] == INT_MAX) continue;                 // empty bucket
+        best = max(best, mn[b] - previous);
+        previous = mx[b];
+    }
+    return best;
+}
+```
 
 ---
 
-### Q3. Is bucket sort comparison-based?
+## 6. Compared with Its Relatives
 
-Internal bucket sorting may be, but overall strategy is **not purely comparison-based**.
+| | Bucket = | Within the bucket |
+|---|---|---|
+| [Counting sort](Counting%20Sort.md) | Exactly one value | Nothing to do |
+| **Bucket sort** | A range of values | Has to be sorted |
+| [Radix sort](Radix%20Sort.md) | One digit | The next digit takes care of it |
 
----
-
-### Q4. Why does bucket sort often use insertion sort per bucket?
-
-Because:
-
-* buckets are small
-* insertion sort works very well for small, nearly sorted data
+Counting sort is therefore a bucket sort with one bucket per value.
 
 ---
 
-### Q5. Can bucket sort handle negative numbers?
+## Common Mistakes
 
-Yes, by shifting with minimum value, similar to counting sort.
+| Mistake | Consequence |
+|---|---|
+| `x * n` with x = 1.0 | Index n: outside. Limit it with `min(n - 1, …)` |
+| Dividing by (max − min) = 0 | Check for equal values first |
+| Using it for uneven data | The advantage is gone |
+| Negative index for negative numbers | Subtract the minimum |
+
+---
+
+## Practice
+
+| # | Problem | Difficulty |
+|--:|---|---|
+| 164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium |
+| 274 | [H-Index](https://leetcode.com/problems/h-index/) | Medium |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium |
+| 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium |
+| 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | Hard |
 
 ---
 
-## Summary
+## Key Takeaways
 
-* Bucket sort distributes elements into buckets and sorts buckets
-* Average time complexity ~ O(n), worst O(n²)
-* Best for **uniformly distributed numbers in known range**
-* Often used for **floating-point sorting and as radix/counting extensions**
-* Choice of bucket size strongly affects performance
+- Distribute roughly, sort in small groups, put together.
+
+- O(n) on average, if the data is evenly distributed.
+
+- Frequency as the bucket number: top k in O(n).
+
+- Counting sort is the special case with one bucket per value.
 
 ---
+
+## Test yourself
+
+<details>
+<summary>1. What does the speed of bucket sort depend on?</summary>
+
+On whether the values are evenly distributed over the buckets.
+</details>
+
+<details>
+<summary>2. What is the worst case?</summary>
+
+All elements land in one bucket. Then only the method within the bucket counts.
+</details>
+
+<details>
+<summary>3. How do you find the k most frequent elements in O(n)?</summary>
+
+Count with a hash map, put the elements into buckets by frequency, and collect from the highest frequency downwards.
+</details>
+
+<details>
+<summary>4. How is counting sort related to bucket sort?</summary>
+
+It is bucket sort with exactly one bucket for each value.
+</details>
+
+<details>
+<summary>5. When is bucket sort preferable to counting sort?</summary>
+
+For decimal numbers or a very large range with evenly distributed values.
+</details>
+
+---
+
+[← Prev: Radix Sort](Radix%20Sort.md) · [Subject index](../README.md) · [Next: Introduction to Recursion →](../Recursion/Introduction%20to%20Recursion.md)

@@ -1,452 +1,278 @@
-# Binary Search on Answers
+# Binary Search on the Answer
 
-**Binary Search on Answers** is a technique where we **binary search over the range of possible answers**, not directly over array indices.
-
-It is used when:
-
-* the answer is numeric (minimum / maximum / threshold)
-* checking a candidate answer is **possible or not**
-* the feasibility function is **monotonic**
-
-This is one of the **most important interview patterns**.
+> **TL;DR:** Sometimes you don't search in an array but among all **possible answers**. If you can check for a value x "Is x sufficient?", and if from some point on the answer is always yes, then you can use binary search for this point. Signal words: **"minimize the maximum"**, **"maximize the minimum"**, "smallest speed / capacity so that …". Effort: O(check · log(range)).
 
 ---
 
-## Core Idea
+## 1. An Example
 
-Instead of searching for an element, we search for the **best possible answer**.
+*Koko eats bananas. There are piles of 3, 6, 7 and 11. In each hour, she chooses one pile and eats up to k bananas of it. She has 8 hours. What is the smallest k?*
 
-We define a function:
+Calculating k directly is difficult. But **checking** a given k is easy:
 
-```
-isPossible(mid) → true / false
-```
+| k | Hours | Enough for 8? |
+|--:|---|:-:|
+| 1 | 3 + 6 + 7 + 11 = 27 | ✗ |
+| 2 | 2 + 3 + 4 + 6 = 15 | ✗ |
+| 3 | 1 + 2 + 3 + 4 = 10 | ✗ |
+| **4** | 1 + 2 + 2 + 3 = 8 | **✓** |
+| 5 | 1 + 2 + 2 + 3 = 8 | ✓ |
+| 11 | 1 + 1 + 1 + 1 = 4 | ✓ |
 
-Such that:
+✗ ✗ ✗ ✓ ✓ ✓ … Whoever eats faster never needs longer. So there is exactly one border, and we look for the **first ✓**.
 
-* for some answers → false
-* after a point → always true
-  OR
-* for some answers → true
-* after a point → always false
+![The search takes place in the range of possible answers](diagrams/answer-space.svg)
 
-This **monotonic behavior** allows binary search.
-
----
-
-## The Key Requirement: Monotonicity
-
-Binary search on answers works only if:
-
-```
-false false false true true true
-```
-
-OR
-
-```
-true true true false false false
-```
-
-If feasibility flips randomly, binary search **cannot be applied**.
-
----
-
-## General Template
+<sub>Editable source: [`answer-space.drawio`](diagrams/answer-space.drawio)</sub>
 
 ```cpp
-int low = minimum_possible_answer;
-int high = maximum_possible_answer;
-int ans = -1;
-
-while (low <= high) {
-    int mid = low + (high - low) / 2;
-
-    if (isPossible(mid)) {
-        ans = mid;          // mid is a valid answer
-        high = mid - 1;     // try to find better (smaller) answer
-    } else {
-        low = mid + 1;      // mid not valid, increase
+int minEatingSpeed(const vector<int>& piles, int hours) {
+    auto enough = [&](int k) {
+        long long needed = 0;
+        for (int p : piles) needed += (p + k - 1) / k;           // rounded up
+        return needed <= hours;
+    };
+    int low = 1, high = *max_element(piles.begin(), piles.end());
+    while (low < high) {
+        int mid = low + (high - low) / 2;
+        if (enough(mid)) high = mid;                             // perhaps it can be smaller
+        else low = mid + 1;
     }
-}
-
-return ans;
-```
-
-For **maximum answer problems**, directions reverse.
-
----
-
-## How to Identify Binary Search on Answers
-
-Look for phrases like:
-
-* minimum / maximum possible value
-* smallest / largest such that
-* minimize the maximum
-* maximize the minimum
-* capacity / speed / time / distance
-* can we do it in X?
-* allocation / partitioning problems
-
-If brute force is O(n × answer), this technique usually applies.
-
----
-
-## Step-by-Step Thinking Process (Interview Gold)
-
-1. Identify **search space of answers**
-2. Define **isPossible(x)**
-3. Check monotonicity
-4. Apply binary search
-5. Adjust bounds correctly
-
-Most candidates fail at **step 2 and 4**.
-
----
-
-## Classic Problem Patterns
-
-
-## 1. Minimum Value That Satisfies a Condition
-
-### Example: Square Root of a Number (Integer)
-
-Find floor(sqrt(n)).
-
----
-
-### Search Space
-
-```
-low = 0
-high = n
-```
-
----
-
-### Feasibility Function
-
-```
-mid * mid <= n
-```
-
----
-
-### Code
-
-```cpp
-int mySqrt(int x) {
-    long long low = 0, high = x;
-    int ans = 0;
-
-    while (low <= high) {
-        long long mid = low + (high - low) / 2;
-
-        if (mid * mid <= x) {
-            ans = mid;
-            low = mid + 1;
-        } else {
-            high = mid - 1;
-        }
-    }
-    return ans;
+    return low;
 }
 ```
 
----
-
-## 2. Minimize the Maximum (Partition Problems)
-
-### Example: Split Array Largest Sum
-
-Split array into `k` subarrays such that **maximum subarray sum is minimized**.
-
----
-
-### Search Space
-
+```cpp
+cout << minEatingSpeed({3, 6, 7, 11}, 8) << "\n";
 ```
-low = max element
-high = sum of all elements
+
+```text
+4
 ```
 
 ---
 
-### isPossible(mid)
+## 2. The Recipe
 
-Check if we can split array into ≤ k parts with max sum ≤ mid.
+1. **What is the answer?** A number: speed, capacity, distance, day.
+2. **Range:** what is the smallest and the largest answer that is possible?
+3. **Check:** write `possible(x)`. Usually a simple greedy loop.
+4. **Monotonic?** If x works, does x + 1 work too (or x − 1)? If not, the method isn't allowed.
+5. **Direction:** first true (minimum) or last true (maximum)?
+
+| Wanted | Pattern | Loop |
+|---|---|---|
+| **Smallest** x that works | F F F T T T | `if (ok(mid)) high = mid; else low = mid + 1;` |
+| **Largest** x that works | T T T F F F | `mid` rounded **up**, `if (ok(mid)) low = mid; else high = mid - 1;` |
+
+In the second case, `mid` has to be rounded up: `low + (high - low + 1) / 2`. Otherwise there is an endless loop with two elements.
 
 ---
 
-### Code
+## 3. Minimize the Maximum
+
+*Divide an array into k contiguous parts so that the largest sum of a part is as small as possible.* {7, 2, 5, 10, 8} with k = 2 → [7, 2, 5] and [10, 8], largest sum 18.
+
+**Turn the question round:** "If no part may be larger than S, how many parts do I need?" That is easy: fill each part as full as possible.
 
 ```cpp
-bool canSplit(vector<int>& a, int k, int maxSum) {
+int partsNeeded(const vector<int>& a, long long limit) {
     int parts = 1;
-    long long curr = 0;
-
+    long long sum = 0;
     for (int x : a) {
-        if (curr + x > maxSum) {
-            parts++;
-            curr = x;
-        } else {
-            curr += x;
-        }
+        if (sum + x > limit) { parts++; sum = 0; }               // start a new part
+        sum += x;
     }
-    return parts <= k;
+    return parts;
 }
-
-int splitArray(vector<int>& a, int k) {
-    int low = *max_element(a.begin(), a.end());
-    int high = accumulate(a.begin(), a.end(), 0);
-    int ans = high;
-
-    while (low <= high) {
-        int mid = low + (high - low) / 2;
-
-        if (canSplit(a, k, mid)) {
-            ans = mid;
-            high = mid - 1;
-        } else {
-            low = mid + 1;
-        }
+long long splitArray(const vector<int>& a, int k) {
+    long long low = *max_element(a.begin(), a.end());            // each element must fit
+    long long high = accumulate(a.begin(), a.end(), 0LL);        // everything in one part
+    while (low < high) {
+        long long mid = low + (high - low) / 2;
+        if (partsNeeded(a, mid) <= k) high = mid;
+        else low = mid + 1;
     }
-    return ans;
+    return low;
 }
 ```
-
----
-
-## 3. Maximum Value That Satisfies a Condition
-
-### Example: Aggressive Cows (Maximize Minimum Distance)
-
----
-
-### Search Space
-
-```
-low = 1
-high = max_position - min_position
-```
-
----
-
-### isPossible(mid)
-
-Can we place cows such that minimum distance ≥ mid?
-
----
-
-### Code
 
 ```cpp
-bool canPlace(vector<int>& stalls, int cows, int dist) {
-    int placed = 1;
-    int last = stalls[0];
-
-    for (int i = 1; i < stalls.size(); i++) {
-        if (stalls[i] - last >= dist) {
-            placed++;
-            last = stalls[i];
-        }
-    }
-    return placed >= cows;
-}
-
-int aggressiveCows(vector<int>& stalls, int cows) {
-    sort(stalls.begin(), stalls.end());
-
-    int low = 1;
-    int high = stalls.back() - stalls.front();
-    int ans = 0;
-
-    while (low <= high) {
-        int mid = low + (high - low) / 2;
-
-        if (canPlace(stalls, cows, mid)) {
-            ans = mid;
-            low = mid + 1;   // maximize
-        } else {
-            high = mid - 1;
-        }
-    }
-    return ans;
-}
+cout << splitArray({7, 2, 5, 10, 8}, 2) << "\n";
 ```
 
----
-
-## 4. Minimum Speed / Capacity Problems
-
-### Example: Koko Eating Bananas
-
-Find minimum eating speed.
-
----
-
-### Search Space
-
-```
-low = 1
-high = max pile size
+```text
+18
 ```
 
+![A limit of 17 needs three parts, a limit of 18 only two](diagrams/split-array.svg)
+
+<sub>Editable source: [`split-array.drawio`](diagrams/split-array.drawio)</sub>
+
+**The same problem in other clothes:** *book allocation* (students read consecutive books, the largest number of pages should be minimal), *painter's partition* (painters paint consecutive boards), *ship packages within D days* (smallest capacity). Whoever has understood one of them can solve all four.
+
 ---
 
-### isPossible(mid)
+## 4. Maximize the Minimum
 
-Compute total hours needed at speed `mid`.
-
----
-
-### Code
+*Aggressive cows: place k cows in stalls so that the smallest distance between two is as large as possible.* Check: "Can I place k cows with a distance of at least d?" Place each one as early as possible:
 
 ```cpp
-bool canEat(vector<int>& piles, int h, int speed) {
-    long long hours = 0;
-    for (int x : piles)
-        hours += (x + speed - 1) / speed;
-
-    return hours <= h;
-}
-
-int minEatingSpeed(vector<int>& piles, int h) {
-    int low = 1;
-    int high = *max_element(piles.begin(), piles.end());
-    int ans = high;
-
-    while (low <= high) {
-        int mid = low + (high - low) / 2;
-
-        if (canEat(piles, h, mid)) {
-            ans = mid;
-            high = mid - 1;
-        } else {
-            low = mid + 1;
-        }
+int aggressiveCows(vector<int> stalls, int cows) {
+    sort(stalls.begin(), stalls.end());                          // don't forget!
+    auto possible = [&](int d) {
+        int placed = 1, last = stalls[0];
+        for (int s : stalls)
+            if (s - last >= d) { placed++; last = s; }
+        return placed >= cows;
+    };
+    int low = 0, high = stalls.back() - stalls.front();
+    while (low < high) {
+        int mid = low + (high - low + 1) / 2;                    // rounded up
+        if (possible(mid)) low = mid;                            // perhaps it can be larger
+        else high = mid - 1;
     }
-    return ans;
+    return low;
+}
+```
+
+```cpp
+cout << aggressiveCows({1, 2, 8, 4, 9}, 3) << "\n";              // stalls 1, 4 and 8 (or 9)
+```
+
+```text
+3
+```
+
+---
+
+## 5. k-th Smallest
+
+*k-th smallest value in a table whose rows and columns are sorted.* The check is now: "How many values are ≤ x?" The smallest x with at least k values is the answer:
+
+```cpp
+int kthSmallest(const vector<vector<int>>& m, int k) {
+    int n = m.size(), low = m[0][0], high = m[n - 1][n - 1];
+    while (low < high) {
+        int mid = low + (high - low) / 2, count = 0;
+        for (int row = 0, col = n - 1; row < n; row++) {         // staircase: O(n)
+            while (col >= 0 && m[row][col] > mid) col--;
+            count += col + 1;
+        }
+        if (count >= k) high = mid;
+        else low = mid + 1;
+    }
+    return low;
+}
+```
+
+**Is `low` really in the table?** Yes. It is the *smallest* number with at least k values ≤ it, and the count only changes at values that exist.
+
+**Integer square root** is the simplest example: the largest x with x · x ≤ n.
+
+```cpp
+int integerRoot(int n) {
+    long long low = 0, high = n;
+    while (low < high) {
+        long long mid = low + (high - low + 1) / 2;
+        if (mid * mid <= n) low = mid; else high = mid - 1;
+    }
+    return low;
 }
 ```
 
 ---
 
-## Binary Search Direction Rules
+## 6. How Do I Recognize It?
 
-| Problem Type | If isPossible(mid) is true |
-| ------------ | -------------------------- |
-| Find minimum | move `high = mid - 1`      |
-| Find maximum | move `low = mid + 1`       |
+- "**Minimize the maximum**" or "**maximize the minimum**"
+- "Smallest … **so that** it is possible to …"
+- The answer is a number in a known range, and the range is large (up to 10⁹)
+- Checking is easy, calculating directly is hard
 
-Wrong direction = wrong answer.
-
----
-
-## Common Search Space Mistakes
-
-* choosing incorrect `low`
-* choosing incorrect `high`
-* not including all valid answers
-* integer overflow
-* wrong monotonic assumption
+**Effort:** O(n · log(range)). With n = 10⁵ and a range of 10⁹, that is 10⁵ · 30 = 3 million steps.
 
 ---
 
-## Time Complexity Pattern
+## Common Mistakes
 
-```
-Binary Search on Answer:
-O(log(answer_range) × cost_of_isPossible)
-```
-
-Often:
-
-* `isPossible` → O(n)
-* overall → O(n log range)
-
-This is why brute force TLEs but this passes.
+| Mistake | Better |
+|---|---|
+| Lower border too small | For splitting: the largest element, not 0 or 1 |
+| Not checking monotonicity | "If x works, does x + 1 work?" Say it aloud |
+| Rounding down when looking for the largest | `(high - low + 1) / 2` |
+| `int` in the check | Sums as `long long` |
+| Forgetting to sort | For cows, magnets and similar problems |
 
 ---
 
-## Common Mistakes (Very Important)
+## Practice
 
-* writing `isPossible` incorrectly
-* breaking monotonicity unintentionally
-* forgetting to update answer
-* infinite loop due to bad bounds
-* using `int` instead of `long long`
-* wrong mid update direction
+| # | Problem | Difficulty |
+|--:|---|---|
+| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy |
+| 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium |
+| 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium |
+| 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) | Medium |
+| 1482 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | Medium |
+| 1552 | [Magnetic Force Between Two Balls](https://leetcode.com/problems/magnetic-force-between-two-balls/) | Medium |
+| 2187 | [Minimum Time to Complete Trips](https://leetcode.com/problems/minimum-time-to-complete-trips/) | Medium |
+| 2439 | [Minimize Maximum of Array](https://leetcode.com/problems/minimize-maximum-of-array/) | Medium |
+| 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard |
+| 719 | [Find K-th Smallest Pair Distance](https://leetcode.com/problems/find-k-th-smallest-pair-distance/) | Hard |
+| 774 | [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/) 🔒 | Hard |
 
----
+🔒 = needs a LeetCode subscription
 
-## Interview Questions
-
-### Q1. Why binary search on answers works?
-
-Because feasibility function is **monotonic**.
-
----
-
-### Q2. How is it different from normal binary search?
-
-Normal binary search searches indices.
-This searches the **solution space**.
+*Magnetic Force Between Two Balls* is the aggressive cows problem. *Split Array Largest Sum* is book allocation and painter's partition.
 
 ---
 
-### Q3. When should this be preferred?
+## Key Takeaways
 
-When brute force checks answers linearly and feasibility is monotonic.
+- Search among the answers and not in the array.
 
----
+- Checking must be easy and monotonic.
 
-### Q4. What if feasibility is not monotonic?
+- Minimum: first true. Maximum: last true, with `mid` rounded up.
 
-Binary search cannot be applied.
-
----
-
-### Q5. How to debug wrong answers?
-
-Print:
-
-* low, mid, high
-* feasibility result
-* check boundary values manually
+- Book allocation, painters, ships and split array are the same problem.
 
 ---
 
-## LeetCode Problems for Binary Search on Answers
+## Test yourself
 
-* [https://leetcode.com/problems/koko-eating-bananas/](https://leetcode.com/problems/koko-eating-bananas/)
-* [https://leetcode.com/problems/split-array-largest-sum/](https://leetcode.com/problems/split-array-largest-sum/)
-* [https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)
-* [https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/)
-* [https://leetcode.com/problems/aggressive-cows/](https://leetcode.com/problems/aggressive-cows/) (GFG / classic)
-* [https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/)
-* [https://leetcode.com/problems/allocate-books/](https://leetcode.com/problems/allocate-books/)
-* [https://leetcode.com/problems/painters-partition-problem/](https://leetcode.com/problems/painters-partition-problem/)
-* [https://leetcode.com/problems/minimize-max-distance-to-gas-station/](https://leetcode.com/problems/minimize-max-distance-to-gas-station/)
+<details>
+<summary>1. What is the requirement for binary search on the answer?</summary>
+
+Monotonicity: from some value on, the check is always true (or always false).
+</details>
+
+<details>
+<summary>2. Which phrases in a task point to this technique?</summary>
+
+"Minimize the maximum", "maximize the minimum", "smallest capacity / speed so that …".
+</details>
+
+<details>
+<summary>3. Why is the lower border for "split array" the largest element?</summary>
+
+Every element has to fit into a part, so no smaller limit is possible.
+</details>
+
+<details>
+<summary>4. Why must <code>mid</code> be rounded up when looking for the largest valid value?</summary>
+
+Otherwise, with two remaining values, mid equals low and the loop never ends.
+</details>
+
+<details>
+<summary>5. What is the complexity?</summary>
+
+Cost of one check × log(size of the answer range).
+</details>
 
 ---
 
-## Summary
-
-* Binary Search on Answers searches **solution space**
-
-* Requires **monotonic feasibility**
-
-* Extremely common in hard interview problems
-
-* Pattern:
-
-  * define search space
-  * define isPossible
-  * binary search
-
-* Precision in boundaries and direction is crucial
-
----
-
+[← Prev: Binary Search](Binary%20Search.md) · [Subject index](../README.md) · [Next: Sorting Overview →](../Sorting%20Algorithms/Sorting%20Overview.md)

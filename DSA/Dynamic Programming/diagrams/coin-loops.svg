@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Which loop is on the outside?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Coins 1 and 2, amount 3.</text>
+<rect x="20" y="75" width="470" height="235" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="30" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Coins outside: combinations</text>
+<rect x="510" y="75" width="470" height="235" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">Amount outside: orders</text>
+<ellipse cx="70.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="70.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="120.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="120.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="170.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="170.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="270.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="270.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="320.0" cy="165.0" rx="21.0" ry="21.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="320.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="560.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="560.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="610.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="610.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="660.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="660.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="740.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="740.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="790.0" cy="165.0" rx="21.0" ry="21.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="790.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="880.0" cy="165.0" rx="21.0" ry="21.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="880.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="930.0" cy="165.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="930.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<text x="45" y="125" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">First all the 1s, then all the 2s.</text>
+<text x="535" y="125" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">Any coin can be the last one, every time.</text>
+<text x="45" y="232" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">2 + 1 never occurs: after the 2s, no 1 follows.</text>
+<text x="255" y="285" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#166534" text-anchor="middle">2 ways</text>
+<text x="535" y="232" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">1 + 2 and 2 + 1 are counted separately.</text>
+<text x="745" y="285" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#9A3412" text-anchor="middle">3 ways</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,238 +1,175 @@
 # Bubble Sort
 
-Bubble Sort is a simple comparison-based sorting algorithm that repeatedly **swaps adjacent elements if they are in the wrong order**.
-
-It gets its name because **larger elements “bubble up” to the end** of the array after each pass.
-
-Bubble sort is mainly used for:
-
-* teaching sorting concepts
-* very small input sizes
-* detecting whether an array is already sorted
+> **TL;DR:** Compare neighbours and swap them if they are in the wrong order. After each pass, the largest remaining element is at the end, like a bubble that rises. O(n²) on average and in the worst case, O(n) if the array is already sorted **and** you stop after a pass without a swap. Stable, in place, and unsuitable for practical use.
 
 ---
 
-## How Bubble Sort Works (Intuition)
+## 1. The Idea
 
-Consider the array:
+People stand in a row and should line up by height, but everyone can only see their direct neighbour. Each pair compares: if the left one is taller, they swap. If you go through the row once, the tallest person inevitably arrives at the right end.
 
-```
-5 1 4 2
-```
+![The first pass carries the largest element to the end](diagrams/bubble-sort-pass.svg)
 
-We compare adjacent elements:
-
-* compare 5 and 1 → swap → 1 5 4 2
-* compare 5 and 4 → swap → 1 4 5 2
-* compare 5 and 2 → swap → 1 4 2 5 ← largest element moved to the end
-
-After the first pass, the largest element is in its **correct final position**.
-We repeat the same process for the remaining portion.
+<sub>Editable source: [`bubble-sort-pass.drawio`](diagrams/bubble-sort-pass.drawio)</sub>
 
 ---
 
-## Algorithm Steps
+## 2. Going Through It
 
-1. Iterate multiple passes through array
-2. In each pass, compare adjacent elements
-3. Swap if left element > right element
-4. End early if no swaps occur (array already sorted)
+{5, 1, 4, 2, 8}:
+
+| Pass | Result | Swaps |
+|:-:|---|:-:|
+| 1 | 1 4 2 5 **8** | 3 |
+| 2 | 1 2 4 **5 8** | 1 |
+| 3 | 1 2 **4 5 8** | 0 → finished |
+
+After pass *i*, the last *i* elements are in their final place. So the inner loop can become shorter each time.
 
 ---
 
-## Basic Bubble Sort Implementation (C++)
+## 3. The Code
 
 ```cpp
 void bubbleSort(vector<int>& a) {
     int n = a.size();
-
-    for (int i = 0; i < n - 1; i++) {
-        for (int j = 0; j < n - i - 1; j++) {
-            if (a[j] > a[j + 1]) {
-                swap(a[j], a[j + 1]);
-            }
-        }
-    }
-}
-```
-
-This is the **naive implementation**.
-It always performs n² comparisons even if the array is already sorted.
-
----
-
-## Optimized Bubble Sort (Early Exit)
-
-We add a flag to check if any swap occurred.
-If **no swap happens in a pass → array is already sorted**.
-
-This improves best-case time complexity to O(n).
-
-```cpp
-void bubbleSortOptimized(vector<int>& a) {
-    int n = a.size();
-
-    for (int i = 0; i < n - 1; i++) {
-
+    for (int pass = 0; pass < n - 1; pass++) {
         bool swapped = false;
-
-        for (int j = 0; j < n - i - 1; j++) {
-            if (a[j] > a[j + 1]) {
-                swap(a[j], a[j + 1]);
+        for (int i = 0; i < n - 1 - pass; i++) {        // the end is already sorted
+            if (a[i] > a[i + 1]) {
+                swap(a[i], a[i + 1]);
                 swapped = true;
             }
         }
-
-        if (!swapped) break;
+        if (!swapped) return;                           // no swap: everything is in order
     }
 }
 ```
 
----
-
-## Time and Space Complexity
-
-| Case                                          | Time Complexity |
-| --------------------------------------------- | --------------- |
-| Best Case (already sorted, optimized version) | O(n)            |
-| Average Case                                  | O(n²)           |
-| Worst Case (reverse sorted)                   | O(n²)           |
-
-Space Complexity: **O(1)**
-Bubble sort is **in-place**.
-
----
-
-## Stability of Bubble Sort
-
-Bubble sort is **stable** because equal elements are **never swapped across each other**.
-Their relative order remains the same.
-
-Example:
-
-(3a, 3b, 2)
-
-Sorted output preserves order of `3a` and `3b`.
-
----
-
-## When Bubble Sort Is Used in Practice
-
-* teaching sorting
-* debugging / interviewing for basic concepts
-* nearly sorted small arrays
-* when stability matters and n is very small
-
-It is not used for large datasets because of **O(n²)** complexity.
-
----
-
-## When Not to Use Bubble Sort
-
-* large datasets
-* performance-critical apps
-* memory is not the bottleneck but time is
-
-Prefer Merge Sort, Quick Sort, Heap Sort in real systems.
-
----
-
-## Dry Run Example
-
-Array:
-
-```
-4 3 2 1
+```cpp
+vector<int> a = {5, 1, 4, 2, 8};
+bubbleSort(a);
+for (int x : a) cout << x << " ";
+cout << "\n";
 ```
 
-Pass 1:
-
-```
-3 4 2 1
-3 2 4 1
-3 2 1 4
+```text
+1 2 4 5 8
 ```
 
-Pass 2:
-
-```
-2 3 1 4
-2 1 3 4
-```
-
-Pass 3:
-
-```
-1 2 3 4
-```
-
-Sorted.
+Without the variable `swapped`, the method always needs O(n²), even with sorted data. This small improvement is exactly what is asked for in interviews.
 
 ---
 
-## Advantages
+## 4. Complexity
 
-* simple to understand
-* easy to implement
-* stable
-* in-place (no extra memory needed)
+| Case | Comparisons | Swaps | Example |
+|---|---|---|---|
+| Best | n − 1 | 0 | Already sorted |
+| Average | about n²/2 | about n²/4 | Random |
+| Worst | n(n − 1)/2 | n(n − 1)/2 | Sorted backwards |
 
----
+**Memory:** O(1).
 
-## Disadvantages
-
-* very slow for large inputs
-* performs many unnecessary swaps
-* rarely used in real-world software
+**Number of swaps = number of inversions.** An *inversion* is a pair in the wrong order. Each swap of two neighbours removes exactly one. If a question is "How many neighbouring swaps are at least necessary?", the answer is therefore the number of inversions. They can be counted faster with [merge sort](Merge%20Sort.md).
 
 ---
 
-## Interview Questions
+## 5. Stable? Yes
 
-### Q1. Why is bubble sort rarely used in practice?
-
-Because its time complexity is **O(n²)** and faster algorithms exist.
+Equal neighbours aren't swapped, because the condition is `>` and not `>=`. With `>=`, the method would lose its stability and would never stop early with equal elements.
 
 ---
 
-### Q2. Is bubble sort stable?
+## 6. Rabbits and Turtles
 
-Yes, because equal elements are not rearranged relative to each other.
+Large elements at the front move to the end in a single pass (*rabbits*). Small elements at the end move only **one** place to the left per pass (*turtles*). For {2, 3, 4, 5, 1}, the 1 alone causes four passes.
 
----
-
-### Q3. Is bubble sort adaptive?
-
-With the optimized version (early exit), yes.
-It becomes **O(n)** when array is already sorted.
+**Cocktail sort** goes back and forth alternately and helps with this case, but it remains at O(n²).
 
 ---
 
-### Q4. Difference between Bubble Sort and Selection Sort?
+## 7. When Is It Used?
 
-| Bubble Sort      | Selection Sort  |
-| ---------------- | --------------- |
-| swaps many times | minimizes swaps |
-| stable           | not stable      |
-| adaptive         | not adaptive    |
+Practically never. [Insertion sort](Insertion%20Sort.md) is just as simple, also stable, and faster in almost every case. Bubble sort is useful
+
+- for learning loops and invariants,
+- for checking whether an array is sorted (one pass),
+- as a starting point for the question "How could it be improved?".
+
+| | Bubble | Selection | Insertion |
+|---|---|---|---|
+| Swaps | Many | At most n − 1 | Shifts instead of swaps |
+| Nearly sorted | Fast only without turtles | O(n²) | Fast |
+| Stable | ✓ | ✗ | ✓ |
+
+---
+
+## Common Mistakes
+
+| Mistake | Consequence |
+|---|---|
+| Inner loop up to n − 1 | `a[i + 1]` is outside the array |
+| `>=` instead of `>` | Not stable, unnecessary swaps |
+| Forgetting `- pass` | Correct, but twice as many comparisons |
+| Forgetting `swapped` | No O(n) in the best case |
 
 ---
 
-### Q5. How many passes are required in worst case?
+## Practice
 
-`n − 1` passes.
+| # | Problem | Difficulty |
+|--:|---|---|
+| 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Easy |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium |
+| 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | Medium |
+
+---
+
+## Key Takeaways
+
+- Neighbours are compared and swapped. The largest rises to the end.
+
+- With early stopping, O(n) for sorted data, otherwise O(n²).
+
+- Number of swaps = number of inversions.
+
+- Stable and in place, but too slow for practice.
 
 ---
 
-## Summary
+## Test yourself
 
-* Bubble sort repeatedly swaps adjacent elements
-* Stable and in-place
-* Worst and average time complexity O(n²)
-* Only useful for:
+<details>
+<summary>1. What is certain after the k-th pass?</summary>
 
-  * learning
-  * very small datasets
-  * nearly sorted data
+The k largest elements are in their final places at the end.
+</details>
+
+<details>
+<summary>2. How do you achieve O(n) in the best case?</summary>
+
+Remember whether there was a swap. If a pass had none, stop.
+</details>
+
+<details>
+<summary>3. Is bubble sort stable?</summary>
+
+Yes, as long as only strictly larger elements are swapped.
+</details>
+
+<details>
+<summary>4. How many swaps does {3, 2, 1} need?</summary>
+
+3, because there are three inversions: (3,2), (3,1) and (2,1).
+</details>
+
+<details>
+<summary>5. Why is insertion sort preferred?</summary>
+
+It does fewer operations, shifts instead of swapping, and works better with nearly sorted data.
+</details>
 
 ---
+
+[← Prev: Sorting Overview](Sorting%20Overview.md) · [Subject index](../README.md) · [Next: Selection Sort →](Selection%20Sort.md)

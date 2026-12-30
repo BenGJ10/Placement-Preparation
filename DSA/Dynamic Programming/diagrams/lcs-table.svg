@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Longest common subsequence of abcde and ace</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">dp[i][j]: the first i letters of abcde and the first j letters of ace.</text>
+<rect x="110" y="110" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="149.0" y="140.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="188" y="110" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="227.0" y="140.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="266" y="110" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="305.0" y="140.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="344" y="110" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="383.0" y="140.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="110" y="158" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="149.0" y="188.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="188" y="158" width="78" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="227.0" y="188.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="266" y="158" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="305.0" y="188.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="344" y="158" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="383.0" y="188.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="110" y="206" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="149.0" y="236.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="188" y="206" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="227.0" y="236.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="266" y="206" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="305.0" y="236.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="344" y="206" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="383.0" y="236.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="110" y="254" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="149.0" y="284.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="188" y="254" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="227.0" y="284.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="266" y="254" width="78" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="305.0" y="284.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="344" y="254" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="383.0" y="284.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="110" y="302" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="149.0" y="332.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="188" y="302" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="227.0" y="332.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="266" y="302" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="305.0" y="332.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="344" y="302" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="383.0" y="332.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="110" y="350" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="149.0" y="380.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="188" y="350" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="227.0" y="380.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="266" y="350" width="78" height="48" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="305.0" y="380.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="344" y="350" width="78" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="383.0" y="380.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="510" y="105" width="465" height="100" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="520" y="141.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Same letter: diagonally + 1 (green)</text>
+<text x="520" y="160.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Both letters belong together. This happens for a, c and e.</text>
+<text x="520" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The way back over the green cells gives "ace".</text>
+<rect x="510" y="225" width="465" height="100" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="520" y="261.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Different letters: the larger of above and left</text>
+<text x="520" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">One of the two letters isn't needed.</text>
+<text x="520" y="299.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Try both and keep the better result.</text>
+<text x="100" y="139.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">–</text>
+<text x="100" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">a</text>
+<text x="100" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">b</text>
+<text x="100" y="283.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">c</text>
+<text x="100" y="331.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">d</text>
+<text x="100" y="379.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">e</text>
+<text x="149.0" y="102" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle">–</text>
+<text x="227.0" y="102" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle">a</text>
+<text x="305.0" y="102" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle">c</text>
+<text x="383.0" y="102" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle">e</text>
+<text x="742" y="370" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#0F172A" text-anchor="middle">Result: 3, at the bottom right</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

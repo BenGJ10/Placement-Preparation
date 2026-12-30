@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="319" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Expanding from the centre</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every palindrome has a centre: a letter (odd length) or a gap (even length).</text>
+<polyline points="192.0,180.0 126.0,180.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="204.0,180.0 270.0,180.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="704.0,95.0 704.0,175.0" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<rect x="90" y="110" width="72" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="126.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">b</text>
+<rect x="162" y="110" width="72" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="198.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">a</text>
+<rect x="234" y="110" width="72" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="270.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">b</text>
+<rect x="306" y="110" width="72" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="342.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">a</text>
+<rect x="378" y="110" width="72" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="414.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">d</text>
+<rect x="560" y="110" width="72" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="596.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">c</text>
+<rect x="632" y="110" width="72" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="668.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">b</text>
+<rect x="704" y="110" width="72" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="740.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">b</text>
+<rect x="776" y="110" width="72" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="812.0" y="142.2" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">d</text>
+<text x="198.0" y="205" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">centre: a letter</text>
+<text x="198.0" y="226" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle">b = b, further not possible: "bab"</text>
+<text x="704.0" y="205" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">centre: a gap</text>
+<text x="704.0" y="226" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle">b = b, then c ≠ d: "bb"</text>
+<text x="500" y="288" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">2n − 1 centres, each at most n steps: O(n²) time, O(1) memory</text>
+<text x="988" y="311" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

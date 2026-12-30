@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">As many events as possible</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Sorted by their end. Take an event if it begins after the last one taken has ended.</text>
+<polyline points="110.0,85.0 110.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="176.0,85.0 176.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="242.0,85.0 242.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="308.0,85.0 308.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="374.0,85.0 374.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="440.0,85.0 440.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="506.0,85.0 506.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="572.0,85.0 572.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="638.0,85.0 638.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="704.0,85.0 704.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="770.0,85.0 770.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="836.0,85.0 836.0,330.0" fill="none" stroke="#E2E8F0" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="176" y="90" width="198" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="275.0" y="111.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">1 – 4</text>
+<rect x="308" y="130" width="132" height="32" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="374.0" y="151.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">3 – 5</text>
+<rect x="110" y="170" width="396" height="32" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="308.0" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">0 – 6</text>
+<rect x="440" y="210" width="132" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="506.0" y="231.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5 – 7</text>
+<rect x="308" y="250" width="396" height="32" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="506.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">3 – 9</text>
+<rect x="638" y="290" width="198" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="737.0" y="311.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">8 – 11</text>
+<text x="110" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="176" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">1</text>
+<text x="242" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">2</text>
+<text x="308" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">3</text>
+<text x="374" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">4</text>
+<text x="440" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">5</text>
+<text x="506" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">6</text>
+<text x="572" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">7</text>
+<text x="638" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">8</text>
+<text x="704" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">9</text>
+<text x="770" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">10</text>
+<text x="836" y="350" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">11</text>
+<text x="384" y="111" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start">taken</text>
+<text x="450" y="151" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start">overlaps</text>
+<text x="516" y="191" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start">overlaps</text>
+<text x="582" y="231" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start">taken</text>
+<text x="714" y="271" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start">overlaps</text>
+<text x="846" y="311" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start">taken</text>
+<text x="110" y="372" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">The one that ends first leaves the most room for the others.</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

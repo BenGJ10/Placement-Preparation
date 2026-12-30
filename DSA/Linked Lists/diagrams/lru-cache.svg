@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">LRU cache with three places</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The hash map finds the node, the list knows the order. Both together: O(1).</text>
+<rect x="30" y="80" width="200" height="220" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Hash map</text>
+<rect x="300" y="80" width="670" height="220" rx="6" fill="#F3F8FC" stroke="#147EBA" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="310" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#147EBA" text-anchor="start">Doubly linked list</text>
+<polyline points="480.0,176.0 548.0,176.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="550.0,191.0 482.0,191.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="670.0,176.0 738.0,176.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="740.0,191.0 672.0,191.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="120.0,138.0 298.0,138.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="120.0,194.0 298.0,194.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="120.0,250.0 298.0,250.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="610.0,208.0 610.0,250.0 400.0,250.0 400.0,210.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="360" y="160" width="120" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="420.0" y="189.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">C: 30</text>
+<rect x="550" y="160" width="120" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="610.0" y="189.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A: 10</text>
+<rect x="740" y="160" width="120" height="46" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="800.0" y="189.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">B: 20</text>
+<rect x="60" y="118" width="60" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="90.0" y="143.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="60" y="174" width="60" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="90.0" y="199.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="60" y="230" width="60" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="90.0" y="255.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<text x="132" y="130" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">address</text>
+<text x="132" y="186" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">address</text>
+<text x="132" y="242" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">address</text>
+<text x="420.0" y="140" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">used last</text>
+<text x="800.0" y="140" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">oldest</text>
+<text x="460.0" y="270" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#EA580C" text-anchor="start">get(A): A moves to the front</text>
+<text x="500" y="340" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">put(D): the cache is full, so B at the end has to go.</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

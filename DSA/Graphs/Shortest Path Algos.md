@@ -1,347 +1,212 @@
 # Shortest Path Algorithms
 
-## What Is a Shortest Path?
-
-In a graph, a **shortest path** between two nodes is the path whose **total cost is minimum**, where cost may represent:
-
-* Number of edges
-* Sum of edge weights
-* Time, distance, or resource usage
-
-Different shortest path algorithms exist because **graph constraints differ**:
-
-* Weighted vs unweighted
-* Negative weights or not
-* Single source vs all pairs
-
-Choosing the correct algorithm is a **key interview skill**.
+> **TL;DR:** Which algorithm you need depends only on the **weights**. All equal: **BFS**. Only 0 and 1: **0–1 BFS**. Non-negative: **Dijkstra**. Negative: **Bellman–Ford**. All pairs: **Floyd–Warshall**. DAG: **topological order**. They all share the same basic step, **relaxation**: *"Is it cheaper via this node?"*
 
 ---
 
-## Classification of Shortest Path Problems
+## 1. Choosing
 
-| Problem Type                         | Algorithm      |
-| ------------------------------------ | -------------- |
-| Unweighted graph                     | BFS            |
-| Weights = 0 or 1                     | 0-1 BFS        |
-| Positive weights                     | Dijkstra       |
-| Negative weights (no negative cycle) | Bellman-Ford   |
-| All-pairs shortest path              | Floyd-Warshall |
+![The weights decide on the algorithm](diagrams/shortest-path-choice.svg)
+
+<sub>Editable source: [`shortest-path-choice.drawio`](diagrams/shortest-path-choice.drawio)</sub>
+
+| Graph | Algorithm | Time |
+|---|---|---|
+| All edges cost the same | [BFS](Breadth%20First%20Search.md) | O(V + E) |
+| Weights 0 or 1 | 0–1 BFS | O(V + E) |
+| Weights ≥ 0 | [Dijkstra](Dijkstra%20and%20Bellman%20Ford's%20Algos.md) | O(E log V) |
+| Negative weights | [Bellman–Ford](Dijkstra%20and%20Bellman%20Ford's%20Algos.md) | O(V · E) |
+| No cycles (DAG), any weights | [Topological sort](Topological%20Sort.md) | O(V + E) |
+| Between all pairs, small V | [Floyd–Warshall](Floyd%20Warshall.md) | O(V³) |
+| At most k edges | Bellman–Ford with k rounds | O(k · E) |
 
 ---
 
-## 1. Shortest Path in Unweighted Graph (BFS)
+## 2. The Common Core: Relaxation
 
-### When to Use
-
-* All edges have equal weight (implicitly 1)
-* Minimum number of steps / edges required
-
-### Why BFS Works
-
-BFS explores nodes **level by level**, ensuring the first time a node is reached, it is via the shortest path.
-
-### C++ Implementation
+`dist[v]` is the best path **known so far**. If the detour via u is shorter, improve it:
 
 ```cpp
-vector<int> shortestPathBFS(int n, vector<vector<int>>& adj, int src) {
-    vector<int> dist(n, -1);
-    queue<int> q;
+if (dist[u] + weight < dist[v]) {
+    dist[v] = dist[u] + weight;
+    parent[v] = u;                      // to reconstruct the path later
+}
+```
 
-    dist[src] = 0;
-    q.push(src);
+![A shorter path via u improves the entry of v](diagrams/relaxation.svg)
 
+<sub>Editable source: [`relaxation.drawio`](diagrams/relaxation.drawio)</sub>
+
+At the beginning: `dist[start] = 0`, everything else ∞. The algorithms differ only in the **order** in which they relax the edges.
+
+**A negative cycle** makes the question meaningless: with every round it gets cheaper, down to −∞.
+
+---
+
+## 3. 0–1 BFS
+
+*In a grid, how many walls must be broken at least to get from the top left to the bottom right?* A free cell costs 0, a wall costs 1.
+
+Dijkstra would work, but a heap isn't necessary. Use a **deque**: cost 0 → to the front (same distance as now), cost 1 → to the back. The deque always remains sorted:
+
+![Edges with cost 0 go to the front, with cost 1 to the back](diagrams/zero-one-bfs.svg)
+
+<sub>Editable source: [`zero-one-bfs.drawio`](diagrams/zero-one-bfs.drawio)</sub>
+
+```cpp
+int minWallsToBreak(const vector<string>& g) {
+    int m = g.size(), n = g[0].size();
+    vector<vector<int>> dist(m, vector<int>(n, INT_MAX));
+    deque<pair<int, int>> q = {{0, 0}};
+    dist[0][0] = 0;
     while (!q.empty()) {
-        int node = q.front();
-        q.pop();
-
-        for (int nei : adj[node]) {
-            if (dist[nei] == -1) {
-                dist[nei] = dist[node] + 1;
-                q.push(nei);
-            }
+        auto [r, c] = q.front(); q.pop_front();
+        for (auto [dr, dc] : {pair{1, 0}, {-1, 0}, {0, 1}, {0, -1}}) {
+            int x = r + dr, y = c + dc;
+            if (x < 0 || y < 0 || x >= m || y >= n) continue;
+            int cost = g[x][y] == '#';
+            if (dist[r][c] + cost >= dist[x][y]) continue;
+            dist[x][y] = dist[r][c] + cost;
+            if (cost) q.push_back({x, y}); else q.push_front({x, y});
         }
     }
-    return dist;
+    return dist[m - 1][n - 1];
 }
 ```
-
-### Complexity
-
-* Time: **O(V + E)**
-* Space: **O(V)**
-
----
-
-## 2. 0-1 BFS
-
-### When to Use
-
-* Edge weights are **only 0 or 1**
-* Faster than Dijkstra in this specific case
-
-### Key Idea
-
-Use a **deque** instead of a queue:
-
-* Weight 0 → push to front
-* Weight 1 → push to back
-
-### C++ Implementation
 
 ```cpp
-vector<int> zeroOneBFS(int n, vector<vector<pair<int,int>>>& adj, int src) {
-    deque<int> dq;
-    vector<int> dist(n, INT_MAX);
-
-    dist[src] = 0;
-    dq.push_front(src);
-
-    while (!dq.empty()) {
-        int node = dq.front();
-        dq.pop_front();
-
-        for (auto [nei, wt] : adj[node]) {
-            if (dist[node] + wt < dist[nei]) {
-                dist[nei] = dist[node] + wt;
-                if (wt == 0)
-                    dq.push_front(nei);
-                else
-                    dq.push_back(nei);
-            }
-        }
-    }
-    return dist;
-}
+cout << minWallsToBreak({".##",
+                         "##.",
+                         "##."}) << "\n";
 ```
 
-### Complexity
-
-* Time: **O(V + E)**
-* Space: **O(V)**
+```text
+2
+```
 
 ---
 
-## 3. Dijkstra’s Algorithm
+## 4. Another Question: the Worst Edge
 
-### When to Use
-
-* **Non-negative edge weights**
-* Single-source shortest path
-
-### Core Idea
-
-Always expand the node with the **currently known minimum distance** using a min-heap.
-
-### Important Limitation
-
-Dijkstra **fails with negative edge weights**.
-
-### C++ Implementation (Using Min Heap)
+Not always is the **sum** decisive. *Climb over a field of heights so that the largest single step is as small as possible.* Dijkstra still works if the "length" of a path never becomes smaller when it is extended. Instead of `dist + w`, you simply calculate `max(dist, w)`:
 
 ```cpp
-vector<int> dijkstra(int n, vector<vector<pair<int,int>>>& adj, int src) {
-    priority_queue<pair<int,int>, vector<pair<int,int>>, greater<>> pq;
-    vector<int> dist(n, INT_MAX);
-
-    dist[src] = 0;
-    pq.push({0, src});
-
-    while (!pq.empty()) {
-        auto [d, node] = pq.top();
-        pq.pop();
-
-        if (d > dist[node]) continue;
-
-        for (auto [nei, wt] : adj[node]) {
-            if (dist[node] + wt < dist[nei]) {
-                dist[nei] = dist[node] + wt;
-                pq.push({dist[nei], nei});
-            }
+int minimumEffort(const vector<vector<int>>& h) {
+    int m = h.size(), n = h[0].size();
+    vector<vector<int>> best(m, vector<int>(n, INT_MAX));
+    priority_queue<array<int, 3>, vector<array<int, 3>>, greater<>> q;
+    q.push({0, 0, 0});
+    best[0][0] = 0;
+    while (true) {
+        auto [effort, r, c] = q.top(); q.pop();
+        if (r == m - 1 && c == n - 1) return effort;    // the first arrival is the best one
+        for (auto [dr, dc] : {pair{1, 0}, {-1, 0}, {0, 1}, {0, -1}}) {
+            int x = r + dr, y = c + dc;
+            if (x < 0 || y < 0 || x >= m || y >= n) continue;
+            int e = max(effort, abs(h[x][y] - h[r][c]));        // instead of a sum
+            if (e < best[x][y]) { best[x][y] = e; q.push({e, x, y}); }
         }
     }
-    return dist;
 }
 ```
-
-### Complexity
-
-* Time: **O(E log V)**
-* Space: **O(V)**
-
----
-
-## 4. Bellman-Ford Algorithm
-
-### When to Use
-
-* Graph contains **negative edge weights**
-* Need to **detect negative cycles**
-
-### Key Idea
-
-Relax all edges **V-1 times**.
-If distance reduces on the Vth iteration → negative cycle exists.
-
-### C++ Implementation
 
 ```cpp
-vector<int> bellmanFord(int n, vector<vector<int>>& edges, int src) {
-    vector<int> dist(n, 1e9);
-    dist[src] = 0;
-
-    for (int i = 0; i < n - 1; i++) {
-        for (auto& e : edges) {
-            int u = e[0], v = e[1], wt = e[2];
-            if (dist[u] != 1e9 && dist[u] + wt < dist[v]) {
-                dist[v] = dist[u] + wt;
-            }
-        }
-    }
-
-    // Negative cycle detection
-    for (auto& e : edges) {
-        if (dist[e[0]] + e[2] < dist[e[1]]) {
-            cout << "Negative cycle detected\n";
-        }
-    }
-    return dist;
-}
+cout << minimumEffort({{1, 2, 2}, {3, 8, 2}, {5, 3, 5}}) << "\n";
 ```
 
-### Complexity
-
-* Time: **O(V × E)**
-* Space: **O(V)**
-
----
-
-## 5. Floyd-Warshall Algorithm
-
-### When to Use
-
-* **All-pairs shortest paths**
-* Graph size is small (≤ 500)
-
-### Core Idea
-
-Try all nodes as intermediate points.
-
-### C++ Implementation
-
-```cpp
-void floydWarshall(vector<vector<int>>& dist) {
-    int n = dist.size();
-
-    for (int k = 0; k < n; k++) {
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < n; j++) {
-                if (dist[i][k] < 1e9 && dist[k][j] < 1e9)
-                    dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j]);
-            }
-        }
-    }
-}
+```text
+2
 ```
 
-### Complexity
-
-* Time: **O(V³)**
-* Space: **O(V²)**
+Problems of this kind can also be solved with [binary search on the answer](../Searching%20Algorithms/Binary%20Search%20on%20Answer.md) + BFS, or with [Union-Find](Disjoint%20Set%20Union.md).
 
 ---
 
-## Algorithm Selection Guide ⭐️
+## 5. Additional Conditions Belong to the State
 
-| Graph Condition          | Algorithm      |
-| ------------------------ | -------------- |
-| Unweighted               | BFS            |
-| Weights = 0 or 1         | 0-1 BFS        |
-| Positive weights         | Dijkstra       |
-| Negative weights         | Bellman-Ford   |
-| Negative cycle detection | Bellman-Ford   |
-| All-pairs shortest path  | Floyd-Warshall |
+*Shortest route with at most one free ticket.* "Being in the city" isn't sufficient information. What matters is also whether the ticket has already been used. So each city becomes two nodes: (city, used?). Then run Dijkstra on this larger graph.
 
 ---
 
-## Common Interview Pitfalls
+## 6. A*
 
-* Using BFS for weighted graphs
-
-* Using Dijkstra when negative weights exist
-
-* Forgetting priority queue optimization
-
-* Missing negative cycle detection
-
-* Using Floyd-Warshall on large graphs
+Dijkstra expands equally in all directions, even away from the target. **A\*** sorts by *distance so far + estimated remaining distance* (for example as the crow flies). If the estimate is never too large, the result is still the shortest. Route planners and games use it. In an interview, a mention is enough.
 
 ---
 
-## Interview Questions
+## Common Mistakes
 
-### Q1. Why does Dijkstra fail with negative weights?
-
-**Answer:**
-Because it assumes that once a node’s shortest distance is finalized, it will never improve. Negative edges violate this assumption.
-
----
-
-### Q2. When should Bellman-Ford be preferred?
-
-**Answer:**
-When negative weights are present or when negative cycle detection is required.
+| Mistake | Better |
+|---|---|
+| BFS with different weights | Dijkstra |
+| Dijkstra with negative weights | Bellman–Ford |
+| `INT_MAX + weight` | Overflow. Use `long long` or a smaller ∞ |
+| Dijkstra although all weights are 1 | BFS is simpler and faster |
 
 ---
 
-### Q3. Why is BFS considered a shortest path algorithm?
+## Practice
 
-**Answer:**
-Because in unweighted graphs, distance equals number of edges, and BFS explores nodes in increasing edge count order.
-
----
-
-### Q4. Why is Floyd-Warshall rarely used in interviews?
-
-**Answer:**
-Due to its **O(V³)** complexity and high memory usage, making it impractical for large graphs.
-
----
-
-### Q5. Difference between Dijkstra and 0-1 BFS?
-
-**Answer:**
-0-1 BFS is optimized for graphs with weights {0,1} and runs in linear time without a heap.
+| # | Problem | Difficulty |
+|--:|---|---|
+| 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium |
+| 787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium |
+| 1091 | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | Medium |
+| 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
+| 1514 | [Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) | Medium |
+| 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium |
+| 1976 | [Number of Ways to Arrive at Destination](https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/) | Medium |
+| 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard |
+| 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
+| 2045 | [Second Minimum Time to Reach Destination](https://leetcode.com/problems/second-minimum-time-to-reach-destination/) | Hard |
+| 2290 | [Minimum Obstacle Removal to Reach Corner](https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/) | Hard |
 
 ---
 
-## LeetCode Problems to Practice (Shortest Path)
+## Key Takeaways
 
-1. [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/)
-2. [Network Delay Time](https://leetcode.com/problems/network-delay-time/)
-3. [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
-4. [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/)
-5. [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/)
-6. [Bellman Ford – Negative Cycle](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
-7. [Floyd Warshall Application – Find the City](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/)
-8. [Word Ladder](https://leetcode.com/problems/word-ladder/)
-9. [Minimum Cost to Make at Least One Valid Path](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/)
-10. [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/)
+- First look at the weights, then choose the algorithm.
 
-These cover **BFS, Dijkstra, Bellman-Ford concepts, and state-based shortest path problems**.
+- Relaxation: is it cheaper via this node?
+
+- 0 and 1: deque instead of a heap.
+
+- Additional conditions become part of the node.
 
 ---
 
-## Summary
+## Test yourself
 
-* Shortest path problems vary by **graph constraints**
+<details>
+<summary>1. Which algorithm do you take if all edges have weight 5?</summary>
 
-* No single algorithm fits all cases
+BFS. The number of edges times 5 gives the length.
+</details>
 
-* Correct algorithm selection is **frequently tested**
+<details>
+<summary>2. What is relaxation?</summary>
 
-* BFS, Dijkstra, and Bellman-Ford form the core foundation
+Checking whether the path to v via u is shorter than the best one known so far, and improving it if so.
+</details>
 
-* Mastery of these algorithms is essential for placements
+<details>
+<summary>3. Why is a deque sufficient for 0–1 BFS?</summary>
+
+Edges with cost 0 keep the distance (front), edges with cost 1 increase it by 1 (back). So the deque stays sorted.
+</details>
+
+<details>
+<summary>4. What happens with a negative cycle?</summary>
+
+There is no shortest path, because every round makes the path cheaper.
+</details>
+
+<details>
+<summary>5. Under what condition does Dijkstra work with a different "length", such as the maximum?</summary>
+
+Extending a path must never make it better.
+</details>
 
 ---
+
+[← Prev: Topological Sort](Topological%20Sort.md) · [Subject index](../README.md) · [Next: Dijkstra and Bellman Ford's Algos →](Dijkstra%20and%20Bellman%20Ford%27s%20Algos.md)

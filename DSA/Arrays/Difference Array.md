@@ -1,343 +1,217 @@
 # Difference Array
 
-A **Difference Array** is an optimization technique used to handle **multiple range update operations efficiently** on an array.
-
-Instead of updating every element in a range `[l, r]` (which is O(n) per update), the difference array allows each update in **O(1)** time.
-
-The final array is obtained by taking the **prefix sum** of the difference array.
+> **TL;DR:** The counterpart of the prefix sum. Adding a value to a whole range costs only **two changes**: `+x` at the start, `−x` just after the end. After **all** updates, one pass of prefix sums delivers the final array. q updates cost O(q + n) instead of O(q · n). It is made for "many range updates, one result at the end".
 
 ---
 
-## Why Difference Array Exists
+## 1. The Problem
 
-Consider this problem:
+An airline receives bookings: "5 seats on flights 1 to 3", "2 seats on flights 2 to 5" and 100,000 more. How many seats are booked on each flight?
 
-> Given an array of size `n`, perform `q` range updates:
-> add `x` to all elements in range `[l, r]`.
+If you go through the whole range for every booking, that's up to 10⁵ · 10⁵ steps.
 
-### Naive Approach
+**The idea:** don't write down how many people *are* on each flight but how the number **changes** from one flight to the next. A booking for 1 to 3 changes something at only two places: from flight 1 on, there are 5 more. From flight 4 on, there are 5 fewer.
 
-For each update:
+---
+
+## 2. Step by Step
+
+Six flights (0 to 5), +5 on [1, 3] and +2 on [2, 5]:
+
+| | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| after +5 on [1, 3] | 0 | **5** | 0 | 0 | **−5** | 0 | 0 |
+| after +2 on [2, 5] | 0 | 5 | **2** | 0 | −5 | 0 | **−2** |
+| running sum = result | 0 | 5 | 7 | 7 | 2 | 2 | |
+
+![Two changes per booking, then one running sum](diagrams/difference-array.svg)
+
+<sub>Editable source: [`difference-array.drawio`](diagrams/difference-array.drawio)</sub>
 
 ```cpp
-for (int i = l; i <= r; i++)
-    a[i] += x;
-```
-
-Time complexity:
-
-```
-O(n × q)   // too slow
-```
-
-Difference array reduces this to:
-
-```
-O(q + n)
-```
-
----
-
-## Core Idea
-
-Instead of updating the whole range:
-
-* mark where the update **starts**
-* mark where the update **ends**
-
----
-
-## Definition
-
-Given original array `a[]`, the **difference array** `diff[]` is defined as:
-
-```
-diff[0] = a[0]
-diff[i] = a[i] − a[i−1]   for i ≥ 1
-```
-
-Conversely:
-
-```
-a[i] = diff[0] + diff[1] + ... + diff[i]
-```
-
-That is, **original array = prefix sum of diff array**.
-
----
-
-## Range Update Using Difference Array
-
-To add value `x` to range `[l, r]`:
-
-```
-diff[l]     += x
-diff[r + 1] -= x
-```
-
-That’s it.
-
-After processing all updates, take prefix sum of `diff` to rebuild the final array.
-
----
-
-## Why This Works (Intuition)
-
-When prefix sum is applied:
-
-* from index `l` onward → value `x` starts getting added
-* from index `r + 1` onward → value `x` is cancelled
-
-So indices `[l, r]` get incremented by `x`.
-
----
-
-## Step-by-Step Example
-
-Initial array (n = 6):
-
-```
-a = [0, 0, 0, 0, 0, 0]
-```
-
-Operations:
-
-```
-add 5 to [1, 3]
-add 2 to [2, 5]
-```
-
-### Build diff array
-
-Initialize:
-
-```
-diff = [0, 0, 0, 0, 0, 0, 0]   // size n+1
-```
-
-Operation 1:
-
-```
-diff[1] += 5
-diff[4] -= 5
-```
-
-Operation 2:
-
-```
-diff[2] += 2
-diff[6] -= 2
-```
-
-Final diff:
-
-```
-[0, 5, 2, 0, -5, 0, -2]
-```
-
-### Prefix sum to recover array
-
-```
-a[0] = 0
-a[1] = 5
-a[2] = 7
-a[3] = 7
-a[4] = 2
-a[5] = 2
-```
-
----
-
-## Implementation in C++
-
-### Apply Multiple Range Updates
-
-```cpp
-vector<int> rangeUpdate(int n, vector<vector<int>>& updates) {
-    vector<int> diff(n + 1, 0);
-
-    for (auto& u : updates) {
-        int l = u[0];
-        int r = u[1];
-        int val = u[2];
-
-        diff[l] += val;
-        if (r + 1 < n)
-            diff[r + 1] -= val;
+vector<long long> applyUpdates(int n, const vector<array<int,3>>& updates) {
+    vector<long long> diff(n + 1, 0);                  // one more: space for the "end" at n
+    for (auto [l, r, x] : updates) {
+        diff[l] += x;
+        diff[r + 1] -= x;
     }
-
-    vector<int> a(n);
-    a[0] = diff[0];
-
-    for (int i = 1; i < n; i++)
-        a[i] = a[i - 1] + diff[i];
-
-    return a;
-}
-```
-
----
-
-### Convert Existing Array to Difference Array
-
-```cpp
-vector<int> buildDiffArray(vector<int>& a) {
-    int n = a.size();
-    vector<int> diff(n);
-
-    diff[0] = a[0];
-    for (int i = 1; i < n; i++)
-        diff[i] = a[i] - a[i - 1];
-
+    for (int i = 1; i < n; i++) diff[i] += diff[i - 1];
+    diff.pop_back();
     return diff;
 }
 ```
 
----
-
-## Difference Array + Prefix Sum Relationship
-
-This is important:
-
-| Technique        | Purpose                             |
-| ---------------- | ----------------------------------- |
-| Difference Array | Fast range updates                  |
-| Prefix Sum       | Fast range queries / reconstruction |
-
-Difference array is essentially **inverse of prefix sum**.
-
----
-
-## Difference Array in 2D (Advanced)
-
-Used for **submatrix updates**.
-
-
-### 2D Range Update Trick
-
-To add `val` to submatrix `(r1,c1)` → `(r2,c2)`:
-
-```
-diff[r1][c1]     += val
-diff[r1][c2+1]   -= val
-diff[r2+1][c1]   -= val
-diff[r2+1][c2+1] += val
+```cpp
+for (long long x : applyUpdates(6, {{1, 3, 5}, {2, 5, 2}})) cout << x << " ";
+cout << "\n";
 ```
 
-Then:
+```text
+0 5 7 7 2 2
+```
 
-* prefix sum row-wise
-* prefix sum column-wise
+If the array isn't empty at the beginning, simply add the original values at the end.
 
 ---
 
-### 2D Difference Array Skeleton
+## 3. Why Is It Correct?
+
+The difference array of a is d[i] = a[i] − a[i−1]. The running sum of d gives a again, because everything in between cancels out. Prefix sum and difference are therefore **inverse** operations, like integrating and differentiating.
+
+If you increase a[l..r] by x, all differences *within* the range stay the same. Only the one at the beginning and the one just after the end change.
+
+---
+
+## 4. Points in Time: Car Pooling
+
+*A car has 4 seats. Passengers get on and off at certain kilometres. Does it always work out?* Each trip is a range update on the road:
 
 ```cpp
-vector<vector<int>> diff(m+1, vector<int>(n+1, 0));
+bool carPooling(const vector<vector<int>>& trips, int capacity) {      // {people, from, to}
+    vector<int> change(1001, 0);
+    for (auto& t : trips) {
+        change[t[1]] += t[0];
+        change[t[2]] -= t[0];                          // getting off at "to": free again there
+    }
+    int inside = 0;
+    for (int c : change)
+        if ((inside += c) > capacity) return false;
+    return true;
+}
+```
 
-diff[r1][c1] += val;
-diff[r1][c2+1] -= val;
-diff[r2+1][c1] -= val;
-diff[r2+1][c2+1] += val;
+**Look at the end carefully.** Is the last position included (`r + 1`) or not (`to`)? This is the most frequent error with this technique.
+
+### When the coordinates are huge
+
+For times up to 10⁹, an array is too large. Then use a `map` in which only the points of change are stored. This is called a **sweep line**:
+
+```cpp
+int maxAtTheSameTime(const vector<pair<int,int>>& meetings) {          // [start, end)
+    map<int, int> change;
+    for (auto [s, e] : meetings) { change[s]++; change[e]--; }
+    int now = 0, best = 0;
+    for (auto [time, c] : change) best = max(best, now += c);
+    return best;
+}
+```
+
+This is the number of meeting rooms needed. More about it in [Intervals](../Heaps%20and%20Greedy/Intervals.md).
+
+---
+
+## 5. Two Dimensions
+
+To add x to a rectangle, four corners change. Afterwards, sum up the rows and then the columns:
+
+![Four corners change for one rectangle](diagrams/difference-2d.svg)
+
+<sub>Editable source: [`difference-2d.drawio`](diagrams/difference-2d.drawio)</sub>
+
+```cpp
+vector<vector<int>> updateRectangles(int m, int n, const vector<array<int,5>>& updates) {
+    vector<vector<int>> d(m + 1, vector<int>(n + 1, 0));
+    for (auto [r1, c1, r2, c2, x] : updates) {
+        d[r1][c1] += x;      d[r1][c2 + 1] -= x;
+        d[r2 + 1][c1] -= x;  d[r2 + 1][c2 + 1] += x;
+    }
+    for (int i = 0; i < m; i++)
+        for (int j = 1; j < n; j++) d[i][j] += d[i][j - 1];
+    for (int i = 1; i < m; i++)
+        for (int j = 0; j < n; j++) d[i][j] += d[i - 1][j];
+    d.pop_back();
+    for (auto& row : d) row.pop_back();
+    return d;
+}
 ```
 
 ---
 
-## When to Use Difference Array
+## 6. Which Tool When?
 
-Use difference array when:
-
-* many **range updates**
-* final values needed after all updates
-* no intermediate queries required
-* constraints are large
-
-Avoid when:
-
-* frequent point queries are required mid-way
-* both update and query operations are mixed (use Fenwick / Segment Tree)
+| | Range update | Query | Suitable if |
+|---|---|---|---|
+| Plain array | O(n) | O(1) | Few updates |
+| **Difference array** | **O(1)** | O(n) once at the end | All updates first, then one result |
+| Prefix sum | O(n) | **O(1)** per range | No updates, many questions |
+| Fenwick / segment tree | O(log n) | O(log n) | Updates and questions mixed |
 
 ---
 
 ## Common Mistakes
 
-* forgetting `r + 1` boundary check
-* not using array size `n + 1`
-* applying prefix sum incorrectly
-* mixing prefix sum logic with diff updates
-* integer overflow (use `long long`)
+| Mistake | Better |
+|---|---|
+| Array of size n | n + 1, otherwise `r + 1` is outside |
+| Asking in between | The array is only correct after the running sum |
+| Inclusive and exclusive mixed up | Read the task: is the end part of it? |
+| Overflow | `long long` |
 
 ---
 
-## Difference Array vs Segment Tree
+## Practice
 
-| Feature      | Difference Array   | Segment Tree |
-| ------------ | ------------------ | ------------ |
-| Range update | O(1)               | O(log n)     |
-| Point query  | O(n) (after build) | O(log n)     |
-| Mixed ops    | No                 | Yes          |
-| Simplicity   | Very simple        | Complex      |
-| Memory       | Low                | Higher       |
+| # | Problem | Difficulty |
+|--:|---|---|
+| 370 | [Range Addition](https://leetcode.com/problems/range-addition/) 🔒 | Medium |
+| 731 | [My Calendar II](https://leetcode.com/problems/my-calendar-ii/) | Medium |
+| 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium |
+| 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Medium |
+| 1589 | [Maximum Sum Obtained of Any Permutation](https://leetcode.com/problems/maximum-sum-obtained-of-any-permutation/) | Medium |
+| 2381 | [Shifting Letters II](https://leetcode.com/problems/shifting-letters-ii/) | Medium |
+| 2536 | [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | Medium |
+| 995 | [Minimum Number of K Consecutive Bit Flips](https://leetcode.com/problems/minimum-number-of-k-consecutive-bit-flips/) | Hard |
 
----
-
-## Interview Questions
-
-### Q1. Why difference array updates are O(1)?
-
-Because only two indices (`l` and `r+1`) are modified per update.
+🔒 = needs a LeetCode subscription
 
 ---
 
-### Q2. Why prefix sum is required after updates?
+## Key Takeaways
 
-Because diff array stores **changes**, not final values.
+- Range update: +x at l, −x at r + 1.
 
----
+- One running sum at the end makes the final array.
 
-### Q3. Can difference array handle negative updates?
+- The difference array is the inverse of the prefix sum.
 
-Yes. Add negative values exactly the same way.
+- For huge coordinates: a `map` of changes (sweep line).
 
----
-
-### Q4. What if updates are dynamic with queries?
-
-Difference array alone is insufficient.
-Use Fenwick Tree or Segment Tree.
+- Mixed updates and questions need a tree.
 
 ---
 
-### Q5. Why size is n+1?
+## Test yourself
 
-To safely apply `diff[r+1] -= val` without overflow.
+<details>
+<summary>1. Why are only two changes necessary for a range update?</summary>
+
+Only the difference at the beginning and the one just after the end change. Within the range, everything moves by the same amount.
+</details>
+
+<details>
+<summary>2. Why does the array have size n + 1?</summary>
+
+If the range ends at the last element, `r + 1` is equal to n.
+</details>
+
+<details>
+<summary>3. When is the difference array unsuitable?</summary>
+
+When values are asked for between the updates.
+</details>
+
+<details>
+<summary>4. What is the relationship to the prefix sum?</summary>
+
+They are inverse to each other. The prefix sum of the difference array is the original.
+</details>
+
+<details>
+<summary>5. How do you handle times up to 10⁹?</summary>
+
+With a `map` that stores only the points of change, a sweep line.
+</details>
 
 ---
 
-## LeetCode Problems Using Difference Array
-
-* [https://leetcode.com/problems/corporate-flight-bookings/](https://leetcode.com/problems/corporate-flight-bookings/)
-* [https://leetcode.com/problems/range-addition/](https://leetcode.com/problems/range-addition/)
-* [https://leetcode.com/problems/car-pooling/](https://leetcode.com/problems/car-pooling/)
-* [https://leetcode.com/problems/shifting-letters/](https://leetcode.com/problems/shifting-letters/)
-* [https://leetcode.com/problems/matrix-block-sum/](https://leetcode.com/problems/matrix-block-sum/)
-* [https://leetcode.com/problems/maximum-sum-obtained-of-any-permutation/](https://leetcode.com/problems/maximum-sum-obtained-of-any-permutation/)
-
----
-
-## Summary
-
-* Difference array optimizes **range updates**
-
-* Each update costs O(1)
-
-* Final array obtained via prefix sum
-
-* Very useful for batch updates
-
-* Closely related to prefix sum technique
-
-* Essential for large constraints problems
-
----
+[← Prev: Prefix Sum Patterns](Prefix%20Sum%20Patterns.md) · [Subject index](../README.md) · [Next: Kadane and Classic Array Algorithms →](Kadane%20and%20Classic%20Array%20Algorithms.md)

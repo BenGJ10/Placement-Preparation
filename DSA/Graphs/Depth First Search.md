@@ -1,343 +1,300 @@
-# Depth-First Search (DFS)
+# Depth First Search
 
-## Definition
-
-**Depth-First Search (DFS)** is a traversal algorithm that explores a graph or tree by going **as deep as possible along a path** before backtracking.
-
-Starting from a source node, DFS explores one neighbor completely (including all of its descendants) before moving to the next neighbor. This behavior makes DFS ideal for problems that require **complete exploration, recursion, or decision trees**.
+> **TL;DR:** DFS follows a path to the end, goes back to the last junction, and takes the next path. It uses recursion or a stack. Strong for **components, cycles, ordering and all paths**. The most important subject for interviews is cycle detection: in an **undirected** graph, ignore the parent. In a **directed** one, you need **three colours**. O(V + E).
 
 ---
 
-## Why DFS Is Important for Placements
+## 1. The Idea
 
-DFS is a **core problem-solving pattern**, not just a traversal technique.
+In a labyrinth, you keep your hand on the wall: always go on until you can't go any further, then back to the last junction. You need chalk to mark where you've already been.
 
-DFS is commonly used when:
+![DFS goes deep first and then returns](diagrams/dfs-order.svg)
 
-* The problem requires **exploring all possibilities**
-* Backtracking is involved
-* Cycles need to be detected
-* Connectivity or components are analyzed
-* Hierarchical or recursive structures are present
-
-Interviewers expect candidates to **recognize DFS naturally**, especially in recursive problem statements.
+<sub>Editable source: [`dfs-order.drawio`](diagrams/dfs-order.drawio)</sub>
 
 ---
 
-## DFS vs BFS (Conceptual Comparison)
-
-| Aspect          | DFS                               | BFS              |
-| --------------- | --------------------------------- | ---------------- |
-| Traversal Style | Depth first                       | Level by level   |
-| Data Structure  | Stack / Recursion                 | Queue            |
-| Shortest Path   | No                                | Yes (unweighted) |
-| Memory Usage    | Lower                             | Higher           |
-| Typical Use     | Exploration, cycles, backtracking | Distance, layers |
-
-DFS is preferred when **depth matters more than distance**.
-
----
-
-## Graph Representation Used with DFS
-
-DFS works with both **directed and undirected graphs**.
-
-The most common representation is the **adjacency list**, which supports efficient traversal.
+## 2. The Code
 
 ```cpp
-vector<vector<int>> adj(n);
-```
-
-DFS can also be applied directly to **trees and grids**.
-
----
-
-## DFS Algorithm (Core Idea)
-
-1. Start from a node
-2. Mark it as visited
-3. Recursively visit all unvisited neighbors
-4. Backtrack when no unvisited neighbors remain
-
-DFS forms a **recursive call stack** that represents the current exploration path.
-
----
-
-## DFS Pseudocode
-
-```
-DFS(node):
-    mark node as visited
-
-    for each neighbor of node:
-        if neighbor not visited:
-            DFS(neighbor)
-```
-
----
-
-## DFS Implementation in C++ (Recursive)
-
-### DFS on a Graph
-
-```cpp
-#include <bits/stdc++.h>
-using namespace std;
-
-void dfs(int node, vector<vector<int>>& adj, vector<bool>& visited) {
-    visited[node] = true;
-    cout << node << " ";
-
-    for (int neighbor : adj[node]) {
-        if (!visited[neighbor]) {
-            dfs(neighbor, adj, visited);
-        }
-    }
+void dfs(const vector<vector<int>>& g, int v, vector<bool>& seen, vector<int>& order) {
+    seen[v] = true;
+    order.push_back(v);                                 // on arrival
+    for (int w : g[v])
+        if (!seen[w]) dfs(g, w, seen, order);
+                                                        // here: when leaving
 }
 ```
 
-This implementation ensures:
-
-* Each node is visited once
-* Natural backtracking via recursion
-* Clean and readable code
-
----
-
-## DFS Using Stack (Iterative)
-
-DFS can also be implemented without recursion using an explicit stack.
+With your own stack, if the graph is very deep (a chain with a million nodes would crash the recursion):
 
 ```cpp
-void dfsIterative(int start, vector<vector<int>>& adj, int n) {
-    vector<bool> visited(n, false);
+vector<int> dfsLoop(const vector<vector<int>>& g, int start) {
+    vector<bool> seen(g.size());
+    vector<int> order;
     stack<int> st;
-
     st.push(start);
-
     while (!st.empty()) {
-        int node = st.top();
-        st.pop();
-
-        if (visited[node]) continue;
-
-        visited[node] = true;
-        cout << node << " ";
-
-        for (int neighbor : adj[node]) {
-            if (!visited[neighbor]) {
-                st.push(neighbor);
-            }
-        }
+        int v = st.top(); st.pop();
+        if (seen[v]) continue;                          // could be in the stack several times
+        seen[v] = true;
+        order.push_back(v);
+        for (int i = (int)g[v].size() - 1; i >= 0; i--)       // from the back: same order
+            if (!seen[g[v][i]]) st.push(g[v][i]);
     }
+    return order;
 }
 ```
-
-Iterative DFS is useful when recursion depth may exceed system limits.
-
----
-
-## DFS on Trees
-
-DFS naturally fits trees due to their hierarchical structure.
-
-Tree traversals are DFS variants:
-
-* Preorder
-* Inorder
-* Postorder
 
 ```cpp
-void preorder(TreeNode* root) {
-    if (!root) return;
-    cout << root->val << " ";
-    preorder(root->left);
-    preorder(root->right);
-}
+vector<vector<int>> g = {{1, 2}, {0, 3, 4}, {0, 5}, {1}, {1, 5}, {2, 4}};
+vector<bool> seen(6);
+vector<int> order;
+dfs(g, 0, seen, order);
+for (int v : order) cout << v << " ";
+cout << (order == dfsLoop(g, 0) ? "| the same with a stack\n" : "| different\n");
 ```
+
+```text
+0 1 3 4 5 2 | the same with a stack
+```
+
+**Complexity:** O(V + E) time, O(V) memory.
 
 ---
 
-## DFS on Grids (Matrix DFS)
+## 3. Islands: Components in a Grid
 
-Grid DFS treats each cell as a node.
+*How many islands are there?* Each unvisited piece of land is a new island. DFS "sinks" it completely, so that it isn't counted twice:
 
-Movement is handled using direction arrays.
+![Each start sinks an entire island](diagrams/islands.svg)
+
+<sub>Editable source: [`islands.drawio`](diagrams/islands.drawio)</sub>
 
 ```cpp
-int dx[4] = {1, -1, 0, 0};
-int dy[4] = {0, 0, 1, -1};
-
-void dfsGrid(int x, int y, vector<vector<int>>& grid, vector<vector<bool>>& visited) {
-    visited[x][y] = true;
-
-    for (int d = 0; d < 4; d++) {
-        int nx = x + dx[d];
-        int ny = y + dy[d];
-
-        if (nx >= 0 && ny >= 0 && nx < grid.size() &&
-            ny < grid[0].size() && !visited[nx][ny]) {
-            dfsGrid(nx, ny, grid, visited);
-        }
-    }
+int sink(vector<string>& g, int r, int c) {             // returns the area
+    if (r < 0 || c < 0 || r >= g.size() || c >= g[0].size() || g[r][c] != '1') return 0;
+    g[r][c] = '0';                                      // visited
+    return 1 + sink(g, r + 1, c) + sink(g, r - 1, c) + sink(g, r, c + 1) + sink(g, r, c - 1);
+}
+pair<int, int> islands(vector<string> g) {              // (number, largest area)
+    int count = 0, largest = 0;
+    for (int r = 0; r < g.size(); r++)
+        for (int c = 0; c < g[0].size(); c++)
+            if (g[r][c] == '1') { count++; largest = max(largest, sink(g, r, c)); }
+    return {count, largest};
 }
 ```
-
-This pattern is essential for island and component problems.
-
----
-
-## Time and Space Complexity
-
-### Time Complexity
-
-* Graph DFS: **O(V + E)**
-* Grid DFS: **O(N × M)**
-
-### Space Complexity
-
-* Visited array: **O(V)**
-* Recursion stack: **O(V)** (worst case)
-
-Deep recursion may cause stack overflow in skewed graphs or trees.
-
----
-
-## Cycle Detection Using DFS
-
-### Undirected Graph
-
-A cycle exists if a visited node is encountered **that is not the parent**.
-
-### Directed Graph
-
-A cycle exists if a node is visited that is already in the **current recursion stack**.
-
-This distinction is commonly tested in interviews.
-
----
-
-## DFS for Connected Components
-
-DFS can be used to count or label connected components.
 
 ```cpp
-int components = 0;
-for (int i = 0; i < n; i++) {
-    if (!visited[i]) {
-        dfs(i, adj, visited);
-        components++;
+auto [count, largest] = islands({"11000",
+                                 "11000",
+                                 "00100",
+                                 "00011"});
+cout << count << " islands, the largest has " << largest << " cells\n";
+```
+
+```text
+3 islands, the largest has 4 cells
+```
+
+**Surrounded areas** (*Surrounded Regions*, *Pacific Atlantic*): don't ask "is this area surrounded?" but start from the **edge** and mark everything that is reachable. What remains is surrounded. Turning the question round is a trick that often helps.
+
+---
+
+## 4. Cycles in an Undirected Graph
+
+If you meet a node that has already been visited, it's a cycle, **unless** it's the one you came from:
+
+```cpp
+bool cycleFrom(const vector<vector<int>>& g, int v, int parent, vector<bool>& seen) {
+    seen[v] = true;
+    for (int w : g[v]) {
+        if (w == parent) continue;                      // the way back doesn't count
+        if (seen[w] || cycleFrom(g, w, v, seen)) return true;
     }
+    return false;
+}
+bool hasCycleUndirected(const vector<vector<int>>& g) {
+    vector<bool> seen(g.size());
+    for (int v = 0; v < g.size(); v++)
+        if (!seen[v] && cycleFrom(g, v, -1, seen)) return true;
+    return false;
 }
 ```
 
----
-
-## DFS in Backtracking Problems
-
-DFS forms the base for backtracking problems such as:
-
-* Permutations
-* Combinations
-* Sudoku solver
-* N-Queens
-
-In these problems, DFS explores a choice, then **backtracks** to try alternatives.
+**Even simpler:** with [Union-Find](Disjoint%20Set%20Union.md), or by counting: a connected graph with E ≥ V has a cycle.
 
 ---
 
-## Common DFS Pitfalls in Interviews
+## 5. Cycles in a Directed Graph
 
-* Forgetting to mark visited before recursion
-* Stack overflow due to deep recursion
-* Using DFS when shortest path is required
-* Missing base conditions in recursive DFS
-* Revisiting nodes in cyclic graphs
+Here, "already visited" isn't sufficient. In 0 → 1 → 3 and 0 → 2 → 3, node 3 is reached twice, but there is no cycle. What matters is whether the node lies **on the current path**. For this, you need three colours:
 
----
+![Only an edge to a grey node closes a cycle](diagrams/three-colours.svg)
 
-## DFS Interview Questions (With Answers)
+<sub>Editable source: [`three-colours.drawio`](diagrams/three-colours.drawio)</sub>
 
-### Q1. When should DFS be preferred over BFS?
+| Colour | Meaning |
+|---|---|
+| White (0) | Not visited yet |
+| **Grey (1)** | On the current path, not finished yet |
+| Black (2) | Completely finished |
 
-**Answer:**
-DFS is preferred when the problem requires deep exploration, backtracking, or checking connectivity rather than shortest distance.
+An edge to a **grey** node closes a cycle. An edge to a black one is harmless.
 
----
+```cpp
+bool cycleDirected(const vector<vector<int>>& g, int v, vector<int>& colour) {
+    colour[v] = 1;                                      // on the path
+    for (int w : g[v]) {
+        if (colour[w] == 1) return true;                // back to the path: a cycle
+        if (colour[w] == 0 && cycleDirected(g, w, colour)) return true;
+    }
+    colour[v] = 2;                                      // finished
+    return false;
+}
+bool hasCycleDirected(const vector<vector<int>>& g) {
+    vector<int> colour(g.size(), 0);
+    for (int v = 0; v < g.size(); v++)
+        if (colour[v] == 0 && cycleDirected(g, v, colour)) return true;
+    return false;
+}
+```
 
-### Q2. Why does DFS not guarantee the shortest path?
-
-**Answer:**
-DFS explores depth first and may take a long path before discovering a shorter one. It does not explore paths in increasing order of length.
-
----
-
-### Q3. What causes stack overflow in DFS?
-
-**Answer:**
-Deep or skewed recursion, especially in graphs with long paths or trees with large height.
-
----
-
-### Q4. How is cycle detection different in directed and undirected graphs?
-
-**Answer:**
-Undirected graphs use parent tracking, while directed graphs use a recursion stack or color marking.
+This is exactly *Course Schedule*, and also how an operating system finds [deadlocks](../../Operating%20Systems/README.md). The alternative is [Kahn's algorithm](Topological%20Sort.md).
 
 ---
 
-### Q5. Can DFS be implemented without recursion?
+## 6. All Paths
 
-**Answer:**
-Yes. DFS can be implemented iteratively using an explicit stack.
+Without a "visited" list but with undoing, i.e. [backtracking](../Recursion/Understand%20Backtracking.md). In a DAG, you don't even have to mark anything:
 
----
+```cpp
+void allPaths(const vector<vector<int>>& g, int v, vector<int>& path, vector<vector<int>>& out) {
+    path.push_back(v);
+    if (v == (int)g.size() - 1) out.push_back(path);
+    for (int w : g[v]) allPaths(g, w, path, out);
+    path.pop_back();
+}
+```
 
-## Important DFS Variants to Master
-
-* Recursive DFS
-
-* Iterative DFS
-
-* DFS with backtracking
-
-* DFS for cycle detection
-
-* DFS for connected components
-
-* DFS with state tracking
-
-These patterns appear repeatedly in medium and hard interview problems.
+There can be exponentially many paths. If only the **number** is needed, use DP.
 
 ---
 
-## LeetCode Problems to Practice (DFS)
+## 7. Copying a Graph
 
-1. [Number of Islands](https://leetcode.com/problems/number-of-islands/)
-2. [Flood Fill](https://leetcode.com/problems/flood-fill/)
-3. [Clone Graph](https://leetcode.com/problems/clone-graph/)
-4. [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)
-5. [Course Schedule](https://leetcode.com/problems/course-schedule/)
-6. [Path Sum](https://leetcode.com/problems/path-sum/)
-7. [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/)
-8. [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/)
-9. [Accounts Merge](https://leetcode.com/problems/accounts-merge/)
-10. [Evaluate Division](https://leetcode.com/problems/evaluate-division/)
+*Create a complete copy.* A map from the original to the copy solves two problems at once: it remembers what has been visited, and it finds the copy again:
 
-These problems cover **graph DFS, grid DFS, tree DFS, and DFS with recursion stack logic**.
+```cpp
+struct GraphNode { int val; vector<GraphNode*> neighbours; };
+
+GraphNode* clone(GraphNode* n, unordered_map<GraphNode*, GraphNode*>& copy) {
+    if (!n) return nullptr;
+    if (copy.count(n)) return copy[n];
+    GraphNode* c = copy[n] = new GraphNode{n->val, {}};         // store it BEFORE the recursion
+    for (GraphNode* m : n->neighbours) c->neighbours.push_back(clone(m, copy));
+    return c;
+}
+```
+
+If you stored the copy only after the loop, a cycle would lead to an endless recursion.
+
+---
+
+## 8. Arrival and Departure
+
+DFS gives every node a time of arrival and a time of departure. This is behind several algorithms:
+
+- **Order of departure, reversed** → [topological sort](Topological%20Sort.md)
+- **Lowest reachable arrival time** → [bridges](Bridges%20and%20Strongly%20Connected%20Components.md)
+- **Is u an ancestor of v?** arrival(u) ≤ arrival(v) and departure(v) ≤ departure(u)
 
 ---
 
-## Summary
+## Common Mistakes
 
-* DFS explores **deep before wide**
-
-* Uses **recursion or stack**
-
-* Ideal for **exploration, backtracking, and structure analysis**
-
-* Not suitable for shortest path problems
-
-* A core foundation for many advanced algorithms
+| Mistake | Better |
+|---|---|
+| Undirected cycle: forgetting the parent | Every edge would be a cycle |
+| Directed cycle with only two states | Three colours |
+| Looking for the shortest path with DFS | BFS |
+| Very deep recursion | Your own stack |
+| Starting only at node 0 | Loop over all nodes |
 
 ---
+
+## Practice
+
+| # | Problem | Difficulty |
+|--:|---|---|
+| 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy |
+| 130 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium |
+| 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium |
+| 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium |
+| 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium |
+| 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium |
+| 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Medium |
+| 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Medium |
+| 1020 | [Number of Enclaves](https://leetcode.com/problems/number-of-enclaves/) | Medium |
+| 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard |
+| 332 | [Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/) | Hard |
+| 827 | [Making A Large Island](https://leetcode.com/problems/making-a-large-island/) | Hard |
+
+---
+
+## Key Takeaways
+
+- Go deep, then back. Recursion or stack.
+
+- Components: start at every unvisited node.
+
+- Undirected cycle: ignore the parent. Directed: grey means "on the path".
+
+- Areas that aren't enclosed: start from the edge.
+
+---
+
+## Test yourself
+
+<details>
+<summary>1. Why isn't a simple "visited" list sufficient for cycles in directed graphs?</summary>
+
+A node can be reached by two different paths without a cycle. What matters is whether it lies on the current path.
+</details>
+
+<details>
+<summary>2. What does the colour grey mean?</summary>
+
+The node is on the current recursion path and hasn't been finished yet.
+</details>
+
+<details>
+<summary>3. Why does DFS not find the shortest path?</summary>
+
+It follows the first path to the end, and this can be a detour.
+</details>
+
+<details>
+<summary>4. How do you solve "surrounded regions" elegantly?</summary>
+
+Start from the edge and mark everything reachable. The rest is surrounded.
+</details>
+
+<details>
+<summary>5. When do you use your own stack instead of recursion?</summary>
+
+When the depth could exceed the call stack, for example with long chains.
+</details>
+
+<details>
+<summary>6. In a clone, why is the copy stored before the neighbours are visited?</summary>
+
+So that a cycle finds the existing copy instead of recursing endlessly.
+</details>
+
+---
+
+[← Prev: Breadth First Search](Breadth%20First%20Search.md) · [Subject index](../README.md) · [Next: Topological Sort →](Topological%20Sort.md)

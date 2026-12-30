@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A trie with car, card, cat and dog</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every edge is a letter. Double border and green: a word ends here.</text>
+<polyline points="281.0,116.1 200.7,162.9" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="320.2,113.8 438.0,165.4" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="180.0,197.0 180.0,221.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="460.0,197.0 460.0,221.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="163.4,259.5 118.1,299.2" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="196.6,259.5 241.9,299.2" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="460.0,267.0 460.0,291.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="100.0,337.0 100.0,361.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="300.0" cy="105.0" rx="23.0" ry="23.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="300.0" y="109.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">root</text>
+<ellipse cx="180.0" cy="175.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="180.0" y="179.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">c</text>
+<ellipse cx="460.0" cy="175.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="460.0" y="179.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">d</text>
+<ellipse cx="180.0" cy="245.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="180.0" y="249.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">ca</text>
+<ellipse cx="460.0" cy="245.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="460.0" y="249.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">do</text>
+<ellipse cx="100.0" cy="315.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<ellipse cx="100.0" cy="315.0" rx="18.0" ry="18.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="100.0" y="319.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">car</text>
+<ellipse cx="260.0" cy="315.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<ellipse cx="260.0" cy="315.0" rx="18.0" ry="18.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="260.0" y="319.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">cat</text>
+<ellipse cx="460.0" cy="315.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<ellipse cx="460.0" cy="315.0" rx="18.0" ry="18.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="460.0" y="319.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">dog</text>
+<ellipse cx="100.0" cy="385.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<ellipse cx="100.0" cy="385.0" rx="18.0" ry="18.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="100.0" y="389.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">card</text>
+<rect x="600" y="95" width="370" height="100" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="610" y="140.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">search("ca") → false</text>
+<text x="610" y="160.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">The path exists, but no word ends there.</text>
+<rect x="600" y="215" width="370" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="610" y="250.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">startsWith("ca") → true</text>
+<text x="610" y="270.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The path exists. That is enough.</text>
+<text x="227.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#EA580C" text-anchor="middle">c</text>
+<text x="393.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#EA580C" text-anchor="middle">d</text>
+<text x="167.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#EA580C" text-anchor="middle">a</text>
+<text x="447.0" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#EA580C" text-anchor="middle">o</text>
+<text x="127.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#EA580C" text-anchor="middle">r</text>
+<text x="233.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#EA580C" text-anchor="middle">t</text>
+<text x="447.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#EA580C" text-anchor="middle">g</text>
+<text x="87.0" y="352.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#EA580C" text-anchor="middle">d</text>
+<text x="600" y="340" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">4 words with 13 letters need only 8 edges.</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Why Dijkstra needs weights ≥ 0</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A → B costs 2, A → C costs 3, C → B costs −2.</text>
+<polyline points="115.9,182.4 302.2,128.1" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="115.8,198.1 302.3,256.4" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="330.0,238.0 330.0,149.0" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<ellipse cx="90.0" cy="190.0" rx="27.0" ry="27.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="90.0" y="196.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="330.0" cy="120.0" rx="27.0" ry="27.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="330.0" y="126.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="330.0" cy="265.0" rx="27.0" ry="27.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="330.0" y="271.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="460" y="95" width="510" height="82" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="470" y="121.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Dijkstra</text>
+<text x="470" y="141.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">B is the closest one with 2, so it is declared final.</text>
+<text x="470" y="161.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Later improvements are not expected any more.</text>
+<rect x="460" y="195" width="510" height="82" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="470" y="221.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">In reality</text>
+<text x="470" y="241.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">A → C → B = 3 − 2 = 1. That is shorter than 2.</text>
+<text x="470" y="261.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Bellman–Ford finds it.</text>
+<text x="210.0" y="145.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#64748B" text-anchor="middle">2</text>
+<text x="210.0" y="249.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#16A34A" text-anchor="middle">3</text>
+<text x="350.0" y="197.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#16A34A" text-anchor="middle">−2</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

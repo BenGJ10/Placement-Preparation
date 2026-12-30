@@ -1,323 +1,272 @@
-# 1D Dynamic Programming
+# Overview of 1D DP
 
-**1D Dynamic Programming** refers to DP solutions where the state can be represented using a **single dimension**, typically:
-
-```
-dp[x] → answer for state x
-```
-
-Instead of `dp[i][j]`, we compress to **one dimension** to save memory and often improve performance.
-
-The main idea:
-
-> If a DP transition depends only on **one previous dimension (or previous row)**, we can reduce the storage to 1D.
+> **TL;DR:** One number is enough to describe the situation: a position, a step, an amount. `dp[i]` depends on earlier entries, either on a **fixed number** (stairs, house robber) or on **all** previous ones (word break, coin change). Three questions: *minimum, number, or possible?* They differ only in the operation: `min + 1`, `+`, `or`.
 
 ---
 
-## Why 1D DP Matters
+## 1. Two Meanings of dp[i]
 
-1D DP is important because:
+Before you write anything, decide:
 
-* reduces space from O(n·m) or O(n²) → **O(n)**
-* simplifies code
-* helps in competitive programming constraints
-* shows optimization thinking in interviews
+| Meaning | Example | Answer |
+|---|---|---|
+| Best solution **up to** i | House Robber | `dp[n-1]` |
+| Best solution that **ends exactly at** i | Maximum subarray, [LIS](Longest%20Increasing%20Subsequence.md) | Maximum over all i |
 
-Many classic problems that look like 2D DP actually work with 1D.
-
-Example problem classes:
-
-* knapsack family
-* subset & partition DP
-* coin change
-* climbing stairs / Fibonacci
-* house robber
-* LIS (optimized variants)
+Mixing these two up is a common mistake.
 
 ---
 
-## Key Idea Behind 1D Compression
+## 2. Looking Back a Fixed Distance
 
-Start from a **2D DP relation**:
-
-```
-dp[i][t] depends on dp[i-1][...]
-```
-
-Then realize:
-
-* row `i` only depends on row `i−1`
-* therefore we only need **two rows**
-* or a **single row updated in correct order**
-
-Thus compress 2D → 1D.
-
----
-
-## When Can We Use 1D DP?
-
-You can switch to 1D DP when:
-
-* state transition depends only on the **immediately previous row**
-* order of updates is carefully maintained
-* each state does not depend on itself after update
-
----
-
-## VERY IMPORTANT RULE
-
-### Forward vs Backward Iteration
-
-* **Unbounded choices** (coin change, unlimited use):
-  → iterate **forward**
-
-* **0/1 choice** (each item used once):
-  → iterate **backward**
-
-Reason: to avoid overwriting useful states.
-
----
-
-## Example 1 — Climbing Stairs
-
-Problem:
-Number of ways to reach `n`th stair taking 1 or 2 steps.
-
-### Recurrence
-
-```
-dp[n] = dp[n-1] + dp[n-2]
-```
-
-### 1D DP Implementation
+**House Robber II:** the houses stand in a **circle**, so the first and the last are neighbours. They can't both be robbed. So calculate it twice, once without the first and once without the last:
 
 ```cpp
-int climbStairs(int n) {
-    vector<int> dp(n+1);
+int robRow(const vector<int>& a, int from, int to) {
+    int before = 0, best = 0;
+    for (int i = from; i < to; i++) {
+        int now = max(best, before + a[i]);
+        before = best;
+        best = now;
+    }
+    return best;
+}
+int robCircle(const vector<int>& a) {
+    int n = a.size();
+    if (n == 1) return a[0];
+    return max(robRow(a, 0, n - 1), robRow(a, 1, n));
+}
+```
+
+**Decode Ways:** *A = 1, B = 2 … Z = 26. In how many ways can "226" be decoded?* (BZ, VF, BBF → 3). The last letter comes from one digit or from two:
+
+```cpp
+int numDecodings(const string& s) {
+    int two = 0, one = 1;                               // dp[i-2], dp[i-1]; empty string: 1 way
+    for (int i = 0; i < s.size(); i++) {
+        int now = s[i] != '0' ? one : 0;                // one digit
+        if (i > 0) {
+            int pair = (s[i - 1] - '0') * 10 + (s[i] - '0');
+            if (pair >= 10 && pair <= 26) now += two;   // two digits
+        }
+        two = one;
+        one = now;
+    }
+    return one;
+}
+```
+
+---
+
+## 3. Coin Change
+
+*As few coins as possible for the amount 11, coins {1, 2, 5}, each available any number of times.*
+
+`dp[s]` = smallest number of coins for amount s. The last coin is c, so before that you had s − c:
+
+> dp[s] = min over all c of dp[s − c] + 1
+
+![The amount 11 needs one coin more than the best of 10, 9 and 6](diagrams/coin-change.svg)
+
+<sub>Editable source: [`coin-change.drawio`](diagrams/coin-change.drawio)</sub>
+
+```cpp
+int coinChange(const vector<int>& coins, int amount) {
+    const int INF = amount + 1;                         // more than can ever be needed
+    vector<int> dp(amount + 1, INF);
+    dp[0] = 0;
+    for (int s = 1; s <= amount; s++)
+        for (int c : coins)
+            if (c <= s) dp[s] = min(dp[s], dp[s - c] + 1);
+    return dp[amount] == INF ? -1 : dp[amount];
+}
+```
+
+```cpp
+cout << coinChange({1, 2, 5}, 11) << " " << coinChange({2}, 3) << "\n";
+cout << coinChange({1, 3, 4}, 6) << "\n";
+```
+
+```text
+3 -1
+2
+```
+
+The last example is the one at which the [greedy approach](../Heaps%20and%20Greedy/Greedy%20Algorithms.md) fails (3 + 3).
+
+### How many ways? The order of the loops decides
+
+```cpp
+int combinations(const vector<int>& coins, int amount) {        // 1+2 and 2+1 are the same
+    vector<unsigned long long> dp(amount + 1, 0);
     dp[0] = 1;
-    dp[1] = 1;
-
-    for (int i = 2; i <= n; i++)
-        dp[i] = dp[i-1] + dp[i-2];
-
-    return dp[n];
+    for (int c : coins)                                         // coins on the outside
+        for (int s = c; s <= amount; s++) dp[s] += dp[s - c];
+    return dp[amount];
 }
-```
-
-### Space-optimized version (constant space)
-
-```cpp
-int climbStairs(int n) {
-    int prev2 = 1, prev1 = 1;
-    for (int i = 2; i <= n; i++) {
-        int cur = prev1 + prev2;
-        prev2 = prev1;
-        prev1 = cur;
-    }
-    return prev1;
-}
-```
-
-This is also **1D DP**, further compressed.
-
----
-
-## Example 2 — 0/1 Knapsack
-
-We want maximum value within capacity `W`.
-
-### Standard 2D State
-
-```
-dp[i][w] = best using first i items with capacity w
-```
-
-We compress since only `i−1` row matters.
-
-### 1D DP Code (Backward Iteration)
-
-```cpp
-int knapsack(int n, int W, vector<int>& wt, vector<int>& val) {
-    vector<int> dp(W+1, 0);
-
-    for (int i = 0; i < n; i++) {
-        for (int w = W; w >= wt[i]; w--) {
-            dp[w] = max(dp[w], val[i] + dp[w - wt[i]]);
-        }
-    }
-    return dp[W];
-}
-```
-
-### Why backward?
-
-Because each item must be used **only once**.
-
-If iterated forward, same item would be counted multiple times.
-
----
-
-## Example 3 — Unbounded Knapsack (1D DP, Forward Iteration)
-
-Here each item can be used **multiple times**.
-
-### 1D Implementation
-
-```cpp
-int unboundedKnapsack(int n, int W, vector<int>& wt, vector<int>& val) {
-    vector<int> dp(W+1, 0);
-
-    for (int i = 0; i < n; i++) {
-        for (int w = wt[i]; w <= W; w++) {
-            dp[w] = max(dp[w], val[i] + dp[w - wt[i]]);
-        }
-    }
-    return dp[W];
-}
-```
-
-### Why forward now?
-
-Because same item **can be reused**.
-
----
-
-## Example 4 — Subset Sum / Partition DP
-
-### Problem
-
-Check if subset with sum `target` exists.
-
-### 1D DP Code
-
-```cpp
-bool subsetSum(vector<int>& arr, int target) {
-    vector<bool> dp(target+1, false);
-    dp[0] = true;
-
-    for (int num : arr) {
-        for (int t = target; t >= num; t--) {
-            dp[t] = dp[t] || dp[t-num];
-        }
-    }
-    return dp[target];
-}
-```
-
-Backward loop again because each element used once.
-
----
-
-## Example 5 — Coin Change
-
-Count number of ways to make sum.
-
-### Recurrence
-
-Ways to make sum:
-
-* include coin
-* exclude coin
-
-### 1D Implementation (Forward Iteration)
-
-```cpp
-int change(int amount, vector<int>& coins) {
-    vector<int> dp(amount+1, 0);
+int permutations(const vector<int>& coins, int amount) {        // 1+2 and 2+1 are different
+    vector<unsigned long long> dp(amount + 1, 0);
     dp[0] = 1;
-
-    for (int coin : coins) {
-        for (int x = coin; x <= amount; x++) {
-            dp[x] += dp[x - coin];
-        }
-    }
+    for (int s = 1; s <= amount; s++)                           // amount on the outside
+        for (int c : coins) if (c <= s) dp[s] += dp[s - c];
     return dp[amount];
 }
 ```
 
-Forward because coins are unlimited.
+```cpp
+cout << combinations({1, 2}, 3) << " " << permutations({1, 2}, 3) << "\n";
+```
+
+```text
+2 3
+```
+
+![Coins outside: combinations. Amount outside: orders](diagrams/coin-loops.svg)
+
+<sub>Editable source: [`coin-loops.drawio`](diagrams/coin-loops.drawio)</sub>
+
+**Why?** If the coins are on the outside, first all 1s are used and then all 2s. So "2 before 1" never occurs. If the amount is on the outside, every coin can be the last one each time, and each order is counted. On LeetCode: *Coin Change II* and *Combination Sum IV*.
 
 ---
 
-## How To Convert 2D DP → 1D DP
+## 4. Looking Back at Everything
 
-1. Define original DP state
-   `dp[i][j]`
+**Word Break:** *Can "applepenapple" be split into words from the dictionary?*
 
-2. Check transition dependency
-   does it depend only on previous i−1?
+`dp[i]` = the first i characters can be split. Try every last word:
 
-3. Replace 2D by 1D
-   `dp[j]`
+```cpp
+bool wordBreak(const string& s, const vector<string>& words) {
+    unordered_set<string> dict(words.begin(), words.end());
+    size_t longest = 0;
+    for (auto& w : words) longest = max(longest, w.size());
+    vector<char> dp(s.size() + 1, false);
+    dp[0] = true;                                       // the empty string can always be split
+    for (int i = 1; i <= s.size(); i++)
+        for (int len = 1; len <= longest && len <= i; len++)
+            if (dp[i - len] && dict.count(s.substr(i - len, len))) { dp[i] = true; break; }
+    return dp[s.size()];
+}
+```
 
-4. Choose correct direction
+**Perfect Squares** (*as few square numbers as possible with the sum n*) is coin change with the coins 1, 4, 9, 16 …
 
-   * backward → 0/1
-   * forward → unbounded
+**Maximum Product Subarray:** multiplying by a negative number turns the smallest into the largest. So keep **both**:
 
-5. Validate with small dry run
-
-This reasoning is heavily tested in interviews.
-
----
-
-## Common Mistakes in 1D DP
-
-* using forward loop instead of backward
-* overwriting dp values required later
-* assuming 1D is always possible
-* forgetting base initialization
-* mixing unbounded and 0/1 transition logic
-
----
-
-## Interview Questions (With Answers)
-
-### Q1. When is backward iteration necessary?
-
-When each element must be **used at most once** (0/1 knapsack, subset sum).
-
-### Q2. When is forward iteration necessary?
-
-When elements may be **reused unlimited times** (unbounded knapsack, coin change).
-
-### Q3. Does 1D always work?
-
-No. If a transition depends on more than one previous row/column, 2D is required.
-
-### Q4. Why does 1D DP save time?
-
-Time is same; **memory reduces drastically**.
+```cpp
+int maxProduct(const vector<int>& a) {
+    int best = a[0], high = a[0], low = a[0];           // ending exactly here
+    for (int i = 1; i < a.size(); i++) {
+        if (a[i] < 0) swap(high, low);
+        high = max(a[i], high * a[i]);
+        low  = min(a[i], low * a[i]);
+        best = max(best, high);
+    }
+    return best;
+}
+```
 
 ---
 
-## LeetCode Problems for 1D DP Practice
+## 5. The Three Questions Side by Side
 
-* [https://leetcode.com/problems/house-robber/](https://leetcode.com/problems/house-robber/)
-* [https://leetcode.com/problems/house-robber-ii/](https://leetcode.com/problems/house-robber-ii/)
-* [https://leetcode.com/problems/climbing-stairs/](https://leetcode.com/problems/climbing-stairs/)
-* [https://leetcode.com/problems/coin-change/](https://leetcode.com/problems/coin-change/)
-* [https://leetcode.com/problems/coin-change-2/](https://leetcode.com/problems/coin-change-2/)
-* [https://leetcode.com/problems/partition-equal-subset-sum/](https://leetcode.com/problems/partition-equal-subset-sum/)
-* [https://leetcode.com/problems/last-stone-weight-ii/](https://leetcode.com/problems/last-stone-weight-ii/)
-* [https://leetcode.com/problems/target-sum/](https://leetcode.com/problems/target-sum/)
-* [https://leetcode.com/problems/minimum-cost-for-tickets/](https://leetcode.com/problems/minimum-cost-for-tickets/)
-* [https://leetcode.com/problems/delete-and-earn/](https://leetcode.com/problems/delete-and-earn/)
+| Question | Operation | Base case | Impossible |
+|---|---|---|---|
+| **Minimum** number | `min(dp[s], dp[s - c] + 1)` | `dp[0] = 0` | ∞ |
+| **Number** of ways | `dp[s] += dp[s - c]` | `dp[0] = 1` | 0 |
+| **Is it possible?** | `dp[s] \|= dp[s - c]` | `dp[0] = true` | false |
+
+If you understand one, you know all three.
 
 ---
 
-## Summary
+## 6. 0/1 or Unbounded?
 
-* 1D DP reduces memory from O(n²) → O(n)
+| | Each item once | Any number of times |
+|---|---|---|
+| Inner loop | **Backwards** | **Forwards** |
+| Examples | Partition Equal Subset Sum, Target Sum | Coin Change, Rod Cutting |
 
-* use when only previous row/state is required
-
-* direction of iteration is critical:
-
-  * backward → 0/1 use once
-  * forward → unbounded reuse
-
-* many classic problems are secretly 1D DP problems
+The reason is explained in [From Recursion to Optimized DP](Recursion%20to%20Optimized%20DP.md), and the problems in [DP on Subsequences](DP%20on%20Subsequences.md).
 
 ---
 
+## Common Mistakes
+
+| Mistake | Better |
+|---|---|
+| `INT_MAX + 1` with min + 1 | Overflow. Use `amount + 1` as infinity |
+| `dp[0] = 0` when counting | There is exactly one way to do nothing: 1 |
+| Loops the wrong way round | Combinations: coins outside |
+| Returning `dp[n]` although "ending at i" was defined | Take the maximum over all i |
+
+---
+
+## Practice
+
+| # | Problem | Difficulty |
+|--:|---|---|
+| 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium |
+| 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium |
+| 139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium |
+| 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium |
+| 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium |
+| 279 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Medium |
+| 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium |
+| 343 | [Integer Break](https://leetcode.com/problems/integer-break/) | Medium |
+| 377 | [Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/) | Medium |
+| 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium |
+| 740 | [Delete and Earn](https://leetcode.com/problems/delete-and-earn/) | Medium |
+| 983 | [Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) | Medium |
+| 2140 | [Solving Questions With Brainpower](https://leetcode.com/problems/solving-questions-with-brainpower/) | Medium |
+
+---
+
+## Key Takeaways
+
+- One number describes the state.
+
+- Distinguish "up to i" and "ending exactly at i".
+
+- Minimum, number, possible: the same structure, a different operation.
+
+- Coins outside: combinations. Amount outside: orders.
+
+---
+
+## Test yourself
+
+<details>
+<summary>1. What does dp[0] = 1 mean when counting?</summary>
+
+There is exactly one way to form the amount 0: take nothing.
+</details>
+
+<details>
+<summary>2. How do Coin Change II and Combination Sum IV differ in the code?</summary>
+
+In the order of the loops. Coins outside counts combinations, amount outside counts orders.
+</details>
+
+<details>
+<summary>3. Why do you keep the minimum as well with the maximum product?</summary>
+
+A negative number turns the smallest product into the largest.
+</details>
+
+<details>
+<summary>4. How do you solve House Robber with houses in a circle?</summary>
+
+Twice as a row: once without the first and once without the last house.
+</details>
+
+<details>
+<summary>5. Which value is suitable as infinity in coin change?</summary>
+
+amount + 1, because more than `amount` coins are never needed and nothing overflows.
+</details>
+
+---
+
+[← Prev: Recursion to Optimized DP](Recursion%20to%20Optimized%20DP.md) · [Subject index](../README.md) · [Next: Overview of 2D DP →](Overview%20of%202D%20DP.md)

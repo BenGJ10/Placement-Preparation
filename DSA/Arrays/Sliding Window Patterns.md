@@ -1,392 +1,317 @@
-# Sliding Window – Important Patterns
+# Sliding Window Patterns
 
-**Sliding Window** is a technique used to solve problems involving **contiguous subarrays or substrings** efficiently.
-
-Instead of recomputing results for every window from scratch, we:
-
-* maintain a **current window**
-* expand or shrink it using pointers
-* update the answer incrementally
-
-This transforms **O(n²)** brute-force solutions into **O(n)** or **O(n log n)**.
-
-Sliding window is commonly used in:
-
-* longest/shortest substring problems
-* subarrays with sum constraints
-* frequency/count problems
-* streaming data processing
+> **TL;DR:** For questions about **contiguous** parts of an array or string. Instead of recalculating every part, you move a window: a new element comes in on the right, and old ones go out on the left. **Fixed** size or **variable** with a condition. Everything is O(n), because each element enters once and leaves at most once. **Requirement:** making the window larger must change the condition only in one direction. With negative numbers, sums don't fulfil this.
 
 ---
 
-## Types of Sliding Windows
+## 1. Fixed Size
 
-Two primary types:
+*Largest sum of k neighbouring elements.* If you add up each group separately, that's O(n · k). But two neighbouring windows differ in only two elements:
 
-1. **Fixed-size window**
-2. **Variable-size window**
+![One element enters, one leaves](diagrams/fixed-window.svg)
 
-   * based on conditions (sum, distinct chars, etc.)
+<sub>Editable source: [`fixed-window.drawio`](diagrams/fixed-window.drawio)</sub>
 
-We also discuss:
+```cpp
+int maxSumOfK(const vector<int>& a, int k) {
+    int sum = 0, best = INT_MIN;
+    for (int r = 0; r < a.size(); r++) {
+        sum += a[r];                          // comes in
+        if (r >= k) sum -= a[r - k];          // goes out
+        if (r >= k - 1) best = max(best, sum);
+    }
+    return best;
+}
+```
 
-* at most K condition windows
-* exactly K condition windows
+```cpp
+cout << maxSumOfK({2, 1, 5, 1, 3, 2}, 3) << "\n";       // 5 + 1 + 3
+```
+
+```text
+9
+```
 
 ---
 
-## 1) Fixed-Size Sliding Window
+## 2. Variable Size: the Longest
 
-Window size `k` is **known in advance**.
+*Longest substring without repeated characters.* The window grows on the right. If it becomes **invalid**, it shrinks from the left until it is valid again:
 
-### Pattern
+```cpp
+int longestUnique(const string& s) {
+    vector<int> count(256, 0);
+    int l = 0, best = 0;
+    for (int r = 0; r < s.size(); r++) {
+        count[(unsigned char)s[r]]++;
+        while (count[(unsigned char)s[r]] > 1)          // invalid: this character appears twice
+            count[(unsigned char)s[l++]]--;
+        best = max(best, r - l + 1);                    // valid here
+    }
+    return best;
+}
+```
 
-* expand right pointer
-* shrink left pointer when size exceeds k
-* maintain running sum/frequency/etc.
+![The window for "abcabcbb" step by step](diagrams/variable-window.svg)
 
-### Template
+<sub>Editable source: [`variable-window.drawio`](diagrams/variable-window.drawio)</sub>
+
+**Why is it O(n) in spite of the loop inside a loop?** `l` moves forward at most n times in the *whole* run.
+
+### The template
 
 ```cpp
 int l = 0;
 for (int r = 0; r < n; r++) {
-    // add a[r] to window
+    add(a[r]);
+    while (window is invalid) remove(a[l++]);
+    update the answer with [l..r];            // LONGEST: here, after repairing
+}
+```
 
-    if (r - l + 1 > k) {
-        // remove a[l]
-        l++;
-    }
+### With at most k different characters
 
-    if (r - l + 1 == k) {
-        // compute/store answer
+Only the condition changes:
+
+```cpp
+int longestWithKDistinct(const string& s, int k) {
+    unordered_map<char, int> count;
+    int l = 0, best = 0;
+    for (int r = 0; r < s.size(); r++) {
+        count[s[r]]++;
+        while (count.size() > k) {
+            if (--count[s[l]] == 0) count.erase(s[l]);
+            l++;
+        }
+        best = max(best, r - l + 1);
     }
+    return best;
 }
 ```
 
 ---
 
-### Example: Maximum Sum Subarray of Size K
+## 3. Variable Size: the Shortest
+
+*Shortest subarray with a sum of at least the target (positive numbers).* Now it is the other way round: the window shrinks **as long as it is valid**, and the answer is updated inside the loop:
 
 ```cpp
-int maxSumK(vector<int>& a, int k) {
-    int n = a.size();
-    int sum = 0, ans = INT_MIN;
-
-    int l = 0;
-    for (int r = 0; r < n; r++) {
+int minLength(const vector<int>& a, int target) {
+    int l = 0, sum = 0, best = INT_MAX;
+    for (int r = 0; r < a.size(); r++) {
         sum += a[r];
+        while (sum >= target) {                         // valid: can it be shorter?
+            best = min(best, r - l + 1);
+            sum -= a[l++];
+        }
+    }
+    return best == INT_MAX ? 0 : best;
+}
+```
 
-        if (r - l + 1 > k) {
-            sum -= a[l];
+| Asked for | Shrink | Update |
+|---|---|---|
+| **Longest** | While **invalid** | After the loop |
+| **Shortest** | While **valid** | Inside the loop |
+
+### The hard classic: minimum window substring
+
+*Shortest part of s that contains all characters of t.* `missing` counts how many characters are still needed:
+
+```cpp
+string minWindow(const string& s, const string& t) {
+    vector<int> need(128, 0);
+    for (char c : t) need[c]++;
+    int missing = t.size(), l = 0, start = 0, best = INT_MAX;
+    for (int r = 0; r < s.size(); r++) {
+        if (need[s[r]]-- > 0) missing--;                // this character was needed
+        while (missing == 0) {                          // everything is there
+            if (r - l + 1 < best) { best = r - l + 1; start = l; }
+            if (++need[s[l++]] > 0) missing++;          // lost a needed character
+        }
+    }
+    return best == INT_MAX ? "" : s.substr(start, best);
+}
+```
+
+```cpp
+cout << minWindow("ADOBECODEBANC", "ABC") << "\n";
+```
+
+```text
+BANC
+```
+
+---
+
+## 4. Counting Subarrays
+
+*How many subarrays have at most k different numbers?* If [l..r] is valid, all shorter ones that end at r are valid too. That's exactly **r − l + 1** of them.
+
+For "**exactly** k", there is a wonderful trick:
+
+> exactly(k) = atMost(k) − atMost(k − 1)
+
+```cpp
+long long atMost(const vector<int>& a, int k) {
+    unordered_map<int, int> count;
+    long long total = 0;
+    for (int l = 0, r = 0; r < a.size(); r++) {
+        count[a[r]]++;
+        while (count.size() > k) {
+            if (--count[a[l]] == 0) count.erase(a[l]);
             l++;
         }
-
-        if (r - l + 1 == k) {
-            ans = max(ans, sum);
-        }
+        total += r - l + 1;                             // all subarrays ending at r
     }
-    return ans;
+    return total;
 }
+long long exactlyK(const vector<int>& a, int k) { return atMost(a, k) - atMost(a, k - 1); }
 ```
 
----
+**Why not directly?** "Exactly k" isn't monotonic. If the window grows, it can become valid and then invalid again. "At most k" is.
 
-## 2) Variable-Size Sliding Window
-
-Window size is **not fixed**.
-We expand and shrink based on condition.
-
-Typical conditions:
-
-* sum ≤ K
-* at most K distinct characters
-* frequency constraint
-* product constraint
-
----
-
-### General Template – Grow and Shrink
+**Product less than k** (positive numbers) works in the same way:
 
 ```cpp
-int l = 0;
-
-for (int r = 0; r < n; r++) {
-    // expand by including a[r]
-
-    while (condition is violated) {
-        // shrink from left
-        l++;
-    }
-
-    // answer update
-}
-```
-
-Key: maintain invariants like sum, count, map, etc.
-
----
-
-## 3) Longest Substring with At Most K Distinct Characters
-
-This is a **variable window with map**.
-
-```cpp
-int lengthOfLongestSubstringKDistinct(string s, int k) {
-    unordered_map<char,int> mp;
-    int l = 0, ans = 0;
-
-    for (int r = 0; r < s.size(); r++) {
-        mp[s[r]]++;
-
-        while (mp.size() > k) {
-            mp[s[l]]--;
-            if (mp[s[l]] == 0) mp.erase(s[l]);
-            l++;
-        }
-
-        ans = max(ans, r - l + 1);
-    }
-    return ans;
-}
-```
-
----
-
-## 4) Longest Substring Without Repeating Characters
-
-Special case of previous (k = all unique characters allowed).
-
-```cpp
-int lengthOfLongestSubstring(string s) {
-    vector<int> last(256, -1);
-    int l = 0, ans = 0;
-
-    for (int r = 0; r < s.size(); r++) {
-        if (last[s[r]] >= l)
-            l = last[s[r]] + 1;
-
-        last[s[r]] = r;
-        ans = max(ans, r - l + 1);
-    }
-    return ans;
-}
-```
-
----
-
-## 5) Number of Subarrays with Sum ≤ K (At Most K Condition)
-
-This pattern is extremely powerful.
-
-### Key trick
-
-If you can count subarrays with constraint **at most K**, then:
-
-```
-exactly K = atMost(K) − atMost(K−1)
-```
-
----
-
-### Example: Subarrays with Product Less Than K
-
-```cpp
-int numSubarrayProductLessThanK(vector<int>& a, int k) {
+int productLessThanK(const vector<int>& a, int k) {
     if (k <= 1) return 0;
-
-    int prod = 1, l = 0, ans = 0;
-
-    for (int r = 0; r < a.size(); r++) {
-        prod *= a[r];
-
-        while (prod >= k) {
-            prod /= a[l];
-            l++;
-        }
-
-        ans += r - l + 1;
+    long long product = 1;
+    int total = 0;
+    for (int l = 0, r = 0; r < a.size(); r++) {
+        product *= a[r];
+        while (product >= k) product /= a[l++];
+        total += r - l + 1;
     }
-    return ans;
+    return total;
 }
 ```
 
 ---
 
-## Numbers of Subarrays with Sum Exactly K
+## 5. Maximum in Every Window
 
-In this we we use the atMost trick. We find number of subarrays with sum at most K and subtract number of subarrays with sum at most K-1.
+The sum can be updated easily, but a maximum can't: if it leaves the window, what is the second largest? A **monotonic deque** contains only candidates that can still become the maximum:
 
 ```cpp
-int atMostK(vector<int>& a, int k) {
-    int sum = 0, l = 0, ans = 0;
-
+vector<int> windowMaximum(const vector<int>& a, int k) {
+    deque<int> d;                                       // indices, values decreasing
+    vector<int> result;
     for (int r = 0; r < a.size(); r++) {
-        sum += a[r];
-
-        while (sum > k) {
-            sum -= a[l];
-            l++;
-        }
-
-        ans += r - l + 1;
+        while (!d.empty() && a[d.back()] <= a[r]) d.pop_back();    // smaller and older: useless
+        d.push_back(r);
+        if (d.front() <= r - k) d.pop_front();                     // left the window
+        if (r >= k - 1) result.push_back(a[d.front()]);
     }
-    return ans;
-}
-
-int subarraySumExactlyK(vector<int>& a, int k) {
-    return atMostK(a, k) - atMostK(a, k - 1);
+    return result;
 }
 ```
-
----
-
-## 7) Fixed vs Variable Window Summary
-
-| Feature  | Fixed Window          | Variable Window                  |
-| -------- | --------------------- | -------------------------------- |
-| Size     | Known                 | Changes                          |
-| Logic    | add/remove fixed size | condition-driven                 |
-| Examples | max sum size K        | longest substring without repeat |
-
----
-
-## 8) Sliding Window with Deque (Monotonic Window)
-
-Used for:
-
-* max/min in each subarray of size k
-* maintain decreasing deque
-
----
-
-### Example: Sliding Window Maximum
 
 ```cpp
-vector<int> maxSlidingWindow(vector<int>& a, int k) {
-    deque<int> dq;
-    vector<int> ans;
-
-    for (int i = 0; i < a.size(); i++) {
-
-        while (!dq.empty() && dq.front() <= i - k)
-            dq.pop_front();
-
-        while (!dq.empty() && a[dq.back()] <= a[i])
-            dq.pop_back();
-
-        dq.push_back(i);
-
-        if (i >= k - 1)
-            ans.push_back(a[dq.front()]);
-    }
-    return ans;
-}
+for (int x : windowMaximum({1, 3, -1, -3, 5, 3, 6, 7}, 3)) cout << x << " ";
+cout << "\n";
 ```
 
----
+```text
+3 3 5 5 6 7
+```
 
-## 9) Pattern: Expand–Contract Until Condition Met
-
-Typical for:
-
-* minimum window length problems
-* shortest subarray covering conditions
-
-General flow:
-
-1. expand right to satisfy condition
-2. shrink left to optimize size
+An older and smaller element will never be the maximum again, as the newer, larger one stays in the window longer. The principle is explained in [Monotonic Stack](../Stacks%20and%20Queues/Monotonic%20Stack.md).
 
 ---
 
-## Recognizing Sliding Window Questions
+## 6. When Does It Not Work?
 
-Look for keywords:
+*Subarray with the sum k, and there are **negative** numbers.* If the sum is too large, you would shrink the window. But perhaps a negative number comes next and makes it right again. Nothing can be ruled out safely.
 
-* subarray / substring
-* longest / shortest
-* at most / exactly K
-* contiguous
-* window / streaming data
-* sum / product constraint
+→ Use [prefix sums with a hash map](Prefix%20Sum%20Patterns.md).
 
-When brute force is O(n²), sliding window usually reduces to O(n).
+| Task | Positive numbers | With negative numbers |
+|---|---|---|
+| Sum exactly k | Sliding window | Prefix sum + hash map |
+| Shortest with sum ≥ k | Sliding window | Prefix sum + monotonic deque |
 
 ---
 
 ## Common Mistakes
 
-* mixing fixed and variable logic
-* forgetting to shrink window
-* using wrong condition direction
-* not maintaining frequency counts properly
-* integer overflow on product windows
-* ignoring negative numbers (simple sum≤k trick fails)
+| Mistake | Better |
+|---|---|
+| Updating the longest while the window is invalid | First repair, then update |
+| `if` instead of `while` when shrinking | Sometimes several elements have to go |
+| Sum with negative numbers | Prefix sums |
+| Leaving entries with 0 in the map | `count.size()` would be wrong. Delete them |
 
 ---
 
-## Interview Questions (With Answers)
+## Practice
 
-### Q1. When does sliding window fail?
+| # | Problem | Difficulty |
+|--:|---|---|
+| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium |
+| 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium |
+| 340 | [Longest Substring with At Most K Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/) 🔒 | Medium |
+| 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium |
+| 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium |
+| 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium |
+| 795 | [Number of Subarrays with Bounded Maximum](https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/) | Medium |
+| 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium |
+| 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium |
+| 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard |
+| 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard |
+| 992 | [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | Hard |
 
-When window elements are **not contiguous**, or answer depends on global properties rather than local window.
-
----
-
-### Q2. Can sliding window be used if numbers are negative?
-
-Yes, but **sum-based variable window logic breaks**; extra structures like prefix sums or maps are needed.
-
----
-
-### Q3. Difference between Sliding Window and Two Pointers?
-
-Sliding window always refers to **contiguous** segment.
-Two pointers technique is more general.
-
----
-
-### Q4. Why is deque needed in max sliding window?
-
-To efficiently maintain maximum in **O(1)** amortized time per element.
+🔒 = needs a LeetCode subscription
 
 ---
 
-### Q5. Why does atMost(K) trick work?
+## Key Takeaways
 
-Because counting subarrays with at most K condition is **monotonic** (adding constraints shrinks set).
+- Contiguous part + condition → sliding window.
 
----
+- Longest: shrink while invalid. Shortest: shrink while valid.
 
-## LeetCode Problems to Practice Sliding Window Patterns
+- exactly(k) = atMost(k) − atMost(k − 1).
 
-* [https://leetcode.com/problems/maximum-average-subarray-i/](https://leetcode.com/problems/maximum-average-subarray-i/)
-* [https://leetcode.com/problems/maximum-subarray-of-size-k/](https://leetcode.com/problems/maximum-subarray-of-size-k/)
-* [https://leetcode.com/problems/longest-substring-without-repeating-characters/](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
-* [https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/)
-* [https://leetcode.com/problems/minimum-window-substring/](https://leetcode.com/problems/minimum-window-substring/)
-* [https://leetcode.com/problems/fruit-into-baskets/](https://leetcode.com/problems/fruit-into-baskets/)
-* [https://leetcode.com/problems/permutation-in-string/](https://leetcode.com/problems/permutation-in-string/)
-* [https://leetcode.com/problems/subarrays-with-k-different-integers/](https://leetcode.com/problems/subarrays-with-k-different-integers/)
-* [https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/](https://leetcode.com/problems/number-of-subarrays-with-bounded-maximum/)
-* [https://leetcode.com/problems/sliding-window-maximum/](https://leetcode.com/problems/sliding-window-maximum/)
+- Every element enters once and leaves at most once: O(n).
+
+- Sums with negative numbers need prefix sums.
 
 ---
 
-## Summary
+## Test yourself
 
-* Sliding window reduces O(n²) contiguous subarray problems to O(n)
-* Two major categories:
+<details>
+<summary>1. Why is a sliding window O(n) although there is a loop inside a loop?</summary>
 
-  * fixed window
-  * variable window
-* Patterns:
+The left border moves forward at most n times in the whole run.
+</details>
 
-  * longest/shortest window
-  * at most / exactly K condition
-  * frequency/hashmap window
-  * product/sum constrained
-  * monotonic deque optimization
-* Know templates and adjust for constraints
+<details>
+<summary>2. What is the difference between looking for the longest and the shortest window?</summary>
+
+For the longest, you shrink while the window is invalid. For the shortest, you shrink while it is valid and update the answer inside the loop.
+</details>
+
+<details>
+<summary>3. Why does the technique fail for sums with negative numbers?</summary>
+
+A larger window can have a smaller sum. So you can't conclude from a sum that is too large that the left end has to move.
+</details>
+
+<details>
+<summary>4. How do you count subarrays with exactly k different values?</summary>
+
+atMost(k) − atMost(k − 1).
+</details>
+
+<details>
+<summary>5. Why does the deque for the window maximum contain only decreasing values?</summary>
+
+An older, smaller element can never become the maximum as long as a newer, larger one is in the window.
+</details>
 
 ---
+
+[← Prev: Two Pointers Patterns](Two%20Pointers%20Patterns.md) · [Subject index](../README.md) · [Next: Prefix Sum Patterns →](Prefix%20Sum%20Patterns.md)

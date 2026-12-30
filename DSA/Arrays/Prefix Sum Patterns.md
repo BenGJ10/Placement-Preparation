@@ -1,410 +1,281 @@
-# Prefix Sum
+# Prefix Sum Patterns
 
-**Prefix Sum** is a technique used to preprocess an array so that **range queries** (sum, count, frequency, balance) can be answered efficiently.
-
-It converts repeated **O(n)** range computations into **O(1)** queries after **O(n)** preprocessing.
+> **TL;DR:** Add up the array once, and afterwards every range sum costs only **one subtraction**: sum(l..r) = P[r+1] − P[l]. Combined with a **hash map**, this finds subarrays with a certain sum in O(n), even with **negative** numbers, where the sliding window fails. In two dimensions, four values are enough for any rectangle.
 
 ---
 
-## Core Idea
+## 1. The Idea
 
-Instead of recomputing sums repeatedly:
+A shop has the sales of 100,000 days. The boss keeps asking: "How much from day 300 to day 5,000?" Adding it up each time costs O(n) per question.
 
-```
-sum[l..r] = a[l] + a[l+1] + ... + a[r]
-```
+But if you know the **total up to each day**, a subtraction is enough. It is like the kilometre stones on a road: nobody measures the distance from town to town, everybody subtracts the two numbers.
 
-We precompute:
+![The prefix array, and a range sum as a difference](diagrams/prefix-sum.svg)
 
-```
-prefix[i] = a[0] + a[1] + ... + a[i]
-```
-
-Then:
-
-```
-sum[l..r] = prefix[r] − prefix[l−1]
-```
-
-This is the foundation of **range-based problem solving**.
-
----
-
-## Why Prefix Sum Is Important
-
-Prefix sum is used in:
-
-* range sum queries
-* subarray sum problems
-* sliding window optimizations
-* difference array technique
-* matrix sum queries
-* balancing problems (0s and 1s)
-* competitive programming + interviews
-
-Many “hard” problems reduce to prefix sums once identified.
-
----
-
-## 1. Building Prefix Sum Array
-
----
-
-### 1D Prefix Sum Construction
+<sub>Editable source: [`prefix-sum.drawio`](diagrams/prefix-sum.drawio)</sub>
 
 ```cpp
-vector<int> buildPrefixSum(vector<int>& a) {
-    int n = a.size();
-    vector<int> prefix(n);
-    prefix[0] = a[0];
-
-    for (int i = 1; i < n; i++)
-        prefix[i] = prefix[i - 1] + a[i];
-
-    return prefix;
-}
+struct RangeSum {
+    vector<long long> P;                                 // P[i] = sum of the first i elements
+    RangeSum(const vector<int>& a) : P(a.size() + 1, 0) {
+        for (int i = 0; i < a.size(); i++) P[i + 1] = P[i] + a[i];
+    }
+    long long sum(int l, int r) const { return P[r + 1] - P[l]; }     // both included
+};
 ```
-
----
-
-### Range Sum Query (O(1))
 
 ```cpp
-int rangeSum(vector<int>& prefix, int l, int r) {
-    if (l == 0) return prefix[r];
-    return prefix[r] - prefix[l - 1];
-}
+RangeSum s({3, 1, 4, 1, 5, 9});
+cout << s.sum(1, 3) << " " << s.sum(0, 5) << "\n";
 ```
 
----
-
-## Time Complexity
-
-* preprocessing → O(n)
-* each query → O(1)
-
----
-
-## 2. Prefix Sum with HashMap
-
-Used when:
-
-* array has negative numbers
-* sliding window fails
-* need count of subarrays with condition
-
----
-
-## Subarray Sum Equals K
-
-### Brute Force
-
-O(n²) — unacceptable.
-
-### Prefix Sum + HashMap
-
-O(n)
-
----
-
-### Intuition
-
-If:
-
-```
-prefix[j] − prefix[i] = k
+```text
+6 23
 ```
 
-Then subarray `(i+1 ... j)` sums to `k`.
+**Why one element more?** P[0] = 0 stands for "nothing added yet". So the case l = 0 doesn't need special treatment. This one additional zero prevents most off-by-one errors.
 
-So we track how many times a prefix sum has appeared.
+Preparation O(n), each question O(1).
 
 ---
 
-### C++ Code
+## 2. Subarray with Sum k
+
+*How many contiguous parts have the sum k?* Negative numbers are allowed.
+
+The sum of a part is a difference of two prefix sums. We look for **P[j] − P[i] = k**, that is, **P[i] = P[j] − k**. So at each position, we ask: *how often has the value "current sum − k" already occurred?*
 
 ```cpp
-int subarraySum(vector<int>& a, int k) {
-    unordered_map<int, int> freq;
-    freq[0] = 1;
-
-    int prefixSum = 0, count = 0;
-
+int countSubarrays(const vector<int>& a, int k) {
+    unordered_map<long long, int> seen = {{0, 1}};       // the empty prefix
+    long long sum = 0;
+    int count = 0;
     for (int x : a) {
-        prefixSum += x;
-
-        if (freq.count(prefixSum - k))
-            count += freq[prefixSum - k];
-
-        freq[prefixSum]++;
+        sum += x;
+        auto it = seen.find(sum - k);
+        if (it != seen.end()) count += it->second;
+        seen[sum]++;
     }
     return count;
 }
 ```
 
----
+An example with a = {3, 4, −7, 5, 2} and k = 7:
 
-## Why Sliding Window Fails Here
-
-Sliding window **does not work** with negative numbers.
-Prefix sum + hashmap **handles negatives safely**.
-
----
-
-## 3. Longest Subarray with Given Sum
-
----
-
-### Key Idea
-
-Store **first occurrence** of each prefix sum.
+| x | Sum | Looking for sum − 7 | Seen before | Count |
+|--:|--:|--:|---|--:|
+| 3 | 3 | −4 | 0 times | 0 |
+| 4 | 7 | 0 | 1 time (the empty prefix) | 1 |
+| −7 | 0 | −7 | 0 times | 1 |
+| 5 | 5 | −2 | 0 times | 1 |
+| 2 | 7 | 0 | **2 times** | 3 |
 
 ```cpp
-int longestSubarraySumK(vector<int>& a, int k) {
-    unordered_map<int, int> first;
-    int prefix = 0, ans = 0;
+cout << countSubarrays({3, 4, -7, 5, 2}, 7) << "\n";     // {3,4}, {3,4,-7,5,2}, {5,2}
+```
 
+```text
+3
+```
+
+![Two equal prefix sums mean that the part between them has the sum 0](diagrams/prefix-hashmap.svg)
+
+<sub>Editable source: [`prefix-hashmap.drawio`](diagrams/prefix-hashmap.drawio)</sub>
+
+**The entry {0, 1} is indispensable.** Without it, all parts that begin at index 0 would be missing.
+
+**First look, then insert.** With k = 0, a prefix would otherwise find itself.
+
+---
+
+## 3. The Longest Instead of the Number
+
+For the longest part with sum k, you don't store how often a sum occurred but **where it occurred first**:
+
+```cpp
+int longestWithSum(const vector<int>& a, long long k) {
+    unordered_map<long long, int> first = {{0, -1}};
+    long long sum = 0;
+    int best = 0;
     for (int i = 0; i < a.size(); i++) {
-        prefix += a[i];
-
-        if (prefix == k)
-            ans = i + 1;
-
-        if (first.count(prefix - k))
-            ans = max(ans, i - first[prefix - k]);
-
-        if (!first.count(prefix))
-            first[prefix] = i;
+        sum += a[i];
+        if (first.count(sum - k)) best = max(best, i - first[sum - k]);
+        first.emplace(sum, i);                           // only inserts if it is new
     }
-    return ans;
+    return best;
 }
 ```
 
 ---
 
-## 4. Prefix Sum for Binary Arrays (0/1 Trick)
+## 4. Translate the Problem into a Sum
 
-Convert:
+Many problems don't look like prefix sums at first.
 
-```
-0 → -1
-1 → +1
-```
-
-Now problems become sum-based.
-
----
-
-## Longest Subarray with Equal 0s and 1s
+**As many 0s as 1s.** Count a 0 as −1. "Equal number" then means "sum 0":
 
 ```cpp
-int findMaxLength(vector<int>& a) {
-    unordered_map<int,int> first;
-    int prefix = 0, ans = 0;
+int equalZerosAndOnes(vector<int> a) {
+    for (int& x : a) if (x == 0) x = -1;
+    return longestWithSum(a, 0);
+}
+```
 
-    first[0] = -1;
+**Sum divisible by k.** Two prefix sums with the **same remainder** differ by a multiple of k:
 
-    for (int i = 0; i < a.size(); i++) {
-        prefix += (a[i] == 0 ? -1 : 1);
-
-        if (first.count(prefix))
-            ans = max(ans, i - first[prefix]);
-        else
-            first[prefix] = i;
+```cpp
+int divisibleByK(const vector<int>& a, int k) {
+    vector<int> remainder(k, 0);
+    remainder[0] = 1;
+    int sum = 0, count = 0;
+    for (int x : a) {
+        sum = ((sum + x) % k + k) % k;                   // in C++, % can be negative
+        count += remainder[sum]++;
     }
-    return ans;
+    return count;
 }
 ```
 
----
-
-## 5. Prefix Sum in Strings
-
-Used in:
-
-* balanced parentheses
-* vowel/consonant tracking
-* frequency parity problems
+**XOR instead of sum.** The same works for every operation that can be undone, for example XOR.
 
 ---
 
-## Example: Maximum Difference Between 0s and 1s
+## 5. Prefix and Suffix
 
-Same transformation logic applies.
-
----
-
-## 6. Prefix Sum in 2D Matrix
-
----
-
-## 2D Prefix Sum Definition
-
-```
-prefix[i][j] = sum of rectangle (0,0) → (i,j)
-```
-
----
-
-### Build 2D Prefix Sum
+*Product of all elements except the own one, without dividing.* For each position: product of everything to the left × product of everything to the right.
 
 ```cpp
-vector<vector<int>> build2DPrefix(vector<vector<int>>& mat) {
-    int m = mat.size(), n = mat[0].size();
-    vector<vector<int>> prefix(m, vector<int>(n));
-
-    for (int i = 0; i < m; i++) {
-        for (int j = 0; j < n; j++) {
-            prefix[i][j] = mat[i][j];
-            if (i > 0) prefix[i][j] += prefix[i - 1][j];
-            if (j > 0) prefix[i][j] += prefix[i][j - 1];
-            if (i > 0 && j > 0) prefix[i][j] -= prefix[i - 1][j - 1];
-        }
+vector<int> productExceptSelf(const vector<int>& a) {
+    int n = a.size();
+    vector<int> result(n, 1);
+    for (int i = 1; i < n; i++) result[i] = result[i - 1] * a[i - 1];       // left part
+    for (int i = n - 1, right = 1; i >= 0; i--) {                           // times right part
+        result[i] *= right;
+        right *= a[i];
     }
-    return prefix;
+    return result;
 }
 ```
 
+**Why not simply divide the total product?** Because of zeros.
+
 ---
 
-## Rectangle Sum Query (O(1))
+## 6. Two Dimensions
+
+P[i][j] is the sum of the rectangle from the top left corner. For any rectangle, you subtract the part above and the part on the left. The corner was then subtracted twice, so it is added again:
+
+![Whole minus top minus left plus corner](diagrams/prefix-2d.svg)
+
+<sub>Editable source: [`prefix-2d.drawio`](diagrams/prefix-2d.drawio)</sub>
 
 ```cpp
-int rectangleSum(vector<vector<int>>& p, int r1, int c1, int r2, int c2) {
-    int res = p[r2][c2];
-    if (r1 > 0) res -= p[r1 - 1][c2];
-    if (c1 > 0) res -= p[r2][c1 - 1];
-    if (r1 > 0 && c1 > 0) res += p[r1 - 1][c1 - 1];
-    return res;
-}
-```
-
----
-
-## 7. Difference Array (Advanced Prefix Sum)
-
-Used for **range updates** efficiently.
-
----
-
-## Range Update Trick
-
-Instead of updating full range:
-
-```cpp
-diff[l] += val;
-diff[r + 1] -= val;
-```
-
-Final array obtained by prefix sum of `diff`.
-
----
-
-## Example Code
-
-```cpp
-vector<int> applyRangeUpdates(int n, vector<vector<int>>& updates) {
-    vector<int> diff(n + 1, 0);
-
-    for (auto& u : updates) {
-        int l = u[0], r = u[1], val = u[2];
-        diff[l] += val;
-        diff[r + 1] -= val;
+struct MatrixSum {
+    vector<vector<int>> P;
+    MatrixSum(const vector<vector<int>>& m) : P(m.size() + 1, vector<int>(m[0].size() + 1, 0)) {
+        for (int i = 0; i < m.size(); i++)
+            for (int j = 0; j < m[0].size(); j++)
+                P[i + 1][j + 1] = m[i][j] + P[i][j + 1] + P[i + 1][j] - P[i][j];
     }
-
-    vector<int> a(n);
-    a[0] = diff[0];
-    for (int i = 1; i < n; i++)
-        a[i] = a[i - 1] + diff[i];
-
-    return a;
-}
+    int sum(int r1, int c1, int r2, int c2) const {
+        return P[r2 + 1][c2 + 1] - P[r1][c2 + 1] - P[r2 + 1][c1] + P[r1][c1];
+    }
+};
 ```
 
 ---
 
-## Common Prefix Sum Patterns
+## 7. Limits
 
-| Pattern               | Tool                 |
-| --------------------- | -------------------- |
-| Range sum             | Prefix array         |
-| Subarray sum equals K | Prefix + HashMap     |
-| Longest subarray      | First occurrence map |
-| 0/1 balance           | Transform + prefix   |
-| 2D rectangle sum      | 2D prefix            |
-| Range updates         | Difference array     |
+- **The array changes between the questions.** Then every change would cost O(n). Use a [Fenwick or segment tree](../Trees/Segment%20Tree%20and%20Fenwick%20Tree.md).
+- **Many range *updates*, one final result:** [Difference Array](Difference%20Array.md), the counterpart.
+- **Minimum or maximum of a range:** can't be subtracted. Use a sparse table or a segment tree.
 
 ---
 
 ## Common Mistakes
 
-* forgetting prefix[0] initialization
-* off-by-one errors in range queries
-* not handling l = 0 case
-* using sliding window with negatives
-* overflow (use long long when needed)
-* not initializing hashmap with `{0:1}`
+| Mistake | Better |
+|---|---|
+| Forgetting `{0, 1}` or `{0, -1}` | Parts from index 0 are missing |
+| `int` for the sums | `long long` |
+| Negative remainder | `((x % k) + k) % k` |
+| Overwriting the first occurrence | `emplace` keeps the first one |
 
 ---
 
-## Interview Questions 
+## Practice
 
-### Q1. Why prefix sum works for subarray problems?
+| # | Problem | Difficulty |
+|--:|---|---|
+| 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium |
+| 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium |
+| 325 | [Maximum Size Subarray Sum Equals k](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/) 🔒 | Medium |
+| 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium |
+| 525 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium |
+| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium |
+| 974 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium |
+| 1314 | [Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/) | Medium |
+| 1658 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | Medium |
 
-Because any subarray sum can be represented as **difference of two prefix sums**.
-
----
-
-### Q2. Why hashmap is needed?
-
-To track how many times a prefix sum has appeared for counting and longest-length problems.
-
----
-
-### Q3. Why sliding window fails with negatives?
-
-Because window expansion/shrinking no longer preserves monotonicity.
-
----
-
-### Q4. Time complexity of prefix sum approach?
-
-Usually **O(n)** or **O(n²)** for 2D variants.
+🔒 = needs a LeetCode subscription
 
 ---
 
-### Q5. Why difference array is useful?
+## Key Takeaways
 
-It converts **range updates** from O(n) to O(1).
+- sum(l..r) = P[r+1] − P[l], with P[0] = 0.
 
----
+- "Subarray with sum k" = two prefix sums with the difference k → hash map.
 
-## LeetCode Problems to Practice Prefix Sum
+- It also works with negative numbers.
 
-* [https://leetcode.com/problems/range-sum-query-immutable/](https://leetcode.com/problems/range-sum-query-immutable/)
-* [https://leetcode.com/problems/subarray-sum-equals-k/](https://leetcode.com/problems/subarray-sum-equals-k/)
-* [https://leetcode.com/problems/continuous-subarray-sum/](https://leetcode.com/problems/continuous-subarray-sum/)
-* [https://leetcode.com/problems/find-pivot-index/](https://leetcode.com/problems/find-pivot-index/)
-* [https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/)
-* [https://leetcode.com/problems/contiguous-array/](https://leetcode.com/problems/contiguous-array/)
-* [https://leetcode.com/problems/range-sum-query-2d-immutable/](https://leetcode.com/problems/range-sum-query-2d-immutable/)
-* [https://leetcode.com/problems/corporate-flight-bookings/](https://leetcode.com/problems/corporate-flight-bookings/)
-* [https://leetcode.com/problems/matrix-block-sum/](https://leetcode.com/problems/matrix-block-sum/)
-* [https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/)
+- Many problems become sums after a small translation (0 → −1, remainders).
+
+- 2D: whole − top − left + corner.
 
 ---
 
-## Summary
+## Test yourself
 
-* Prefix sum is a preprocessing technique
+<details>
+<summary>1. Why does the prefix array have one element more than the original?</summary>
 
-* Converts repeated range calculations to O(1)
+P[0] = 0 makes the formula valid for ranges that begin at index 0.
+</details>
 
-* Essential for subarray and matrix problems
+<details>
+<summary>2. Why does the map start with {0, 1} when counting subarrays?</summary>
 
-* HashMap + prefix sum is extremely powerful
+The empty prefix counts too. Otherwise the parts that begin at index 0 would be missing.
+</details>
 
-* Foundation for sliding window, DP, and advanced tricks
+<details>
+<summary>3. When do you use prefix sums with a hash map instead of a sliding window?</summary>
+
+For exact sums when the array contains negative numbers.
+</details>
+
+<details>
+<summary>4. How do you find the longest part with an equal number of 0s and 1s?</summary>
+
+Count 0 as −1 and look for the longest part with the sum 0.
+</details>
+
+<details>
+<summary>5. Which formula gives the sum of a rectangle?</summary>
+
+Whole − part above − part to the left + corner.
+</details>
+
+<details>
+<summary>6. Why doesn't the idea work for the minimum of a range?</summary>
+
+A minimum can't be undone by subtracting.
+</details>
 
 ---
 
+[← Prev: Sliding Window Patterns](Sliding%20Window%20Patterns.md) · [Subject index](../README.md) · [Next: Difference Array →](Difference%20Array.md)

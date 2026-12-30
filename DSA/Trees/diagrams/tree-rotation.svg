@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Right rotation</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">x moves up, y moves down, and B changes its parent.</text>
+<polyline points="270.0,115.0 180.0,190.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="270.0,115.0 350.0,172.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="180.0,190.0 110.0,247.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="180.0,190.0 250.0,247.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,115.0 640.0,172.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,115.0 820.0,190.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="820.0,190.0 750.0,247.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="820.0,190.0 890.0,247.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110.0,247.0 72.0,319.0 148.0,319.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.6"/>
+<polygon points="250.0,247.0 212.0,319.0 288.0,319.0" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.6"/>
+<polygon points="350.0,172.0 312.0,244.0 388.0,244.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.6"/>
+<polygon points="640.0,172.0 602.0,244.0 678.0,244.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.6"/>
+<polygon points="750.0,247.0 712.0,319.0 788.0,319.0" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.6"/>
+<polygon points="890.0,247.0 852.0,319.0 928.0,319.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.6"/>
+<polyline points="425.0,190.0 560.0,190.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<ellipse cx="270.0" cy="115.0" rx="25.0" ry="25.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="270.0" y="121.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">y</text>
+<ellipse cx="180.0" cy="190.0" rx="25.0" ry="25.0" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="180.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">x</text>
+<ellipse cx="730.0" cy="115.0" rx="25.0" ry="25.0" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="730.0" y="121.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">x</text>
+<ellipse cx="820.0" cy="190.0" rx="25.0" ry="25.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="820.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">y</text>
+<text x="110" y="299" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">A</text>
+<text x="250" y="299" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">B</text>
+<text x="350" y="224" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">C</text>
+<text x="640" y="224" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">A</text>
+<text x="750" y="299" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">B</text>
+<text x="890" y="299" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="middle">C</text>
+<text x="492" y="175" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#EA580C" text-anchor="middle">rotate right</text>
+<text x="500" y="362" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#166534" text-anchor="middle">Inorder is the same on both sides: A x B y C</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Minimum spanning tree</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Seven possible cables between five villages. Four are enough.</text>
+<polyline points="113.9,122.3 244.2,107.9" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="93.4,148.8 106.3,239.3" fill="none" stroke="#16A34A" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="253.0,122.0 128.4,246.6" fill="none" stroke="#16A34A" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="274.9,128.5 294.7,224.5" fill="none" stroke="#16A34A" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="133.9,263.1 274.1,252.0" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="320.8,238.1 417.4,182.9" fill="none" stroke="#16A34A" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="292.4,113.6 415.7,160.7" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="90.0" cy="125.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="90.0" y="131.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="270.0" cy="105.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="270.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="110.0" cy="265.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="110.0" y="271.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<ellipse cx="300.0" cy="250.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="300.0" y="256.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="440.0" cy="170.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="440.0" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="560" y="95" width="410" height="180" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="570" y="130.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">V − 1 = 4 edges</text>
+<text x="570" y="150.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">1 + 2 + 5 + 3 = 11</text>
+<text x="570" y="170.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="570" y="190.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">A–B (4) would close a cycle with 1 and 2.</text>
+<text x="570" y="210.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">B–E (7) would close a cycle with 5 and 3.</text>
+<text x="570" y="230.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">C–D (8) would close a cycle with 2 and 5.</text>
+<text x="570" y="250.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">In each cycle, the most expensive edge is left out.</text>
+<text x="180.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#545B64" text-anchor="middle">4</text>
+<text x="86.0" y="199.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">1</text>
+<text x="182.0" y="175.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">2</text>
+<text x="301.0" y="181.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">5</text>
+<text x="205.0" y="279.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#545B64" text-anchor="middle">8</text>
+<text x="382.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">3</text>
+<text x="363.0" y="127.5" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#545B64" text-anchor="middle">7</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

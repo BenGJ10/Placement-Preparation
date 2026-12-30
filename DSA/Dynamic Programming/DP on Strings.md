@@ -1,429 +1,361 @@
 # DP on Strings
-Dynamic Programming on Strings is one of the most important interview topics because many problems involve:
 
-* matching sequences
-* editing strings
-* counting transformations
-* finding subsequences
-* palindrome-based logic
-
-Most string DP problems revolve around comparing **two indices**.
+> **TL;DR:** Two strings → a table `dp[i][j]` for the **first i characters** of one and the **first j characters** of the other. Compare the last characters: if they are **equal**, both move on diagonally. If they are **different**, try the possibilities. **LCS** (longest common subsequence) and **edit distance** are the two master problems. Palindromes, supersequences and `diff` follow from them.
 
 ---
 
-## When to Recognize DP on Strings
+## 1. Longest Common Subsequence (LCS)
 
-Look for keywords like:
+*What is the longest sequence that occurs in both, in the same order (gaps allowed)?* "abcde" and "ace" → "ace", 3.
 
-* subsequence
-* substring
-* palindrome
-* insert/delete/replace
-* transformations
-* matching
-* minimum operations
-* longest common
+Look at the **last** characters:
 
-If recursion compares characters from two strings, DP is almost guaranteed.
+- **Equal:** they belong together. 1 + the solution without both.
+- **Different:** at least one of them isn't needed. Try both and take the better one.
 
----
+> dp[i][j] = dp[i−1][j−1] + 1, if a[i−1] == b[j−1]
+> dp[i][j] = max(dp[i−1][j], dp[i][j−1]) otherwise
 
-## Core DP State
+![Equal: diagonally + 1. Different: the larger of above and left](diagrams/lcs-table.svg)
 
-Most string DP problems use:
-
-```
-dp[i][j]
-```
-
-Meaning:
-
-> Answer using first `i` characters of string1 and first `j` characters of string2.
-
-Always define the state **in words** before coding.
-
----
-
-## Pattern 1: Longest Common Subsequence (LCS)
-
-This is the **foundation** of string DP.
-
-Many problems reduce to LCS.
-
----
-
-### Problem
-
-**Find the longest subsequence present in both strings**.
-
-Example:
-
-```
-s1 = "abcde"
-s2 = "ace"
-
-LCS = "ace"
-length = 3
-```
-
----
-
-### Recurrence
-
-If characters match:
-
-```
-dp[i][j] = 1 + dp[i-1][j-1]
-```
-
-Else:
-
-```
-dp[i][j] = max(dp[i-1][j], dp[i][j-1])
-```
-
----
-
-### Tabulation
+<sub>Editable source: [`lcs-table.drawio`](diagrams/lcs-table.drawio)</sub>
 
 ```cpp
-int LCS(string a, string b) {
-    int n = a.size(), m = b.size();
-    vector<vector<int>> dp(n+1, vector<int>(m+1, 0));
+vector<vector<int>> lcsTable(const string& a, const string& b) {
+    vector<vector<int>> dp(a.size() + 1, vector<int>(b.size() + 1, 0));
+    for (int i = 1; i <= a.size(); i++)
+        for (int j = 1; j <= b.size(); j++)
+            dp[i][j] = a[i - 1] == b[j - 1] ? dp[i - 1][j - 1] + 1
+                                            : max(dp[i - 1][j], dp[i][j - 1]);
+    return dp;
+}
+int lcs(const string& a, const string& b) { return lcsTable(a, b)[a.size()][b.size()]; }
+```
 
-    for (int i = 1; i <= n; i++) {
-        for (int j = 1; j <= m; j++) {
-            if (a[i-1] == b[j-1])
-                dp[i][j] = 1 + dp[i-1][j-1];
-            else
-                dp[i][j] = max(dp[i-1][j], dp[i][j-1]);
-        }
+**Why n + 1 rows?** Row 0 means "empty string", which is the base case: 0. That's why character i is at index i − 1.
+
+### The sequence itself
+
+From the bottom right, go back: diagonally if equal, otherwise to the larger neighbour.
+
+```cpp
+string lcsString(const string& a, const string& b) {
+    auto dp = lcsTable(a, b);
+    string s;
+    for (int i = a.size(), j = b.size(); i > 0 && j > 0; ) {
+        if (a[i - 1] == b[j - 1]) { s += a[i - 1]; i--; j--; }
+        else if (dp[i - 1][j] >= dp[i][j - 1]) i--;
+        else j--;
     }
+    return string(s.rbegin(), s.rend());
+}
+```
+
+```cpp
+cout << lcs("abcde", "ace") << " " << lcsString("AGGTAB", "GXTXAYB") << "\n";
+```
+
+```text
+3 GTAB
+```
+
+`git diff` works like this: lines in the LCS are unchanged, everything else was deleted or added.
+
+---
+
+## 2. What Follows from LCS
+
+| Problem | Solution |
+|---|---|
+| Longest palindromic subsequence of s | LCS(s, reversed s) |
+| Minimum insertions to get a palindrome | n − longest palindromic subsequence |
+| Delete characters until both are equal | n + m − 2 · LCS |
+| Shortest common supersequence (length) | n + m − LCS |
+| Is s a subsequence of t? | LCS = \|s\|, but simpler with two pointers |
+
+**The supersequence itself:** like the way back with LCS, but take **all** characters with you, common ones only once:
+
+```cpp
+string shortestSupersequence(const string& a, const string& b) {
+    auto dp = lcsTable(a, b);
+    string s;
+    int i = a.size(), j = b.size();
+    while (i > 0 && j > 0) {
+        if (a[i - 1] == b[j - 1]) { s += a[--i]; j--; }
+        else if (dp[i - 1][j] >= dp[i][j - 1]) s += a[--i];
+        else s += b[--j];
+    }
+    while (i > 0) s += a[--i];                          // what remains
+    while (j > 0) s += b[--j];
+    return string(s.rbegin(), s.rend());
+}
+```
+
+---
+
+## 3. Longest Common Substring
+
+**Without** gaps. If the characters are different, the run breaks off: 0. The answer is the **largest** entry in the whole table, and not the last one:
+
+```cpp
+int longestCommonSubstring(const string& a, const string& b) {
+    vector<vector<int>> dp(a.size() + 1, vector<int>(b.size() + 1, 0));
+    int best = 0;
+    for (int i = 1; i <= a.size(); i++)
+        for (int j = 1; j <= b.size(); j++)
+            if (a[i - 1] == b[j - 1]) best = max(best, dp[i][j] = dp[i - 1][j - 1] + 1);
+    return best;
+}
+```
+
+| | Subsequence | Substring |
+|---|---|---|
+| Gaps | Allowed | Not allowed |
+| Different characters | `max(above, left)` | `0` |
+| Answer | Bottom right | Maximum of the table |
+
+---
+
+## 4. Edit Distance
+
+*How many insertions, deletions and replacements turn "horse" into "ros"?* → 3
+
+![Three possibilities correspond to three neighbouring cells](diagrams/edit-distance.svg)
+
+<sub>Editable source: [`edit-distance.drawio`](diagrams/edit-distance.drawio)</sub>
+
+| Operation | Cell | Meaning |
+|---|---|---|
+| Replace | Diagonal | Both one character shorter |
+| Delete from a | Above | a one character shorter |
+| Insert into a | Left | The character of b is taken care of |
+
+```cpp
+int editDistance(const string& a, const string& b) {
+    int n = a.size(), m = b.size();
+    vector<vector<int>> dp(n + 1, vector<int>(m + 1));
+    for (int i = 0; i <= n; i++) dp[i][0] = i;          // delete everything
+    for (int j = 0; j <= m; j++) dp[0][j] = j;          // insert everything
+    for (int i = 1; i <= n; i++)
+        for (int j = 1; j <= m; j++)
+            dp[i][j] = a[i - 1] == b[j - 1]
+                     ? dp[i - 1][j - 1]                 // nothing to do
+                     : 1 + min({dp[i - 1][j - 1], dp[i - 1][j], dp[i][j - 1]});
     return dp[n][m];
 }
 ```
 
+```cpp
+cout << editDistance("horse", "ros") << " " << editDistance("kitten", "sitting") << "\n";
+```
+
+```text
+3 3
+```
+
+**Used in** spell checking ("Did you mean …?"), comparison of DNA, and plagiarism detection.
+
 ---
 
-### Space Optimization
+## 5. Counting Subsequences
 
-Only previous row needed.
+*How many times does "rabbit" occur as a subsequence in "rabbbit"?* → 3
+
+If the characters are equal, there are two possibilities: **use** this one, or hope for an earlier one. The numbers are added:
 
 ```cpp
-int LCS(string a, string b) {
-    int n = a.size(), m = b.size();
-    vector<int> prev(m+1, 0), cur(m+1, 0);
-
-    for (int i = 1; i <= n; i++) {
-        for (int j = 1; j <= m; j++) {
-            if (a[i-1] == b[j-1])
-                cur[j] = 1 + prev[j-1];
-            else
-                cur[j] = max(prev[j], cur[j-1]);
-        }
-        prev = cur;
-    }
-    return prev[m];
+int numDistinct(const string& s, const string& t) {
+    vector<unsigned long long> dp(t.size() + 1, 0);
+    dp[0] = 1;                                          // the empty string occurs once
+    for (char c : s)
+        for (int j = t.size(); j >= 1; j--)             // backwards, each character once
+            if (c == t[j - 1]) dp[j] += dp[j - 1];
+    return dp[t.size()];
 }
 ```
 
 ---
 
-## Pattern 2: Longest Common Substring
+## 6. Palindromes
 
-Unlike subsequence:
-
-* must be contiguous
-* reset when mismatch occurs
-
----
-
-### Recurrence
-
-```
-if match:
-    dp[i][j] = 1 + dp[i-1][j-1]
-else:
-    dp[i][j] = 0
-```
-
-Track global maximum.
-
----
-
-### Code
+**Is s[i..j] a palindrome?** Equal at the edges, and the inside is a palindrome. So you need i + 1 before i: go **backwards** with i.
 
 ```cpp
-int longestCommonSubstring(string a, string b) {
-    int n = a.size(), m = b.size();
-    vector<vector<int>> dp(n+1, vector<int>(m+1, 0));
-
-    int ans = 0;
-
-    for (int i = 1; i <= n; i++) {
-        for (int j = 1; j <= m; j++) {
-            if (a[i-1] == b[j-1]) {
-                dp[i][j] = 1 + dp[i-1][j-1];
-                ans = max(ans, dp[i][j]);
-            }
-        }
-    }
-    return ans;
+vector<vector<char>> palindromeTable(const string& s) {
+    int n = s.size();
+    vector<vector<char>> pal(n, vector<char>(n, false));
+    for (int i = n - 1; i >= 0; i--)
+        for (int j = i; j < n; j++)
+            pal[i][j] = s[i] == s[j] && (j - i < 2 || pal[i + 1][j - 1]);
+    return pal;
 }
 ```
 
----
-
-## Pattern 3: Edit Distance (Levenshtein Distance)
-
-Find minimum operations to convert one string to another.
-
-Allowed operations:
-
-* insert
-* delete
-* replace
-
----
-
-### Recurrence
-
-If characters match:
-
-```
-dp[i][j] = dp[i-1][j-1]
-```
-
-Else:
-
-```
-1 + min(
-    dp[i-1][j],    // delete
-    dp[i][j-1],    // insert
-    dp[i-1][j-1]   // replace
-)
-```
-
----
-
-### Code
+**The longest palindromic substring** is easier without a table: expand from each of the 2n − 1 centres. O(n²) time, O(1) memory:
 
 ```cpp
-int editDistance(string a, string b) {
-    int n = a.size(), m = b.size();
-    vector<vector<int>> dp(n+1, vector<int>(m+1));
-
-    for (int i = 0; i <= n; i++)
-        dp[i][0] = i;
-
-    for (int j = 0; j <= m; j++)
-        dp[0][j] = j;
-
-    for (int i = 1; i <= n; i++) {
-        for (int j = 1; j <= m; j++) {
-            if (a[i-1] == b[j-1])
-                dp[i][j] = dp[i-1][j-1];
-            else
-                dp[i][j] = 1 + min({
-                    dp[i-1][j],
-                    dp[i][j-1],
-                    dp[i-1][j-1]
-                });
-        }
+string longestPalindrome(const string& s) {
+    int start = 0, best = 0, n = s.size();
+    for (int c = 0; c < 2 * n - 1; c++) {               // even c: letter, odd c: gap
+        int l = c / 2, r = l + c % 2;
+        while (l >= 0 && r < n && s[l] == s[r]) { l--; r++; }
+        if (r - l - 1 > best) { best = r - l - 1; start = l + 1; }
     }
+    return s.substr(start, best);
+}
+```
+
+![From each centre, expand as long as both sides are equal](diagrams/palindrome-expand.svg)
+
+<sub>Editable source: [`palindrome-expand.drawio`](diagrams/palindrome-expand.drawio)</sub>
+
+**Cut into as few palindromes as possible:** `cuts[j]` = fewest cuts for the first j + 1 characters:
+
+```cpp
+int minCut(const string& s) {
+    auto pal = palindromeTable(s);
+    int n = s.size();
+    vector<int> cuts(n);
+    for (int j = 0; j < n; j++) {
+        if (pal[0][j]) { cuts[j] = 0; continue; }
+        cuts[j] = j;
+        for (int i = 1; i <= j; i++)
+            if (pal[i][j]) cuts[j] = min(cuts[j], cuts[i - 1] + 1);
+    }
+    return cuts[n - 1];
+}
+```
+
+```cpp
+cout << longestPalindrome("babad") << " " << longestPalindrome("cbbd") << "\n";
+cout << minCut("aab") << " cut\n";
+```
+
+```text
+bab bb
+1 cut
+```
+
+---
+
+## 7. Patterns with Wildcards
+
+*`?` = any one character, `*` = any number of characters.*
+
+```cpp
+bool wildcard(const string& s, const string& p) {
+    int n = s.size(), m = p.size();
+    vector<vector<char>> dp(n + 1, vector<char>(m + 1, false));
+    dp[0][0] = true;
+    for (int j = 1; j <= m && p[j - 1] == '*'; j++) dp[0][j] = true;    // * can be empty
+    for (int i = 1; i <= n; i++)
+        for (int j = 1; j <= m; j++)
+            if (p[j - 1] == '*') dp[i][j] = dp[i][j - 1] || dp[i - 1][j];   // empty, or one more
+            else dp[i][j] = dp[i - 1][j - 1] && (p[j - 1] == '?' || p[j - 1] == s[i - 1]);
     return dp[n][m];
 }
 ```
 
----
-
-## Pattern 4: Shortest Common Supersequence
-
-Smallest string containing both as subsequences.
-
-Key relation:
-
-```
-len = n + m - LCS
-```
-
-To print the string, backtrack through LCS table.
+With *Regular Expression Matching*, `*` refers to the character **before** it. The idea remains the same.
 
 ---
 
-## Pattern 5: Longest Palindromic Subsequence
+## 8. Overview
 
-Trick:
+| Problem | Equal | Different |
+|---|---|---|
+| LCS | diagonal + 1 | max(above, left) |
+| Longest common substring | diagonal + 1 | 0 |
+| Edit distance | diagonal | 1 + min(3 neighbours) |
+| Number of subsequences | diagonal + above | above |
+| Wildcards | diagonal | false |
 
-Reverse the string and compute LCS.
-
-```
-LPS(s) = LCS(s, reverse(s))
-```
-
----
-
-## Pattern 6: Minimum Insertions to Make Palindrome
-
-Another LCS transformation:
-
-```
-answer = n - LPS
-```
-
----
-
-## Pattern 7: Distinct Subsequences
-
-Count ways string `s` forms `t`.
-
-### Recurrence
-
-If characters match:
-
-```
-take + skip
-```
-
-Else:
-
-```
-skip
-```
-
----
-
-### Code
-
-```cpp
-long long numDistinct(string s, string t) {
-    int n = s.size(), m = t.size();
-    vector<vector<long long>> dp(n+1, vector<long long>(m+1, 0));
-
-    for (int i = 0; i <= n; i++)
-        dp[i][0] = 1;
-
-    for (int i = 1; i <= n; i++) {
-        for (int j = 1; j <= m; j++) {
-            if (s[i-1] == t[j-1])
-                dp[i][j] = dp[i-1][j-1] + dp[i-1][j];
-            else
-                dp[i][j] = dp[i-1][j];
-        }
-    }
-    return dp[n][m];
-}
-```
-
----
-
-## Common DP on Strings Patterns Summary
-
-| Pattern               | Base Idea             |
-| --------------------- | --------------------- |
-| LCS                   | match vs skip         |
-| substring             | reset on mismatch     |
-| edit distance         | insert/delete/replace |
-| palindrome            | reverse + LCS         |
-| supersequence         | LCS relation          |
-| counting subsequences | take / not take       |
-
----
-
-## Typical Complexity
-
-Most string DP:
-
-```
-Time: O(n × m)
-Space: O(n × m)
-Optimized: O(min(n,m))
-```
+All O(n · m). With one or two rows, the memory can be reduced to O(m), but then the sequence itself can't be reconstructed any more.
 
 ---
 
 ## Common Mistakes
 
-* confusing substring vs subsequence
-* incorrect dp base cases
-* off-by-one indexing
-* not shifting indices (dp size n+1)
-* forgetting space optimization
-* using recursion → TLE
+| Mistake | Better |
+|---|---|
+| `a[i] == b[j]` in the table with n + 1 | `a[i - 1] == b[j - 1]` |
+| Edit distance: first row and column 0 | i and j |
+| Subsequence and substring mixed up | Ask whether gaps are allowed |
+| Palindrome table with i forwards | i + 1 must be ready first |
 
 ---
 
-## Interview Questions (With Answers)
+## Practice
 
-### Q1. Why is LCS foundational?
-
-Because many problems reduce to it through transformations.
-
----
-
-### Q2. How to differentiate substring vs subsequence DP?
-
-Substring resets on mismatch.
-Subsequence takes max of neighbors.
-
----
-
-### Q3. Why dp is sized (n+1)(m+1)?
-
-To handle empty prefixes cleanly.
-
----
-
-### Q4. Can string DP be optimized to 1D?
-
-Yes, when transitions depend only on previous row.
+| # | Problem | Difficulty |
+|--:|---|---|
+| 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium |
+| 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium |
+| 97 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium |
+| 516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium |
+| 583 | [Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings/) | Medium |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium |
+| 718 | [Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | Medium |
+| 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard |
+| 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard |
+| 115 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard |
+| 132 | [Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/) | Hard |
+| 1092 | [Shortest Common Supersequence](https://leetcode.com/problems/shortest-common-supersequence/) | Hard |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 
 ---
 
-### Q5. Why is edit distance harder than LCS?
+## Key Takeaways
 
-Because it has three transitions instead of two.
+- dp[i][j] for the first i and the first j characters.
 
----
+- Compare the last characters: equal → diagonal.
 
-## LeetCode Problems (DP on Strings)
+- LCS solves palindromes, supersequences and minimum deletions.
 
-* [https://leetcode.com/problems/longest-common-subsequence/](https://leetcode.com/problems/longest-common-subsequence/)
-* [https://leetcode.com/problems/edit-distance/](https://leetcode.com/problems/edit-distance/)
-* [https://leetcode.com/problems/distinct-subsequences/](https://leetcode.com/problems/distinct-subsequences/)
-* [https://leetcode.com/problems/longest-palindromic-subsequence/](https://leetcode.com/problems/longest-palindromic-subsequence/)
-* [https://leetcode.com/problems/shortest-common-supersequence/](https://leetcode.com/problems/shortest-common-supersequence/)
-* [https://leetcode.com/problems/delete-operation-for-two-strings/](https://leetcode.com/problems/delete-operation-for-two-strings/)
-* [https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/](https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/)
-* [https://leetcode.com/problems/is-subsequence/](https://leetcode.com/problems/is-subsequence/)
+- Edit distance: replace, delete, insert = three neighbours.
 
 ---
 
-## How to Master String DP
+## Test yourself
 
-Follow this order:
+<details>
+<summary>1. What does dp[i][j] mean in LCS?</summary>
 
-1. LCS
-2. Longest Common Substring
-3. Edit Distance
-4. Palindromic Subsequence
-5. Distinct Subsequences
-6. Supersequence
+The length of the longest common subsequence of the first i characters of a and the first j characters of b.
+</details>
 
-Most interview questions derive from these.
+<details>
+<summary>2. How do you find the longest palindromic subsequence?</summary>
+
+LCS of the string and its reverse.
+</details>
+
+<details>
+<summary>3. What is the difference in the code between a common subsequence and a common substring?</summary>
+
+With a substring, the value is 0 if the characters differ, and the answer is the maximum of the whole table.
+</details>
+
+<details>
+<summary>4. To which operations do the three neighbouring cells in edit distance correspond?</summary>
+
+Diagonal: replace. Above: delete. Left: insert.
+</details>
+
+<details>
+<summary>5. Why does the table have n + 1 rows?</summary>
+
+Row 0 stands for the empty string and provides the base case.
+</details>
+
+<details>
+<summary>6. Why do you go backwards with i in the palindrome table?</summary>
+
+s[i..j] depends on s[i+1..j−1], so row i + 1 must be finished first.
+</details>
 
 ---
 
-## Summary
-
-* DP on strings compares prefixes using `dp[i][j]`
-
-* LCS is the most important base pattern
-
-* Many problems are transformations of LCS
-
-* Complexity usually O(n × m)
-
-* Correct state definition is the hardest part
-
----
+[← Prev: DP on Subsequences](DP%20on%20Subsequences.md) · [Subject index](../README.md) · [Next: Longest Increasing Subsequence →](Longest%20Increasing%20Subsequence.md)

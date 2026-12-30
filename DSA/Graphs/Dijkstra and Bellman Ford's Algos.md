@@ -1,321 +1,281 @@
-# Dijkstra’s Algorithm and Bellman–Ford Algorithm
+# Dijkstra and Bellman–Ford
 
-## Problem Context
-
-Both **Dijkstra** and **Bellman–Ford** solve the **single-source shortest path problem**, meaning:
-
-> Given a graph and a source node, find the minimum distance from the source to every other node.
-
-The key difference lies in **edge weight constraints** and **guarantees provided by each algorithm**.
+> **TL;DR:** **Dijkstra** always takes the closest unfinished node. Its distance is then **final**. With a heap O(E log V), but only for weights **≥ 0**. **Bellman–Ford** relaxes all edges V − 1 times. Slower (O(V · E)), but it copes with **negative** weights and detects **negative cycles** if something still improves in the V-th round.
 
 ---
 
-## Dijkstra’s Algorithm
+## 1. Dijkstra: the Idea
 
-### Definition
+Water flows from the start through pipes of different lengths. It reaches the closest node first, and from there it continues. At the moment the water arrives at a node, it is clear that there was no faster way.
 
-**Dijkstra’s Algorithm** computes the shortest path from a single source node to all other nodes in a graph **with non-negative edge weights**.
+![In each step, the closest node becomes final](diagrams/dijkstra-steps.svg)
 
-It works by **greedily selecting the node with the smallest known distance** and relaxing its outgoing edges.
+<sub>Editable source: [`dijkstra-steps.drawio`](diagrams/dijkstra-steps.drawio)</sub>
 
----
-
-## When to Use Dijkstra
-
-Use Dijkstra when:
-
-* All edge weights are **non-negative**
-* You need **fast shortest path computation**
-* The graph is large and performance matters
-
-Do **not** use Dijkstra if negative weights exist.
+**Why is the closest one final?** Every other path to it would first have to lead via a node that is at least as far away. Since no edge is negative, the path can't become shorter from there.
 
 ---
 
-## Core Intuition
-
-Dijkstra is based on a greedy invariant:
-
-> Once the shortest distance to a node is finalized, it will never improve.
-
-This invariant holds **only when edge weights are non-negative**.
-
----
-
-## Algorithm Steps
-
-1. Initialize distance array with infinity
-2. Set source distance = 0
-3. Use a **min-priority queue**
-4. Repeatedly:
-
-   * Pick the node with minimum distance
-   * Relax all adjacent edges
-   * Update distances if a shorter path is found
-
----
-
-## Edge Relaxation Concept
-
-For an edge `u → v` with weight `w`:
-
-```
-if dist[u] + w < dist[v]:
-    dist[v] = dist[u] + w
-```
-
-This is the core operation of all shortest path algorithms.
-
----
-
-## C++ Implementation (Using Min Heap)
+## 2. The Code
 
 ```cpp
-#include <bits/stdc++.h>
-using namespace std;
+using Graph = vector<vector<pair<int, int>>>;           // graph[u] = {(v, weight), ...}
+const long long INF = 1e18;
 
-vector<int> dijkstra(int n, vector<vector<pair<int,int>>>& adj, int src) {
-    priority_queue<pair<int,int>, vector<pair<int,int>>, greater<>> pq;
-    vector<int> dist(n, INT_MAX);
-
-    dist[src] = 0;
-    pq.push({0, src});
-
-    while (!pq.empty()) {
-        auto [currDist, node] = pq.top();
-        pq.pop();
-
-        if (currDist > dist[node]) continue;
-
-        for (auto [neighbor, weight] : adj[node]) {
-            if (dist[node] + weight < dist[neighbor]) {
-                dist[neighbor] = dist[node] + weight;
-                pq.push({dist[neighbor], neighbor});
+vector<long long> dijkstra(const Graph& g, int start) {
+    vector<long long> dist(g.size(), INF);
+    priority_queue<pair<long long, int>, vector<pair<long long, int>>, greater<>> q;
+    dist[start] = 0;
+    q.push({0, start});
+    while (!q.empty()) {
+        auto [d, u] = q.top(); q.pop();
+        if (d > dist[u]) continue;                      // outdated entry
+        for (auto [v, w] : g[u])
+            if (d + w < dist[v]) {
+                dist[v] = d + w;
+                q.push({dist[v], v});
             }
-        }
     }
     return dist;
 }
 ```
 
----
+```cpp
+//  0 -4- 1,  0 -1- 2,  2 -2- 1,  1 -1- 3,  2 -5- 3
+Graph g(4);
+auto edge = [&](int a, int b, int w) { g[a].push_back({b, w}); g[b].push_back({a, w}); };
+edge(0, 1, 4); edge(0, 2, 1); edge(2, 1, 2); edge(1, 3, 1); edge(2, 3, 5);
+for (auto d : dijkstra(g, 0)) cout << d << " ";
+cout << "\n";
+```
 
-## Time and Space Complexity
+```text
+0 3 1 4
+```
 
-* **Time:** `O(E log V)`
-* **Space:** `O(V)`
+| Step | Final | Distances (0, 1, 2, 3) |
+|:-:|:-:|---|
+| 1 | 0 | 0, 4, 1, ∞ |
+| 2 | 2 | 0, **3**, 1, **6** |
+| 3 | 1 | 0, 3, 1, **4** |
+| 4 | 3 | 0, 3, 1, 4 |
 
-Using a priority queue ensures optimal performance for large graphs.
+**The line `if (d > dist[u]) continue;`** is important. `priority_queue` can't change entries. So the improved value is inserted additionally, and the old entry is skipped later. Without this line, the result is still correct, but it can become much slower.
 
----
+**Complexity:** each edge produces at most one entry: O(E log E) = **O(E log V)**, because log E ≤ 2 log V. Without a heap (searching for the closest one linearly), O(V²). For very dense graphs, that's even better.
 
-## Why Dijkstra Fails with Negative Weights
-
-Dijkstra assumes that once a node is popped from the priority queue, its shortest distance is finalized.
-
-Negative weights can later produce a **shorter path**, violating this assumption.
-
----
-
-## Common Interview Pitfalls (Dijkstra)
-
-* Using it with negative weights
-
-* Forgetting the `if (currDist > dist[node]) continue;` optimization
-
-* Using adjacency matrix instead of adjacency list
-
-* Confusing BFS with Dijkstra
+**If you need only one target,** stop as soon as it is taken out of the heap (not when it is inserted!).
 
 ---
 
-## Bellman–Ford Algorithm
+## 3. Why Negative Weights Break It
 
-### Definition
+Edges: A → B costs 2, A → C costs 3, C → B costs −2.
 
-**Bellman–Ford Algorithm** computes the shortest path from a single source node in a graph that **may contain negative edge weights**.
+![Dijkstra finalizes B too early](diagrams/dijkstra-negative.svg)
 
-It can also **detect negative weight cycles**, which Dijkstra cannot.
+<sub>Editable source: [`dijkstra-negative.drawio`](diagrams/dijkstra-negative.drawio)</sub>
 
----
+Dijkstra takes B with 2 and considers it finished. But the path via C costs 3 − 2 = 1. The assumption "nothing can become shorter any more" is wrong.
 
-## When to Use Bellman–Ford
-
-Use Bellman–Ford when:
-
-* Negative edge weights exist
-* You must detect negative cycles
-* Graph size is relatively small
-
-Bellman–Ford is slower but more powerful.
+**"Can't I add a constant to all weights?"** No. Paths with many edges would then be punished more than those with few, and the result would change.
 
 ---
 
-## Core Intuition
+## 4. Bellman–Ford
 
-The shortest path between two nodes can contain **at most V − 1 edges** (without cycles).
+No cleverness, but robust: relax **all** edges, and repeat this **V − 1** times.
 
-Bellman–Ford:
-
-* Relaxes **all edges**
-* Repeats this process **V − 1 times**
-
----
-
-## Algorithm Steps
-
-1. Initialize distance array
-2. Repeat `V − 1` times:
-
-   * Relax every edge
-3. Perform one extra relaxation:
-
-   * If any distance reduces → negative cycle exists
-
----
-
-## C++ Implementation
+**Why V − 1?** A shortest path without a cycle has at most V − 1 edges. After round k, all shortest paths with at most k edges are correct.
 
 ```cpp
-#include <bits/stdc++.h>
-using namespace std;
+struct Edge { int from, to, weight; };
 
-vector<int> bellmanFord(int n, vector<vector<int>>& edges, int src) {
-    vector<int> dist(n, 1e9);
-    dist[src] = 0;
-
-    for (int i = 0; i < n - 1; i++) {
-        for (auto& e : edges) {
-            int u = e[0], v = e[1], wt = e[2];
-            if (dist[u] != 1e9 && dist[u] + wt < dist[v]) {
-                dist[v] = dist[u] + wt;
+// returns false if a negative cycle can be reached from the start
+bool bellmanFord(int n, const vector<Edge>& edges, int start, vector<long long>& dist) {
+    dist.assign(n, INF);
+    dist[start] = 0;
+    for (int round = 1; round <= n; round++) {
+        bool changed = false;
+        for (auto [u, v, w] : edges)
+            if (dist[u] < INF && dist[u] + w < dist[v]) {
+                dist[v] = dist[u] + w;
+                changed = true;
             }
-        }
+        if (!changed) return true;                      // finished early
     }
+    return false;                                       // still improving in round n: a cycle
+}
+```
 
-    // Negative cycle detection
-    for (auto& e : edges) {
-        if (dist[e[0]] != 1e9 && dist[e[0]] + e[2] < dist[e[1]]) {
-            cout << "Negative weight cycle detected\n";
-            break;
+```cpp
+vector<long long> d;
+bool ok = bellmanFord(3, {{0, 1, 2}, {0, 2, 3}, {2, 1, -2}}, 0, d);
+cout << (ok ? "distances:" : "negative cycle");
+for (auto x : d) cout << " " << x;
+cout << "\n";
+ok = bellmanFord(3, {{0, 1, 1}, {1, 2, -3}, {2, 1, 1}}, 0, d);
+cout << (ok ? "distances" : "negative cycle") << "\n";
+```
+
+```text
+distances: 0 1 3
+negative cycle
+```
+
+![Each round extends the correct paths by one edge](diagrams/bellman-ford-rounds.svg)
+
+<sub>Editable source: [`bellman-ford-rounds.drawio`](diagrams/bellman-ford-rounds.drawio)</sub>
+
+**The infinity check `dist[u] < INF`** prevents an unreachable node from "improving" another one.
+
+**SPFA** is a variant with a queue that only considers nodes that have changed. Usually faster, but the worst case remains O(V · E).
+
+### Where do negative weights occur?
+
+- Money: gain and loss
+- **Currency arbitrage:** if you exchange money in a circle and end up with more. With −log(rate) as the weight, this is exactly a negative cycle.
+
+The routing protocol RIP works on the same principle, see [Computer Networks](../../Computer%20Networks/README.md).
+
+---
+
+## 5. At Most k Stops
+
+*Cheapest flight with at most k stops*, i.e. at most k + 1 edges. Bellman–Ford with k + 1 rounds fits exactly. But within a round, you may only use results of the **previous** round, otherwise a path would grow by several edges:
+
+```cpp
+int cheapestFlight(int n, const vector<Edge>& flights, int from, int to, int k) {
+    vector<long long> dist(n, INF);
+    dist[from] = 0;
+    for (int round = 0; round <= k; round++) {
+        vector<long long> before = dist;                // state of the previous round
+        for (auto [u, v, w] : flights)
+            if (before[u] < INF) dist[v] = min(dist[v], before[u] + w);
+    }
+    return dist[to] == INF ? -1 : dist[to];
+}
+```
+
+**Why not simply Dijkstra?** The cheapest path to a stopover could have too many edges. A more expensive one with fewer edges would then be better, but Dijkstra would have thrown it away.
+
+---
+
+## 6. Counting Shortest Paths
+
+If another path of the same length is found, add the numbers up:
+
+```cpp
+int countShortestPaths(const Graph& g, int from, int to) {
+    const int MOD = 1'000'000'007;
+    vector<long long> dist(g.size(), INF), ways(g.size(), 0);
+    priority_queue<pair<long long, int>, vector<pair<long long, int>>, greater<>> q;
+    dist[from] = 0; ways[from] = 1;
+    q.push({0, from});
+    while (!q.empty()) {
+        auto [d, u] = q.top(); q.pop();
+        if (d > dist[u]) continue;                      // necessary here!
+        for (auto [v, w] : g[u]) {
+            if (d + w < dist[v]) { dist[v] = d + w; ways[v] = ways[u]; q.push({dist[v], v}); }
+            else if (d + w == dist[v]) ways[v] = (ways[v] + ways[u]) % MOD;
         }
     }
-    return dist;
+    return ways[to];
 }
 ```
 
 ---
 
-## Time and Space Complexity
+## 7. Comparison
 
-* **Time:** `O(V × E)`
-* **Space:** `O(V)`
-
-Because every edge is processed multiple times, Bellman–Ford is slower than Dijkstra.
-
----
-
-## Negative Weight Cycle Detection
-
-A **negative cycle** is a cycle whose total weight is negative.
-
-If a distance can still be relaxed after `V − 1` iterations:
-
-* No shortest path exists
-* Distances can decrease indefinitely
-
-This is a critical interview concept.
+| | Dijkstra | Bellman–Ford |
+|---|---|---|
+| Strategy | Greedy: the closest first | DP: all edges, V − 1 rounds |
+| Time | O(E log V) | O(V · E) |
+| Negative weights | ✗ | ✓ |
+| Detects negative cycles | ✗ | ✓ |
+| Limited number of edges | Only with an extended state | ✓ directly |
+| In networks | OSPF | RIP |
 
 ---
 
-## Dijkstra vs Bellman–Ford
+## Common Mistakes
 
-| Feature                  | Dijkstra              | Bellman–Ford        |
-| ------------------------ | --------------------- | ------------------- |
-| Negative weights         | Not allowed           | Allowed             |
-| Negative cycle detection | No                    | Yes                 |
-| Time complexity          | `O(E log V)`          | `O(V × E)`          |
-| Approach                 | Greedy                | Dynamic Programming |
-| Performance              | Fast                  | Slow                |
-| Use case                 | Most practical graphs | Special constraints |
+| Mistake | Better |
+|---|---|
+| `{node, distance}` in the heap | The distance has to come first |
+| Forgetting `greater<>` | The farthest would be on top |
+| Marking as finished when inserting | Only when removing |
+| With k stops: relaxing in the same array | Copy of the previous round |
 
 ---
 
-## Decision Rule
+## Practice
 
-* **All weights ≥ 0 → Dijkstra**
-* **Negative weights → Bellman–Ford**
-* **Negative cycle detection required → Bellman–Ford**
-
-Stating this clearly in interviews shows algorithmic maturity.
-
----
-
-## Interview Questions
-
-### Q1. Why can Bellman–Ford handle negative weights?
-
-**Answer:**
-Because it relaxes all edges multiple times and does not assume distance finalization at any step.
+| # | Problem | Difficulty |
+|--:|---|---|
+| 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium |
+| 787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium |
+| 1514 | [Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) | Medium |
+| 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium |
+| 1976 | [Number of Ways to Arrive at Destination](https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/) | Medium |
+| 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard |
+| 882 | [Reachable Nodes In Subdivided Graph](https://leetcode.com/problems/reachable-nodes-in-subdivided-graph/) | Hard |
+| 1928 | [Minimum Cost to Reach Destination in Time](https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time/) | Hard |
+| 2699 | [Modify Graph Edge Weights](https://leetcode.com/problems/modify-graph-edge-weights/) | Hard |
 
 ---
 
-### Q2. Why is Bellman–Ford slower than Dijkstra?
+## Key Takeaways
 
-**Answer:**
-It processes every edge `V − 1` times, whereas Dijkstra prioritizes minimal distance nodes efficiently.
+- Dijkstra: the closest unfinished node is final. Only for weights ≥ 0.
 
----
+- Skip outdated heap entries.
 
-### Q3. Can Dijkstra be modified to handle negative weights?
+- Bellman–Ford: V − 1 rounds. An improvement in round V means a negative cycle.
 
-**Answer:**
-No. Negative weights fundamentally break its greedy assumption.
+- At most k edges: Bellman–Ford with k rounds and a copy.
 
 ---
 
-### Q4. What happens if a negative cycle exists?
+## Test yourself
 
-**Answer:**
-No finite shortest path exists because distances can decrease infinitely.
+<details>
+<summary>1. Why does Dijkstra fail with negative weights?</summary>
 
----
+It considers the closest node final. A later negative edge could still make the path to it shorter.
+</details>
 
-### Q5. Why do we run Bellman–Ford exactly V − 1 times?
+<details>
+<summary>2. Why does Bellman–Ford need V − 1 rounds?</summary>
 
-**Answer:**
-Because the longest possible simple path contains at most `V − 1` edges.
+A shortest path without a cycle has at most V − 1 edges, and each round makes at least one further edge of it correct.
+</details>
 
----
+<details>
+<summary>3. How do you recognize a negative cycle?</summary>
 
-## LeetCode Problems to Practice
+If a distance still improves in the V-th round.
+</details>
 
-### Dijkstra-Based
+<details>
+<summary>4. What does <code>if (d > dist[u]) continue;</code> do?</summary>
 
-1. [Network Delay Time](https://leetcode.com/problems/network-delay-time/)
-2. [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/)
-3. [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/)
-4. [Minimum Cost to Make at Least One Valid Path](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/)
-5. [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/)
+It skips outdated entries that remained in the heap after an improvement.
+</details>
 
-### Bellman–Ford Based
+<details>
+<summary>5. Why can't you just add a constant to all weights to get rid of negative ones?</summary>
 
-6. [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
-7. [Find the City With the Smallest Number of Neighbors](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/)
-8. [Evaluate Division](https://leetcode.com/problems/evaluate-division/)
-9. [Network Delay Time (BF variant)](https://leetcode.com/problems/network-delay-time/)
-10. [Time Needed to Inform All Employees](https://leetcode.com/problems/time-needed-to-inform-all-employees/)
+Paths with more edges would get a greater surcharge, and another path could become the shortest.
+</details>
 
----
+<details>
+<summary>6. Which algorithm is suitable for "at most k stops"?</summary>
 
-## Summary
-
-* **Dijkstra** is fast and efficient for non-negative weighted graphs
-
-* **Bellman–Ford** is slower but supports negative weights and cycle detection
-
-* Algorithm selection depends entirely on **graph constraints**
-
-* Understanding the failure cases is as important as knowing the algorithm
+Bellman–Ford with k + 1 rounds, using the results of the previous round only.
+</details>
 
 ---
+
+[← Prev: Shortest Path Algos](Shortest%20Path%20Algos.md) · [Subject index](../README.md) · [Next: Floyd Warshall →](Floyd%20Warshall.md)

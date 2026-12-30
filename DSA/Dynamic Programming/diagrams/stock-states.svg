@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Buying and selling as a state machine</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">On every day, you are in one of two states.</text>
+<polyline points="372.0,150.0 628.0,150.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="628.0,196.0 372.0,196.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="170.0,155.0 110.0,155.0 110.0,192.0 167.0,192.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="830.0,155.0 890.0,155.0 890.0,192.0 833.0,192.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="170" y="130" width="200" height="84" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="270.0" y="167.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">free</text>
+<text x="270.0" y="189.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">I own no share</text>
+<rect x="630" y="130" width="200" height="84" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="730.0" y="167.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">hold</text>
+<text x="730.0" y="189.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">I own a share</text>
+<text x="500" y="140" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#EA580C" text-anchor="middle">buy: − price</text>
+<text x="500" y="220" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#16A34A" text-anchor="middle">sell: + price</text>
+<text x="24" y="178" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">do nothing</text>
+<text x="900" y="178" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">do nothing</text>
+<text x="270" y="250" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">start: 0</text>
+<text x="730" y="250" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="middle">start: −∞</text>
+<text x="500" y="300" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">free = max(free, hold + price)  and  hold = max(hold, free − price)</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

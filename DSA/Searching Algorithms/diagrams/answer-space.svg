@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="299" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Searching for the answer itself</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Koko eats k bananas per hour. Piles 3 6 7 11, 8 hours. Which is the smallest sufficient k?</text>
+<polyline points="298.0,88.0 298.0,190.0" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round"/>
+<rect x="70" y="100" width="76" height="50" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="108.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="146" y="100" width="76" height="50" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="184.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="222" y="100" width="76" height="50" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="260.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="298" y="100" width="76" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="336.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="374" y="100" width="76" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="412.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="450" y="100" width="76" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="488.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="526" y="100" width="76" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="564.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="602" y="100" width="76" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="640.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">8</text>
+<rect x="678" y="100" width="76" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="716.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">9</text>
+<rect x="754" y="100" width="76" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="792.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="830" y="100" width="76" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="868.0" y="131.8" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">11</text>
+<text x="56" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">k</text>
+<text x="108.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#DC2626" text-anchor="middle">✗</text>
+<text x="184.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#DC2626" text-anchor="middle">✗</text>
+<text x="260.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#DC2626" text-anchor="middle">✗</text>
+<text x="336.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">✓</text>
+<text x="412.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">✓</text>
+<text x="488.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">✓</text>
+<text x="564.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">✓</text>
+<text x="640.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">✓</text>
+<text x="716.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">✓</text>
+<text x="792.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">✓</text>
+<text x="868.0" y="175" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">✓</text>
+<text x="298" y="210" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#EA580C" text-anchor="middle">one border</text>
+<text x="180" y="240" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">too slow: more than 8 hours</text>
+<text x="610" y="240" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">fast enough</text>
+<text x="500" y="278" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Binary search finds the first ✓. The check for one k costs O(n).</text>
+<text x="988" y="291" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

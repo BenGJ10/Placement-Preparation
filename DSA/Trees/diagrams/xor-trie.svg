@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The best partner for 5 = 101</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Stored: 2 = 010, 3 = 011, 4 = 100, 6 = 110. For each bit, the opposite one is wanted.</text>
+<polyline points="272.4,114.4 169.4,169.6" fill="none" stroke="#EA580C" stroke-width="3.4" stroke-linejoin="round"/>
+<polyline points="307.6,114.4 410.6,169.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="150.0,200.0 150.0,233.0" fill="none" stroke="#EA580C" stroke-width="3.4" stroke-linejoin="round"/>
+<polyline points="416.4,194.6 375.0,238.9" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="443.6,194.6 485.0,238.9" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="137.5,270.6 103.7,312.8" fill="none" stroke="#EA580C" stroke-width="3.4" stroke-linejoin="round"/>
+<polyline points="162.5,270.6 196.3,312.8" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="360.0,275.0 360.0,308.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="500.0,275.0 500.0,308.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<ellipse cx="290.0" cy="105.0" rx="20.0" ry="20.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="290.0" y="110.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="150.0" cy="180.0" rx="20.0" ry="20.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="150.0" y="185.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="430.0" cy="180.0" rx="20.0" ry="20.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="430.0" y="185.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="150.0" cy="255.0" rx="20.0" ry="20.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="150.0" y="260.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="360.0" cy="255.0" rx="20.0" ry="20.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="360.0" y="260.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="500.0" cy="255.0" rx="20.0" ry="20.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="260.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="90.0" cy="330.0" rx="20.0" ry="20.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="90.0" y="335.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="210.0" cy="330.0" rx="20.0" ry="20.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="210.0" y="335.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="360.0" cy="330.0" rx="20.0" ry="20.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="360.0" y="335.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">4</text>
+<ellipse cx="500.0" cy="330.0" rx="20.0" ry="20.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="500.0" y="335.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">6</text>
+<text x="207.0" y="144.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#EA580C" text-anchor="middle">0</text>
+<text x="373.0" y="144.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#545B64" text-anchor="middle">1</text>
+<text x="137.0" y="219.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#EA580C" text-anchor="middle">1</text>
+<text x="382.0" y="219.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#545B64" text-anchor="middle">0</text>
+<text x="478.0" y="219.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#545B64" text-anchor="middle">1</text>
+<text x="107.0" y="294.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#EA580C" text-anchor="middle">0</text>
+<text x="193.0" y="294.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#545B64" text-anchor="middle">1</text>
+<text x="347.0" y="294.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#545B64" text-anchor="middle">0</text>
+<text x="487.0" y="294.5" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#545B64" text-anchor="middle">0</text>
+<text x="590" y="186" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">bit 1 of 5 is 1 → take the 0  ✓</text>
+<text x="590" y="261" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">bit 2 of 5 is 0 → take the 1  ✓</text>
+<text x="590" y="336" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">bit 3 of 5 is 1 → take the 0  ✓</text>
+<text x="590" y="118" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A" text-anchor="start">5 ^ 2 = 101 ^ 010 = 111 = 7</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

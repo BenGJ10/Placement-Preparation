@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Why both meet at the start of the cycle</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The slow pointer has walked a + b, the fast one 2(a + b). The difference is a whole number of rounds.</text>
+<polyline points="172.0,235.0 256.0,235.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="302.0,235.0 386.0,235.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="432.0,235.0 506.0,235.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="538.4,214.7 553.0,179.4" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="582.5,148.8 617.8,134.2" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="660.3,133.4 695.6,148.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="726.2,177.5 740.8,212.8" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="741.6,255.3 727.0,290.6" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="697.5,321.2 662.2,335.8" fill="none" stroke="#2563EB" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="619.7,336.6 584.4,322.0" fill="none" stroke="#2563EB" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="553.8,292.5 539.2,257.2" fill="none" stroke="#2563EB" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="150.0,285.0 515.0,285.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="150.0" cy="235.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="150.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="280.0" cy="235.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="280.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="410.0" cy="235.0" rx="22.0" ry="22.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="410.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">C</text>
+<ellipse cx="530.0" cy="235.0" rx="22.0" ry="22.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="530.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="562.2182540694797" cy="157.21825406947977" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="562.2182540694797" y="162.3" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">E</text>
+<ellipse cx="640.0" cy="125.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="640.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">F</text>
+<ellipse cx="717.7817459305202" cy="157.21825406947977" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="717.7817459305202" y="162.3" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">G</text>
+<ellipse cx="750.0" cy="234.99999999999997" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="750.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">H</text>
+<ellipse cx="717.7817459305203" cy="312.7817459305202" rx="22.0" ry="22.0" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="717.7817459305203" y="317.8" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">I</text>
+<ellipse cx="640.0" cy="345.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="640.0" y="350.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">J</text>
+<ellipse cx="562.2182540694798" cy="312.7817459305203" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="562.2182540694798" y="317.8" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">K</text>
+<text x="330" y="305" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">a = 3 steps</text>
+<text x="640" y="240" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#EA580C" text-anchor="middle">b = 5 steps</text>
+<text x="478" y="192" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start">start</text>
+<text x="749.7817459305203" y="336.7817459305202" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#6D28D9" text-anchor="start">they meet here</text>
+<text x="500" y="400" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">a + b = 8 = one round. So from I, another 3 steps lead to D, just like 3 steps from the head.</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

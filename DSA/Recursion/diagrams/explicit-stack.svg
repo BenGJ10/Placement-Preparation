@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Preorder with your own stack</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Take the top node, output it, push first the right child and then the left one.</text>
+<polyline points="155.0,126.0 111.4,172.5" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="185.0,126.0 228.6,172.5" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="85.7,209.9 67.7,248.3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="104.3,209.9 122.3,248.3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="349.0,140.0 349.0,272.0 433.0,272.0 433.0,140.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="453.0,140.0 453.0,272.0 537.0,272.0 537.0,140.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="557.0,140.0 557.0,272.0 641.0,272.0 641.0,140.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="661.0,140.0 661.0,272.0 745.0,272.0 745.0,140.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="765.0,140.0 765.0,272.0 849.0,272.0 849.0,140.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="869.0,140.0 869.0,272.0 953.0,272.0 953.0,140.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="170.0" cy="110.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="170.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="95.0" cy="190.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="95.0" y="196.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="245.0" cy="190.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="245.0" y="196.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="57.5" cy="270.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="57.5" y="276.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">4</text>
+<ellipse cx="132.5" cy="270.0" rx="22.0" ry="22.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="132.5" y="276.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="355" y="230" width="72" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="391.0" y="254.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="459" y="230" width="72" height="38" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="495.0" y="254.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="459" y="188" width="72" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="495.0" y="212.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="563" y="230" width="72" height="38" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="599.0" y="254.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="563" y="188" width="72" height="38" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="599.0" y="212.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="563" y="146" width="72" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="599.0" y="170.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="667" y="230" width="72" height="38" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="703.0" y="254.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="667" y="188" width="72" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="703.0" y="212.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="771" y="230" width="72" height="38" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="807.0" y="254.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">3</text>
+<text x="391" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">start</text>
+<text x="495" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">1</text>
+<text x="599" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">1 2</text>
+<text x="703" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">1 2 4</text>
+<text x="807" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">1 2 4 5</text>
+<text x="911" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">1 2 4 5 3</text>
+<text x="355" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">below: the output so far. Orange: the top element, which is next.</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
