@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Who can reach which field of Account?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Two packages and three classes that want to use an Account object.</text>
+<rect x="25" y="75" width="560" height="310" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">package bank</text>
+<rect x="610" y="75" width="365" height="310" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="620" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">package shop</text>
+<rect x="45" y="110" width="240" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="165.0" y="130.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Account</text>
+<rect x="45" y="142" width="240" height="80" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="55" y="160.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">- balance</text>
+<text x="55" y="177.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ branch</text>
+<text x="55" y="194.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"># rate</text>
+<text x="55" y="211.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ owner</text>
+<rect x="310" y="120" width="260" height="32" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="440.0" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Auditor</text>
+<rect x="310.0" y="154" width="62.0" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="341.0" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">balance</text>
+<text x="341.0" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕</text>
+<rect x="375.0" y="154" width="62.0" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="406.0" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">branch</text>
+<text x="406.0" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="440.0" y="154" width="62.0" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="471.0" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">rate</text>
+<text x="471.0" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="505.0" y="154" width="62.0" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="536.0" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">owner</text>
+<text x="536.0" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="630" y="120" width="328" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="794.0" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">PremiumAccount extends Account</text>
+<rect x="630.0" y="154" width="79.0" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="669.5" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">balance</text>
+<text x="669.5" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕</text>
+<rect x="712.0" y="154" width="79.0" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="751.5" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">branch</text>
+<text x="751.5" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕</text>
+<rect x="794.0" y="154" width="79.0" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="833.5" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">rate</text>
+<text x="833.5" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="876.0" y="154" width="79.0" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="915.5" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">owner</text>
+<text x="915.5" y="189.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="630" y="270" width="328" height="32" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="794.0" y="290.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Customer (not a subclass)</text>
+<rect x="630.0" y="304" width="79.0" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="669.5" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">balance</text>
+<text x="669.5" y="339.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕</text>
+<rect x="712.0" y="304" width="79.0" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="751.5" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">branch</text>
+<text x="751.5" y="339.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕</text>
+<rect x="794.0" y="304" width="79.0" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="833.5" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">rate</text>
+<text x="833.5" y="339.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕</text>
+<rect x="876.0" y="304" width="79.0" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="915.5" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">owner</text>
+<text x="915.5" y="339.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="45" y="268" width="525" height="98" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="55" y="295.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">-  private: nobody but Account itself</text>
+<text x="55" y="312.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~  no keyword: ends at the border of the package</text>
+<text x="55" y="329.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">#  protected: crosses the border, but only for subclasses</text>
+<text x="55" y="346.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+  public: no borders</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

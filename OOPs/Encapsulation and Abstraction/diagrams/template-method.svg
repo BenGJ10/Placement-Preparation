@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="409" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Template Method: the parent fixes the order</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">export() is final. The children decide only what happens inside the steps.</text>
+<rect x="25" y="75" width="300" height="300" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">ReportExport.export()  final</text>
+<polyline points="175.0,170.0 175.0,198.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="175.0,258.0 175.0,286.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="290.0,141.0 398.0,141.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="290.0,229.0 398.0,229.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="290.0,317.0 398.0,317.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="290.0,141.0 398.0,141.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="290.0,229.0 398.0,229.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="290.0,317.0 398.0,317.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="60" y="112" width="230" height="58" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="175.0" y="136.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">open()</text>
+<text x="175.0" y="154.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">hook, empty</text>
+<rect x="60" y="200" width="230" height="58" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="175.0" y="224.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">writeRow(r)</text>
+<text x="175.0" y="242.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">abstract, for each row</text>
+<rect x="60" y="288" width="230" height="58" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="175.0" y="312.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">close()</text>
+<text x="175.0" y="330.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">hook, empty</text>
+<rect x="400" y="75" width="270" height="30" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="535.0" y="95.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">CsvExport</text>
+<rect x="400" y="112" width="270" height="58" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="535.0" y="145.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">–  uses the empty hook</text>
+<rect x="400" y="200" width="270" height="58" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="535.0" y="233.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Asha,91</text>
+<rect x="400" y="288" width="270" height="58" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="535.0" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">–  uses the empty hook</text>
+<rect x="690" y="75" width="270" height="30" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="825.0" y="95.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">HtmlExport</text>
+<rect x="690" y="112" width="270" height="58" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="825.0" y="145.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">&lt;ul&gt;</text>
+<rect x="690" y="200" width="270" height="58" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="825.0" y="233.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">&lt;li&gt;Asha 91&lt;/li&gt;</text>
+<rect x="690" y="288" width="270" height="58" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="825.0" y="321.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">&lt;/ul&gt;</text>
+<text x="680" y="362" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Hollywood Principle: "Don't call us, we'll call you."  The parent calls the child.</text>
+<text x="988" y="401" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

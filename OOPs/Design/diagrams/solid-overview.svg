@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">SOLID in one picture</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Five questions about your classes.</text>
+<rect x="25" y="78" width="186" height="58" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="118.0" y="117.1" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">S</text>
+<rect x="25" y="144" width="186" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="118.0" y="164.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Single</text>
+<text x="118.0" y="183.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Responsibility</text>
+<rect x="25" y="202" width="186" height="82" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="118.0" y="229.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">How many reasons</text>
+<text x="118.0" y="247.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">are there to</text>
+<text x="118.0" y="265.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">change this class?</text>
+<rect x="25" y="292" width="186" height="38" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="118.0" y="315.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">one</text>
+<rect x="216" y="78" width="186" height="58" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="309.0" y="117.1" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">O</text>
+<rect x="216" y="144" width="186" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="309.0" y="174.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Open–Closed</text>
+<rect x="216" y="202" width="186" height="82" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="309.0" y="229.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Must I edit old</text>
+<text x="309.0" y="247.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">code to add</text>
+<text x="309.0" y="265.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">something new?</text>
+<rect x="216" y="292" width="186" height="38" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="309.0" y="315.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">no, add a class</text>
+<rect x="407" y="78" width="186" height="58" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="500.0" y="117.1" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">L</text>
+<rect x="407" y="144" width="186" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="164.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Liskov</text>
+<text x="500.0" y="183.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Substitution</text>
+<rect x="407" y="202" width="186" height="82" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="229.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Can every child</text>
+<text x="500.0" y="247.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">stand in for its</text>
+<text x="500.0" y="265.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">parent?</text>
+<rect x="407" y="292" width="186" height="38" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="500.0" y="315.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">yes, always</text>
+<rect x="598" y="78" width="186" height="58" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="691.0" y="117.1" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">I</text>
+<rect x="598" y="144" width="186" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="691.0" y="164.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Interface</text>
+<text x="691.0" y="183.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Segregation</text>
+<rect x="598" y="202" width="186" height="82" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="691.0" y="229.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Must a class write</text>
+<text x="691.0" y="247.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">methods that it</text>
+<text x="691.0" y="265.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">doesn't need?</text>
+<rect x="598" y="292" width="186" height="38" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="691.0" y="315.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">no, split it</text>
+<rect x="789" y="78" width="186" height="58" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="882.0" y="117.1" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="789" y="144" width="186" height="50" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="882.0" y="164.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Dependency</text>
+<text x="882.0" y="183.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Inversion</text>
+<rect x="789" y="202" width="186" height="82" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="882.0" y="229.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Does important</text>
+<text x="882.0" y="247.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">code depend on</text>
+<text x="882.0" y="265.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">details?</text>
+<rect x="789" y="292" width="186" height="38" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="882.0" y="315.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">no, on interfaces</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

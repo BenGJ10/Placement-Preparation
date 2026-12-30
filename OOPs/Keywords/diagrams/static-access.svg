@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="319" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Who can use what directly?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">An instance method has an object (this). A static method doesn't.</text>
+<polyline points="330.0,122.0 668.0,122.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="330.0,145.0 668.0,225.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="330.0,238.0 668.0,238.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="330.0,215.0 668.0,142.0" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="40" y="100" width="290" height="60" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="185.0" y="125.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Instance method</text>
+<text x="185.0" y="143.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">called on an object: lamp.show()</text>
+<rect x="40" y="205" width="290" height="60" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="185.0" y="230.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Static method</text>
+<text x="185.0" y="248.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">called on the class: Lamp.count()</text>
+<rect x="670" y="100" width="290" height="60" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="815.0" y="125.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Instance fields and methods</text>
+<text x="815.0" y="143.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">on, toggle()</text>
+<rect x="670" y="205" width="290" height="60" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="815.0" y="230.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Static fields and methods</text>
+<text x="815.0" y="248.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">count, MAX</text>
+<text x="430" y="112" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#16A34A" text-anchor="start">✓</text>
+<text x="410" y="158" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#16A34A" text-anchor="start">✓</text>
+<text x="430" y="258" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#16A34A" text-anchor="start">✓</text>
+<text x="398" y="196" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#DC2626" text-anchor="start">✕</text>
+<text x="500" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Which lamp? A static method can answer only if it gets a lamp as a parameter.</text>
+<text x="988" y="311" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

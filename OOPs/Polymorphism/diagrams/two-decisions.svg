@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">p.fee(): two decisions at two different times</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Payment p = new CardPayment(1000);   The reference has type Payment, the object has type CardPayment.</text>
+<polyline points="485.0,172.0 513.0,172.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="30" y="85" width="455" height="175" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="40" y="117.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">① Compile time: the compiler looks at the REFERENCE type</text>
+<text x="40" y="134.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve"></text>
+<text x="40" y="151.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Is there a method fee() that fits in Payment?</text>
+<text x="40" y="168.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve"></text>
+<text x="40" y="185.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">   p.fee()         yes: fee() without parameters is noted</text>
+<text x="40" y="202.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">   p.saveCard()    no: "cannot find symbol"</text>
+<text x="40" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve"></text>
+<text x="40" y="236.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Decides: is the call allowed, and which signature is it?</text>
+<rect x="515" y="85" width="455" height="175" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="125.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">② Run time: the JVM looks at the OBJECT</text>
+<text x="525" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="525" y="159.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Which class was used with new? CardPayment.</text>
+<text x="525" y="176.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Does it have its own fee()? Yes, so run that one.</text>
+<text x="525" y="193.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">If not, look in the parent, then in its parent, and so on.</text>
+<text x="525" y="210.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="525" y="227.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Decides: which body is executed?</text>
+<rect x="30" y="280" width="940" height="46" rx="7" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.4"/>
+<text x="500.0" y="308.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Result: 1000 × 2% = 20.0, although the variable is declared as Payment</text>
+<text x="500" y="358" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Remember: the reference decides WHAT you may call. The object decides HOW it is done.</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

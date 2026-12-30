@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">All four pillars in one small design</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The app sends a message with every sender it has, and doesn't know what kinds there are.</text>
+<polyline points="315.0,285.0 315.0,235.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="615.0,285.0 615.0,235.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="315.0,235.0 615.0,235.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="465.0,235.0 465.0,192.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/><polygon points="473.0,192.0 465.0,177.0 457.0,192.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="600.0,125.0 715.0,125.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polyline points="704.0,131.0 715.0,125.0 704.0,119.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="190.0,128.0 330.0,128.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polyline points="319.0,134.0 330.0,128.0 319.0,122.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<rect x="330" y="85" width="270" height="46" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="465.0" y="103.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Sender</text>
+<text x="465.0" y="121.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">«abstract»</text>
+<rect x="330" y="131" width="270" height="46" rx="7" fill="#FFFFFF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="340" y="149.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ send(m, to)</text>
+<text x="340" y="166.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ deliver(m, to)  {abstract}</text>
+<rect x="200" y="285" width="230" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="315.0" y="305.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">EmailSender</text>
+<rect x="200" y="317" width="230" height="29" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="210" y="335.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ deliver(m, to)</text>
+<rect x="500" y="285" width="230" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="615.0" y="305.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">SmsSender</text>
+<rect x="500" y="317" width="230" height="29" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="510" y="335.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ deliver(m, to)</text>
+<rect x="715" y="85" width="255" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="842.5" y="105.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Message</text>
+<rect x="715" y="117" width="255" height="46" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="725" y="135.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">- text</text>
+<text x="725" y="152.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">- attempts</text>
+<rect x="715" y="163" width="255" height="46" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="725" y="181.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ mayTryAgain()</text>
+<text x="725" y="198.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ countAttempt()</text>
+<rect x="40" y="105" width="150" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="115.0" y="123.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">App</text>
+<text x="115.0" y="140.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">List&lt;Sender&gt;</text>
+<text x="842" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#EA580C" text-anchor="middle">① Encapsulation: attempts</text><text x="842" y="277" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#EA580C" text-anchor="middle">is private and only grows</text>
+<text x="245" y="80" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#EA580C" text-anchor="middle">② Abstraction:</text><text x="245" y="95" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#EA580C" text-anchor="middle">deliver() without a body</text>
+<text x="465" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#EA580C" text-anchor="middle">③ Inheritance: send() is written once</text>
+<text x="115" y="178" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#EA580C" text-anchor="middle">④ Polymorphism:</text><text x="115" y="193" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#EA580C" text-anchor="middle">s.send() for all</text>
+<text x="500" y="405" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">A new channel needs one new class. Message, Sender and App stay as they are.</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

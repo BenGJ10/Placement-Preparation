@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A chain of checks or a method in every class</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">What happens when a triangle is added?</text>
+<rect x="25" y="75" width="465" height="270" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">The caller asks for the type</text>
+<rect x="510" y="75" width="465" height="270" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">The shape knows it itself</text>
+<polyline points="603.0,278.0 603.0,258.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="745.0,278.0 745.0,258.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="887.0,278.0 887.0,258.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="603.0,258.0 887.0,258.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="742.0,258.0 742.0,255.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/><polygon points="750.0,255.0 742.0,240.0 734.0,255.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="45" y="110" width="425" height="122" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="55" y="132.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">double area(Object s) {</text>
+<text x="55" y="149.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  if (s instanceof Circle c)      return …;</text>
+<text x="55" y="166.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  else if (s instanceof Square q) return …;</text>
+<text x="55" y="183.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  // Triangle? forgotten</text>
+<text x="55" y="200.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  else throw new IllegalArgumentException();</text>
+<text x="55" y="217.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">}</text>
+<rect x="530" y="110" width="425" height="40" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="540" y="134.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">double a = s.area();</text>
+<rect x="650" y="165" width="185" height="46" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="742.5" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Shape</text>
+<text x="742.5" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">«abstract»</text>
+<rect x="650" y="211" width="185" height="29" rx="7" fill="#FFFFFF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="660" y="229.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">area()</text>
+<rect x="540" y="278" width="126" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="603.0" y="297.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Circle</text>
+<text x="603.0" y="315.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">area()</text>
+<rect x="682" y="278" width="126" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="745.0" y="297.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Square</text>
+<text x="745.0" y="315.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">area()</text>
+<rect x="824" y="278" width="126" height="48" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="887.0" y="297.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Triangle</text>
+<text x="887.0" y="315.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">area()</text>
+<rect x="45" y="250" width="425" height="76" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="55" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Compiles, but fails at run time</text>
+<text x="55" y="292.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Such chains tend to appear in many places,</text>
+<text x="55" y="309.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">and each of them has to be found.</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

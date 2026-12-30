@@ -7,7 +7,7 @@
 <br/>
 
 ![Subjects](https://img.shields.io/badge/subjects-6-4F46E5?style=flat-square)
-![Lessons](https://img.shields.io/badge/lessons-180+-0EA5E9?style=flat-square)
+![Lessons](https://img.shields.io/badge/lessons-220+-0EA5E9?style=flat-square)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-F59E0B?style=flat-square)
 
 **[Roadmap](#roadmap)** &nbsp;·&nbsp;
@@ -65,7 +65,7 @@ Topic-by-topic checklists: **[DBMS](DBMS/DBMS%20Roadmap.md)** · **[Operating Sy
 
 | No | Subject | What you'll learn | Lessons | Status |
 |:-:|---|---|:-:|:-:|
-| 1 | **[Object-Oriented Programming](OOPs/README.md)** | Inheritance, polymorphism, virtual functions, abstract classes, C++ keywords, smart pointers, SOLID | 18 | 🔄 |
+| 1 | **[Object-Oriented Programming](OOPs/README.md)** | In Java: the four pillars, abstract classes and interfaces, inheritance, overriding, object relationships, SOLID, design patterns, low-level design | 36 | ✅ |
 | 2 | **[Data Structures and Algorithms](DSA/README.md)** | Array patterns, linked lists, searching, sorting, recursion, trees, graphs, dynamic programming | 43 | 🔄 |
 | 3 | **[Database Management Systems](DBMS/README.md)** | ER and relational models, keys, SQL, joins, indexes, normalization, ACID, concurrency control | 43 | 🔄 |
 | 4 | **[Operating Systems](Operating%20Systems/README.md)** | Processes, threads, scheduling, synchronization, deadlocks, paging, virtual memory, file systems, disk scheduling | 57 | ✅ |
@@ -80,7 +80,7 @@ Topic-by-topic checklists: **[DBMS](DBMS/DBMS%20Roadmap.md)** · **[Operating Sy
 
 | Subject | Questions you should be able to answer |
 |---|---|
-| **OOPs** | How does a virtual function call work? When do you choose composition over inheritance? |
+| **OOPs** | How does Java find the right method? Abstract class or interface? When do you choose composition over inheritance? |
 | **DSA** | Which pattern fits this problem, and what are its time and space complexity? |
 | **DBMS** | Why normalize to 3NF? What does an index cost you? Which problems does isolation prevent? |
 | **OS** | Process or thread? How do you prevent a deadlock? What happens on a page fault? |

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">How closely are two objects connected?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">From a short contact to an inseparable part.</text>
+<rect x="25" y="75" width="230" height="195" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Dependency</text>
+<rect x="265" y="75" width="230" height="195" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="275" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Association</text>
+<rect x="505" y="75" width="230" height="195" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="515" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Aggregation</text>
+<rect x="745" y="75" width="230" height="195" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="755" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Composition</text>
+<polyline points="109.0,137.0 171.0,137.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/><polyline points="160.0,143.0 171.0,137.0 160.0,131.0" fill="none" stroke="#545B64" stroke-width="1.8"/>
+<polyline points="349.0,137.0 411.0,137.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="651.0,137.0 611.0,137.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/><polygon points="589.0,137.0 600.0,131.0 611.0,137.0 600.0,143.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="891.0,137.0 851.0,137.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/><polygon points="829.0,137.0 840.0,131.0 851.0,137.0 840.0,143.0" fill="#545B64" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="60.0,300.0 940.0,300.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="35" y="115" width="74" height="44" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="72.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Invoice</text>
+<rect x="171" y="115" width="74" height="44" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="208.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Printer</text>
+<rect x="35" y="185" width="210" height="66" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="140.0" y="213.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">used in one method,</text>
+<text x="140.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">then forgotten</text>
+<rect x="275" y="115" width="74" height="44" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="312.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Doctor</text>
+<rect x="411" y="115" width="74" height="44" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="448.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Patient</text>
+<rect x="275" y="185" width="210" height="66" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="380.0" y="213.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">know each other,</text>
+<text x="380.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">both independent</text>
+<rect x="515" y="115" width="74" height="44" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="552.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Team</text>
+<rect x="651" y="115" width="74" height="44" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="688.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Player</text>
+<rect x="515" y="185" width="210" height="66" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="620.0" y="213.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">has a, but the parts</text>
+<text x="620.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">can live alone</text>
+<rect x="755" y="115" width="74" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="792.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">House</text>
+<rect x="891" y="115" width="74" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="928.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Room</text>
+<rect x="755" y="185" width="210" height="66" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="860.0" y="213.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">consists of; the parts</text>
+<text x="860.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">die with the whole</text>
+<text x="60" y="322" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="start">loose</text>
+<text x="880" y="322" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="end">close</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

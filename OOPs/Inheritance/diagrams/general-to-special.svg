@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">From general to special</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The higher the class, the more objects belong to it, and the less you know about each of them.</text>
+<polyline points="330.0,195.0 330.0,178.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="670.0,195.0 670.0,178.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="330.0,178.0 670.0,178.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="500.0,178.0 500.0,170.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/><polygon points="508.0,170.0 500.0,155.0 492.0,170.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="215.0,310.0 215.0,283.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="445.0,310.0 445.0,283.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="215.0,283.0 445.0,283.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="330.0,283.0 330.0,271.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/><polygon points="338.0,271.0 330.0,256.0 322.0,271.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="870.0,360.0 870.0,100.0" fill="none" stroke="#2563EB" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="925.0,100.0 925.0,360.0" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="395" y="80" width="210" height="46" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="500.0" y="98.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Vehicle</text>
+<text x="500.0" y="116.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">«abstract»</text>
+<rect x="395" y="126" width="210" height="29" rx="7" fill="#FFFFFF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="405" y="144.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ move()</text>
+<rect x="235" y="195" width="190" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="330.0" y="215.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Car</text>
+<rect x="235" y="227" width="190" height="29" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="245" y="245.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"># doors</text>
+<rect x="575" y="195" width="190" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="670.0" y="215.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Bike</text>
+<rect x="575" y="227" width="190" height="29" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="585" y="245.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"># hasBasket</text>
+<rect x="120" y="310" width="190" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="215.0" y="330.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">ElectricCar</text>
+<rect x="120" y="342" width="190" height="29" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="130" y="360.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ charge()</text>
+<rect x="350" y="310" width="190" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="445.0" y="330.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">SportsCar</text>
+<rect x="350" y="342" width="190" height="29" rx="7" fill="#FFFFFF" stroke="#22C55E" stroke-width="1.4"/>
+<text x="360" y="360.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ launch()</text>
+<text x="858" y="235" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="end">generalize</text>
+<text x="858" y="300" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#16A34A" text-anchor="end">specialize</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

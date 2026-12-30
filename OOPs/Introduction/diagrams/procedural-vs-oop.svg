@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Where is the data, and who may change it?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Left: every function reaches into the shared data. Right: only the account itself can change its balance.</text>
+<rect x="25" y="75" width="465" height="325" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Procedural: functions around shared data</text>
+<rect x="510" y="75" width="465" height="325" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Object-oriented: data inside the objects</text>
+<polyline points="117.0,157.0 225.0,200.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="397.0,157.0 292.0,200.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="117.0,300.0 225.0,254.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="397.0,300.0 292.0,254.0" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="715.0,300.0 650.0,220.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="775.0,300.0 840.0,220.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="178" y="200" width="160" height="54" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="258.0" y="222.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">balance[ ]</text>
+<text x="258.0" y="239.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">shared by everybody</text>
+<rect x="50" y="115" width="135" height="42" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="117.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">withdraw()</text>
+<rect x="330" y="115" width="135" height="42" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="397.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">deposit()</text>
+<rect x="50" y="300" width="135" height="42" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="117.5" y="325.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">printReport()</text>
+<rect x="330" y="300" width="135" height="42" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="397.5" y="325.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">anyone else</text>
+<rect x="535" y="110" width="200" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="635.0" y="130.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Asha's account</text>
+<rect x="535" y="142" width="200" height="29" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="545" y="160.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">- balance = 700</text>
+<rect x="535" y="171" width="200" height="46" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="545" y="189.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ withdraw()</text>
+<text x="545" y="206.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ getBalance()</text>
+<rect x="755" y="110" width="200" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="855.0" y="130.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Ben's account</text>
+<rect x="755" y="142" width="200" height="29" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="765" y="160.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">- balance = 500</text>
+<rect x="755" y="171" width="200" height="46" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="765" y="189.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ withdraw()</text>
+<text x="765" y="206.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ getBalance()</text>
+<rect x="672" y="300" width="145" height="42" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="744.5" y="325.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">rest of the program</text>
+<text x="258" y="380" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">One wrong line anywhere damages the data</text>
+<text x="742" y="380" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">The only way in is through methods, which check the rules</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

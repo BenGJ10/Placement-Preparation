@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="309" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">final in three places</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The same idea each time: this has been decided and doesn't change any more.</text>
+<rect x="30" y="80" width="300" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="180.0" y="105.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Variable</text>
+<rect x="30" y="128" width="300" height="58" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="40" y="152.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">final int max = 10;</text>
+<text x="40" y="170.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">max = 20;        ✕</text>
+<rect x="30" y="194" width="300" height="78" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="180.0" y="220.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">No second value</text>
+<text x="180.0" y="237.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">A final field must be set by the end</text>
+<text x="180.0" y="254.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">of the constructor.</text>
+<rect x="352" y="80" width="300" height="40" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="502.0" y="105.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Method</text>
+<rect x="352" y="128" width="300" height="58" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="362" y="152.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">final void enter() { … }</text>
+<text x="362" y="170.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">@Override enter() ✕</text>
+<rect x="352" y="194" width="300" height="78" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="502.0" y="220.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">No overriding</text>
+<text x="502.0" y="237.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">The child inherits it exactly</text>
+<text x="502.0" y="254.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">as it is.</text>
+<rect x="674" y="80" width="300" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="824.0" y="105.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Class</text>
+<rect x="674" y="128" width="300" height="58" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="684" y="152.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">final class Password { }</text>
+<text x="684" y="170.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">extends Password  ✕</text>
+<rect x="674" y="194" width="300" height="78" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="824.0" y="220.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">No children</text>
+<text x="824.0" y="237.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">For example String, Integer</text>
+<text x="824.0" y="254.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">and all records.</text>
+<text x="988" y="301" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

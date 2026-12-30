@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="289" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Six steps for a design interview</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A plan for 45 minutes. The first step is the one that most people skip.</text>
+<polyline points="171.0,145.0 184.0,145.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="331.0,145.0 344.0,145.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="491.0,145.0 504.0,145.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="651.0,145.0 664.0,145.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="811.0,145.0 824.0,145.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="25" y="90" width="145" height="110" rx="7" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.4"/>
+<text x="97.5" y="122.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1  Clarify</text>
+<text x="97.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<text x="97.5" y="158.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">ask questions,</text>
+<text x="97.5" y="176.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">set limits</text>
+<rect x="185" y="90" width="145" height="110" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="257.5" y="122.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">2  Classes</text>
+<text x="257.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<text x="257.5" y="158.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">nouns, and who</text>
+<text x="257.5" y="176.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">knows what</text>
+<rect x="345" y="90" width="145" height="110" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="417.5" y="122.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">3  Diagram</text>
+<text x="417.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<text x="417.5" y="158.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">relationships,</text>
+<text x="417.5" y="176.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">numbers</text>
+<rect x="505" y="90" width="145" height="110" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="577.5" y="122.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">4  Variation</text>
+<text x="577.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<text x="577.5" y="158.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">interfaces where</text>
+<text x="577.5" y="176.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">it may change</text>
+<rect x="665" y="90" width="145" height="110" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="737.5" y="122.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">5  Code</text>
+<text x="737.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<text x="737.5" y="158.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">the most important</text>
+<text x="737.5" y="176.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">classes</text>
+<rect x="825" y="90" width="145" height="110" rx="7" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.4"/>
+<text x="897.5" y="122.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">6  Story</text>
+<text x="897.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve"></text>
+<text x="897.5" y="158.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">play through</text>
+<text x="897.5" y="176.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">one case</text>
+<text x="97" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="middle">5 min</text>
+<text x="257" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="middle">5 min</text>
+<text x="417" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="middle">10 min</text>
+<text x="577" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="middle">5 min</text>
+<text x="737" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="middle">15 min</text>
+<text x="897" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#16A34A" text-anchor="middle">5 min</text>
+<text x="500" y="262" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Think aloud. The interviewer judges the way, not only the result.</text>
+<text x="988" y="281" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Which one do you get? Parent p = new Child();</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Only instance methods that can be overridden are chosen by the object. Everything else follows the declared type.</text>
+<rect x="30" y="80" width="200" height="36" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="130.0" y="102.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Member</text>
+<rect x="235" y="80" width="180" height="36" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="325.0" y="102.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Call</text>
+<rect x="420" y="80" width="215" height="36" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="527.5" y="102.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Who decides?</text>
+<rect x="640" y="80" width="330" height="36" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="805.0" y="102.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Output</text>
+<rect x="30" y="124" width="200" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="130.0" y="149.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">Instance method</text>
+<rect x="235" y="124" width="180" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="325.0" y="149.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">p.show()</text>
+<rect x="420" y="124" width="215" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="527.5" y="149.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">the object</text>
+<rect x="640" y="124" width="330" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="650" y="149.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Child show</text>
+<rect x="30" y="174" width="200" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="130.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Field</text>
+<rect x="235" y="174" width="180" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="325.0" y="199.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">p.name</text>
+<rect x="420" y="174" width="215" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="527.5" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">the reference</text>
+<rect x="640" y="174" width="330" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="650" y="199.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Parent field     (field hiding)</text>
+<rect x="30" y="224" width="200" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="130.0" y="249.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Static method</text>
+<rect x="235" y="224" width="180" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="325.0" y="249.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">p.info()</text>
+<rect x="420" y="224" width="215" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="527.5" y="249.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">the reference</text>
+<rect x="640" y="224" width="330" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="650" y="249.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Parent static    (method hiding)</text>
+<rect x="30" y="274" width="200" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="130.0" y="299.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Private method</text>
+<rect x="235" y="274" width="180" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="325.0" y="299.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">secret()</text>
+<rect x="420" y="274" width="215" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="527.5" y="299.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">the class that calls it</text>
+<rect x="640" y="274" width="330" height="42" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="650" y="299.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Parent private   (two separate methods)</text>
+<rect x="30" y="332" width="940" height="40" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="356.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">final methods can't be overridden at all, and constructors aren't inherited, so they can't be overridden either.</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Why is every element counted twice?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">set.addAll(List.of("a", "b", "c")) on a CountingSet</text>
+<rect x="25" y="75" width="950" height="100" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">CountingSet (child)</text>
+<rect x="25" y="215" width="950" height="100" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="233" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">HashSet (parent)</text>
+<polyline points="185.0,159.0 185.0,243.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="310.0,271.0 500.0,271.0 500.0,133.0 688.0,133.0" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="815.0,159.0 815.0,243.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="60" y="107" width="250" height="52" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="185.0" y="128.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">① addAll()</text>
+<text x="185.0" y="147.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">added += 3</text>
+<rect x="690" y="107" width="250" height="52" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="815.0" y="128.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">③ add()  × 3</text>
+<text x="815.0" y="147.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">added += 1</text>
+<rect x="60" y="245" width="250" height="52" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="185.0" y="266.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">② super.addAll()</text>
+<text x="185.0" y="284.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">calls add() for each element</text>
+<rect x="690" y="245" width="250" height="52" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="815.0" y="266.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">④ super.add()</text>
+<text x="815.0" y="284.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">stores the element</text>
+<text x="512" y="200" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="start">dynamic dispatch leads back to the child!</text>
+<text x="500" y="345" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">3 + 3 = 6. Whether addAll() uses add() is an inner detail of HashSet, and the child depends on it.</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
