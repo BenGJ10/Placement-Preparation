@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The 3 largest elements of a stream</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Min-heap with 3 places. The weakest of the best is on top.</text>
+<polyline points="112.5,160.5 91.0,195.8" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="137.5,160.5 159.0,195.8" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="222.0,118.0 153.0,136.0" fill="none" stroke="#DC2626" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="437.5,160.5 416.0,195.8" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="462.5,160.5 484.0,195.8" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="547.0,118.0 478.0,136.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="762.5,160.5 741.0,195.8" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="787.5,160.5 809.0,195.8" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<ellipse cx="125.0" cy="140.0" rx="24.0" ry="24.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="125.0" y="146.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">5</text>
+<ellipse cx="77.5" cy="218.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="77.5" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">8</text>
+<ellipse cx="172.5" cy="218.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="172.5" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">9</text>
+<ellipse cx="245.0" cy="110.0" rx="22.0" ry="22.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="245.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="450.0" cy="140.0" rx="24.0" ry="24.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="450.0" y="146.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">5</text>
+<ellipse cx="402.5" cy="218.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="402.5" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">8</text>
+<ellipse cx="497.5" cy="218.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="497.5" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">9</text>
+<ellipse cx="570.0" cy="110.0" rx="22.0" ry="22.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="570.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">7</text>
+<ellipse cx="775.0" cy="140.0" rx="24.0" ry="24.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="775.0" y="146.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">7</text>
+<ellipse cx="727.5" cy="218.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="727.5" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">8</text>
+<ellipse cx="822.5" cy="218.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="822.5" y="224.5" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">9</text>
+<text x="175" y="290" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle">3 &lt; 5: not good enough</text>
+<text x="500" y="290" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle">7 &gt; 5: the 5 has to go</text>
+<text x="825" y="290" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle">the new weakest is 7</text>
+<text x="30" y="325" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Whoever wants to get in has to beat the last one on the list.</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
