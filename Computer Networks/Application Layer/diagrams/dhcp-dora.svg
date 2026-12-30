@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">DHCP: how a new device gets its IP address (DORA)</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The client has no address yet, so it broadcasts. The server listens on UDP 67, the client on UDP 68.</text>
+<polyline points="210.0,120.0 210.0,380.0" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="640.0,120.0 640.0,380.0" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="213.0,160.0 637.0,160.0" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="637.0,220.0 213.0,220.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="213.0,280.0 637.0,280.0" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="637.0,340.0 213.0,340.0" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="140.0" y="80" width="140" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="210.0" y="104.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">New laptop</text>
+<rect x="570.0" y="80" width="140" height="40" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="640.0" y="104.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">DHCP server</text>
+<rect x="760" y="90" width="215" height="128" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="770" y="115.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">What the laptop receives</text>
+<text x="770" y="132.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">IP address</text>
+<text x="770" y="149.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">subnet mask</text>
+<text x="770" y="166.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">default gateway</text>
+<text x="770" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">DNS servers</text>
+<text x="770" y="200.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">lease time</text>
+<rect x="760" y="232" width="215" height="112" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="770" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Why broadcast the Request?</text>
+<text x="770" y="276.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Several servers may have made</text>
+<text x="770" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">an offer. The broadcast tells the</text>
+<text x="770" y="308.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">others that theirs was not taken,</text>
+<text x="770" y="324.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">so they can reuse the address.</text>
+<text x="425.0" y="152" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">D  Discover: "Is there a DHCP server?"   (broadcast)</text>
+<text x="425.0" y="212" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">O  Offer: "You can have 192.168.1.105"</text>
+<text x="425.0" y="272" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">R  Request: "I'll take 192.168.1.105"   (broadcast)</text>
+<text x="425.0" y="332" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">A  Acknowledge: "It's yours for 24 hours"</text>
+<text x="182" y="172" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#DC2626" text-anchor="end">no IP yet</text>
+<text x="182" y="352" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="end">192.168.1.105</text>
+<text x="425" y="400" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">The lease is renewed at 50% of its time (T1), and at 87.5% with any server that answers (T2).</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
