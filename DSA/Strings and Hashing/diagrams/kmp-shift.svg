@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">KMP: never go back in the text</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Text ABABABC, pattern ABABC. After a mismatch, the table says how much already fits.</text>
+<rect x="80" y="85" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="109.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="138" y="85" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="167.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="196" y="85" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="225.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="254" y="85" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="283.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="312" y="85" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="341.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="370" y="85" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="399.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="428" y="85" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="457.0" y="111.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="80" y="133" width="58" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="109.0" y="159.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="138" y="133" width="58" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="167.0" y="159.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="196" y="133" width="58" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="225.0" y="159.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="254" y="133" width="58" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="283.0" y="159.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="312" y="133" width="58" height="40" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="341.0" y="159.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="80" y="235" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="109.0" y="261.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="138" y="235" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="167.0" y="261.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="196" y="235" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="225.0" y="261.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="254" y="235" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="283.0" y="261.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="312" y="235" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="341.0" y="261.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="370" y="235" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="399.0" y="261.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="428" y="235" width="58" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="457.0" y="261.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="196" y="283" width="58" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="225.0" y="309.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="254" y="283" width="58" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="283.0" y="309.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="312" y="283" width="58" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="341.0" y="309.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="370" y="283" width="58" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="399.0" y="309.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="428" y="283" width="58" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="457.0" y="309.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">C</text>
+<text x="72" y="110.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">text</text>
+<text x="540" y="113" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">4 characters fit, then A ≠ C.</text>
+<text x="540" y="135" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">lps[3] = 2: the last two (AB) are</text>
+<text x="540" y="157" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">also the beginning of the pattern.</text>
+<text x="72" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="end">text</text>
+<text x="540" y="263" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Move the pattern by 4 − 2 = 2.</text>
+<text x="540" y="285" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">The first AB doesn't have to be</text>
+<text x="540" y="307" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">compared again. Found!</text>
+<text x="80" y="372" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#EA580C" text-anchor="start">Orange = the same two letters. They are the reason why nothing has to be compared twice.</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
