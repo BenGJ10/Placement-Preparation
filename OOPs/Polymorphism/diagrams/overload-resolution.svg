@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">f(5): which version is called?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The compiler goes through the phases and stops at the first one that has a match.</text>
+<polyline points="246.0,106.0 268.0,106.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="486.0,106.0 508.0,106.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="726.0,106.0 748.0,106.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="30" y="85" width="215" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="137.5" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">0  Exact match</text>
+<rect x="30" y="135" width="215" height="44" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="137.5" y="161.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">f(int)</text>
+<rect x="30" y="187" width="215" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="137.5" y="211.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">nothing to convert</text>
+<rect x="270" y="85" width="215" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="377.5" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1  Widening</text>
+<rect x="270" y="135" width="215" height="44" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="377.5" y="161.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">f(long), f(double)</text>
+<rect x="270" y="187" width="215" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="377.5" y="211.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">int → long → float → double</text>
+<rect x="510" y="85" width="215" height="42" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="617.5" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">2  Boxing</text>
+<rect x="510" y="135" width="215" height="44" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="617.5" y="161.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">f(Integer), f(Object)</text>
+<rect x="510" y="187" width="215" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="617.5" y="211.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">int → Integer → Object</text>
+<rect x="750" y="85" width="215" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="857.5" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">3  Varargs</text>
+<rect x="750" y="135" width="215" height="44" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="857.5" y="161.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">f(int...)</text>
+<rect x="750" y="187" width="215" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="857.5" y="211.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">the last resort</text>
+<rect x="30" y="248" width="935" height="50" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="497.5" y="277.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Several matches in the same phase? The most specific one wins: String before Object. If none is more specific, the call is ambiguous and doesn't compile.</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
