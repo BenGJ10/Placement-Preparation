@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Three kinds of linked lists</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">More pointers allow more, but they also have to be updated.</text>
+<polyline points="222.0,115.0 284.0,115.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="348.0,115.0 410.0,115.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="474.0,115.0 536.0,115.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="600.0,115.0 652.0,115.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="222.0,196.0 284.0,196.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="286.0,211.0 224.0,211.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="348.0,196.0 410.0,196.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="412.0,211.0 350.0,211.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="474.0,196.0 536.0,196.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="538.0,211.0 476.0,211.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="600.0,203.0 652.0,203.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="222.0,291.0 284.0,291.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="348.0,291.0 410.0,291.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="474.0,291.0 536.0,291.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="569.0,311.0 569.0,337.0 191.0,337.0 191.0,313.0" fill="none" stroke="#475569" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="160" y="95" width="62" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="191.0" y="121.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="286" y="95" width="62" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="317.0" y="121.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="412" y="95" width="62" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="443.0" y="121.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="538" y="95" width="62" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="569.0" y="121.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="160" y="183" width="62" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="191.0" y="209.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="286" y="183" width="62" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="317.0" y="209.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="412" y="183" width="62" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="443.0" y="209.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="538" y="183" width="62" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="569.0" y="209.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="160" y="271" width="62" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="191.0" y="297.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="286" y="271" width="62" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="317.0" y="297.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="412" y="271" width="62" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="443.0" y="297.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="538" y="271" width="62" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="569.0" y="297.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">D</text>
+<text x="40" y="120" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">singly</text>
+<text x="656" y="120.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#545B64" text-anchor="start">null</text>
+<text x="735" y="120" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">only forwards</text>
+<text x="40" y="208" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">doubly</text>
+<text x="656" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#545B64" text-anchor="start">null</text>
+<text x="735" y="208" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">delete a known node in O(1)</text>
+<text x="40" y="296" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="start">circular</text>
+<text x="735" y="296" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">after the last comes the first</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
