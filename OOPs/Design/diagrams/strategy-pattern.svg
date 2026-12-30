@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Strategy: the behaviour is a part that can be exchanged</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">nav.use(scenic) changes the behaviour while the program is running.</text>
+<polyline points="430.0,155.0 322.0,155.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/><polygon points="300.0,155.0 311.0,149.0 322.0,155.0 311.0,161.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="427.0,255.0 427.0,225.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="642.0,255.0 642.0,225.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="857.0,255.0 857.0,225.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="427.0,225.0 857.0,225.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="540.0,225.0 540.0,205.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/><polygon points="548.0,205.0 540.0,190.0 532.0,205.0" fill="#FFFFFF" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="60" y="120" width="240" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="180.0" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Navigator</text>
+<rect x="60" y="152" width="240" height="29" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="70" y="170.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">- route : Route</text>
+<rect x="60" y="181" width="240" height="46" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="70" y="199.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ use(route)</text>
+<text x="70" y="216.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ go(a, b)</text>
+<rect x="430" y="115" width="220" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="540.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Route</text>
+<text x="540.0" y="151.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">«interface»</text>
+<rect x="430" y="161" width="220" height="29" rx="7" fill="#FFFFFF" stroke="#F97316" stroke-width="1.4"/>
+<text x="440" y="179.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ plan(a, b)</text>
+<rect x="330" y="255" width="195" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="427.5" y="275.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">FastestRoute</text>
+<rect x="545" y="255" width="195" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="642.5" y="275.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">ScenicRoute</text>
+<rect x="760" y="255" width="195" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="857.5" y="275.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">CheapestRoute</text>
+<rect x="710" y="110" width="260" height="82" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="720" y="138.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Without the pattern</text>
+<text x="720" y="155.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">if (mode.equals("FAST")) …</text>
+<text x="720" y="172.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">else if (mode.equals("SCENIC")) …</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

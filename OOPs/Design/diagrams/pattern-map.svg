@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="349" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The most important design patterns</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Large: the ones you should be able to explain. Small: worth knowing by name.</text>
+<rect x="30" y="80" width="300" height="50" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="180.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Creational</text>
+<text x="180.0" y="119.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">How are objects created?</text>
+<rect x="30" y="138" width="300" height="100" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="180.0" y="172.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Singleton</text>
+<text x="180.0" y="193.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Factory</text>
+<text x="180.0" y="214.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Builder</text>
+<rect x="30" y="246" width="300" height="54" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="180.0" y="277.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Abstract Factory, Prototype</text>
+<rect x="350" y="80" width="300" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="500.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Structural</text>
+<text x="500.0" y="119.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">How are objects combined?</text>
+<rect x="350" y="138" width="300" height="100" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="193.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Decorator</text>
+<rect x="350" y="246" width="300" height="54" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="277.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Adapter, Facade, Proxy, Composite</text>
+<rect x="670" y="80" width="300" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="820.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Behavioural</text>
+<text x="820.0" y="119.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">How do objects work together?</text>
+<rect x="670" y="138" width="300" height="100" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="820.0" y="172.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Strategy</text>
+<text x="820.0" y="193.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Observer</text>
+<text x="820.0" y="214.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">Template Method</text>
+<rect x="670" y="246" width="300" height="54" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="820.0" y="277.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">State, Command, Iterator, Visitor</text>
+<text x="988" y="341" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
