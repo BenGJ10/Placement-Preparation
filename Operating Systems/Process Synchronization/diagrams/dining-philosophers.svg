@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="459" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The dining philosophers</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Five philosophers, five forks. Each needs the fork on the left and the one on the right.</text>
+<circle cx="235" cy="265" r="88" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<polyline points="235.0,120.0 176.2,184.1" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="235.0,120.0 293.8,184.1" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="372.9,220.2 293.8,184.1" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="372.9,220.2 330.1,295.9" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="320.2,382.3 330.1,295.9" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="320.2,382.3 235.0,365.0" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="149.8,382.3 235.0,365.0" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="149.8,382.3 139.9,295.9" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="97.1,220.2 139.9,295.9" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="97.1,220.2 176.2,184.1" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="276.7785252292473" y="173.09830056250524" width="34" height="22" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="293.7785252292473" y="188.1" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">F1</text>
+<rect x="313.10565162951536" y="284.90169943749476" width="34" height="22" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="330.10565162951536" y="299.9" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">F2</text>
+<rect x="218.0" y="354.0" width="34" height="22" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="235.0" y="369.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">F3</text>
+<rect x="122.89434837048464" y="284.90169943749476" width="34" height="22" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="139.89434837048464" y="299.9" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">F4</text>
+<rect x="159.22147477075268" y="173.09830056250527" width="34" height="22" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="176.22147477075268" y="188.1" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">F0</text>
+<rect x="470" y="80" width="500" height="84" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="480" y="109.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">The deadlock</text>
+<text x="480" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Everyone picks up one fork at the same moment. Now each waits for</text>
+<text x="480" y="143.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">the neighbour's fork, in a circle. Nobody eats, nobody lets go.</text>
+<rect x="470" y="178" width="500" height="245" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="480" y="211.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Four ways out</text>
+<text x="480" y="228.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="480" y="245.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">① Order the forks: always take the lower number first. P0 and P4</text>
+<text x="480" y="262.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">     then both want F0 first, so one waits with empty hands.</text>
+<text x="480" y="279.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="480" y="296.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">② Let at most four sit down at the same time. One of them</text>
+<text x="480" y="313.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">     always gets two forks.</text>
+<text x="480" y="330.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="480" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">③ Take both forks or none, inside one critical section.</text>
+<text x="480" y="364.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="480" y="381.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">④ Odd philosophers start with the left fork, even ones</text>
+<text x="480" y="398.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">     with the right fork.</text>
+<svg x="214.0" y="99.0" width="42" height="42" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></g></svg>
+<text x="235.0" y="157.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle"></text>
+<svg x="351.90319486279725" y="199.19253581563262" width="42" height="42" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></g></svg>
+<text x="372.90319486279725" y="257.1925358156326" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle"></text>
+<svg x="299.2288615824086" y="361.3074641843674" width="42" height="42" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></g></svg>
+<text x="320.2288615824086" y="419.3074641843674" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle"></text>
+<svg x="128.77113841759143" y="361.3074641843674" width="42" height="42" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></g></svg>
+<text x="149.77113841759143" y="419.3074641843674" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle"></text>
+<svg x="76.09680513720272" y="199.19253581563265" width="42" height="42" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></g></svg>
+<text x="97.09680513720272" y="257.19253581563265" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle"></text>
+<text x="235.0" y="93.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">P0</text>
+<text x="372.90319486279725" y="193.19253581563262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">P1</text>
+<text x="320.2288615824086" y="419.3074641843674" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">P2</text>
+<text x="149.77113841759143" y="419.3074641843674" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">P3</text>
+<text x="97.09680513720272" y="193.19253581563265" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">P4</text>
+<text x="235" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#16A34A" text-anchor="middle">━ holds</text>
+<text x="235" y="280" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="middle">╌ waits for</text>
+<text x="988" y="451" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
