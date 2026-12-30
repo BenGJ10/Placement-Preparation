@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Distance vector: A learns the network from its neighbours</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A only talks to B and D. It adds the cost of the link to what each neighbour tells it.</text>
+<polyline points="724.0,215.0 745.0,215.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="500" y="85" width="220" height="34" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="610.0" y="106.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">A at the start</text>
+<rect x="500" y="119" width="220" height="28" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="510" y="137.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">to       cost     next hop</text>
+<rect x="500" y="147" width="220" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="510" y="168.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">B        4        B</text>
+<rect x="500" y="181" width="220" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="510" y="202.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">D        2        D</text>
+<rect x="500" y="215" width="220" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="510" y="236.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">C        ∞        –</text>
+<rect x="500" y="249" width="220" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="510" y="270.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">E        ∞        –</text>
+<rect x="750" y="85" width="220" height="34" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="860.0" y="106.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">A after one exchange</text>
+<rect x="750" y="119" width="220" height="28" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="760" y="137.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">to       cost     next hop</text>
+<rect x="750" y="147" width="220" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="760" y="168.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">B        4        B</text>
+<rect x="750" y="181" width="220" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="760" y="202.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">D        2        D</text>
+<rect x="750" y="215" width="220" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="760" y="236.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">C        7        B</text>
+<rect x="750" y="249" width="220" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="760" y="270.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">E        7        D</text>
+<rect x="500" y="305" width="470" height="78" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="510" y="331.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Bellman–Ford at work</text>
+<text x="510" y="348.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">to C via B:  4 (A–B) + 3 (B's cost) = 7</text>
+<text x="510" y="365.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">to E via D:  2 (A–D) + 5 (D's cost) = 7</text>
+<polyline points="114.0,134.0 224.0,134.0" fill="none" stroke="#EA580C" stroke-width="2"/>
+<rect x="160.8" y="124.0" width="16.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="169.0" y="139.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">4</text>
+<polyline points="284.0,134.0 394.0,134.0" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="330.8" y="124.0" width="16.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="339.0" y="139.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">3</text>
+<polyline points="84.0,183.0 84.0,284.0" fill="none" stroke="#EA580C" stroke-width="2"/>
+<rect x="75.8" y="223.5" width="16.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="84.0" y="238.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">2</text>
+<polyline points="424.0,183.0 424.0,284.0" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="415.8" y="223.5" width="16.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="424.0" y="238.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">1</text>
+<polyline points="114.0,314.0 394.0,314.0" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="245.8" y="304.0" width="16.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="254.0" y="319.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">5</text>
+<svg x="60" y="110" width="48" height="48" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="84.0" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">A</text>
+<svg x="230" y="110" width="48" height="48" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="254.0" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">B</text>
+<svg x="400" y="110" width="48" height="48" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="424.0" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">C</text>
+<svg x="60" y="290" width="48" height="48" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="84.0" y="354" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">D</text>
+<svg x="400" y="290" width="48" height="48" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#7C3AED"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 13m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M17 17l0 .01" />
+  <path d="M13 17l0 .01" />
+  <path d="M15 13l0 -2" />
+  <path d="M11.75 8.75a4 4 0 0 1 6.5 0" />
+  <path d="M8.5 6.5a8 8 0 0 1 13 0" /></g></svg>
+<text x="424.0" y="354" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">E</text>
+<text x="500" y="416" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">The other way round costs 8 for both, so nothing changes in the next exchange: A has converged.</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
