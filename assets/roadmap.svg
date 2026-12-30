@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 486" width="1200" height="486" role="img" aria-labelledby="t d"><title id="t">Placement preparation learning path</title><desc id="d">Six subjects in a suggested order: OOPs, DSA, DBMS, Operating Systems, Computer Networks, System Design.</desc>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 7;animation:dash 1.2s linear infinite}
+.flow-slow{stroke-dasharray:3 9;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-13}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.8);opacity:0}}
+.fade{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-40px,18px)}}
+.drift2{animation:drift2 16s ease-in-out infinite alternate}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(36px,-14px)}}
+.sweep{animation:sweep 5.5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-160px)}60%,100%{transform:translateX(760px)}}
+.hl{animation:hl 18.0s linear infinite}@keyframes hl{0%{stroke-opacity:0}2%{stroke-opacity:1}9%{stroke-opacity:1}14%,100%{stroke-opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#0F172A" flood-opacity=".08"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#E2E8F0"/></pattern>
+<radialGradient id="blobA"><stop offset="0" stop-color="#DBEAFE" stop-opacity=".95"/><stop offset="1" stop-color="#DBEAFE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobB"><stop offset="0" stop-color="#EDE9FE" stop-opacity=".9"/><stop offset="1" stop-color="#EDE9FE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobC"><stop offset="0" stop-color="#DCFCE7" stop-opacity=".85"/><stop offset="1" stop-color="#DCFCE7" stop-opacity="0"/></radialGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+
+</defs>
+<rect x=".75" y=".75" width="1198.5" height="484.5" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/><rect x=".75" y=".75" width="1198.5" height="484.5" rx="18" fill="url(#dots)" opacity=".55"/>
+<g class="drift"><circle cx="1050" cy="120" r="260" fill="url(#blobA)"/></g>
+<g class="drift2"><circle cx="160" cy="420" r="220" fill="url(#blobB)"/></g>
+<g class="fade"><text x="77.0" y="58.0" font-size="26" font-weight="800" fill="#0F172A" text-anchor="start" letter-spacing="-.5">The learning path</text><text x="77.0" y="84.0" font-size="13.5" font-weight="500" fill="#64748B" text-anchor="start">Six subjects in a suggested order. Once you start DSA, keep solving a little every day alongside the theory.</text></g>
+<path id="route" d="M20 186 H968.0 C1230.0 186 1230.0 366 968.0 366 H26" fill="none" stroke="#E2E8F0" stroke-width="10" stroke-linecap="round"/>
+<path class="flow" d="M20 186 H968.0 C1230.0 186 1230.0 366 968.0 366 H26" fill="none" stroke="#A5B4FC" stroke-width="2.4" stroke-linecap="round"/>
+<circle r="13" fill="#6366F1" filter="url(#glow)" opacity="0"><set attributeName="opacity" to=".3" begin="0s"/><animateMotion dur="18.0s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+<circle r="6.5" fill="#4F46E5" stroke="#FFFFFF" stroke-width="2.5" opacity="0"><set attributeName="opacity" to="1" begin="0s"/><animateMotion dur="18.0s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+<g class="fade" style="animation-delay:0.00s">
+<g filter="url(#sh)"><rect x="77.0" y="118.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:0.80s" x="77.0" y="118.0" width="310" height="136" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0" stroke-width="3"/>
+<rect x="95.0" y="136.0" width="42" height="42" rx="11" fill="#7C3AED"/>
+<g transform="translate(104.0 145.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12l3 3l3 -3l-3 -3z" />
+  <path d="M15 12l3 3l3 -3l-3 -3z" />
+  <path d="M9 6l3 3l3 -3l-3 -3z" />
+  <path d="M9 18l3 3l3 -3l-3 -3z" /></g>
+<text x="151.0" y="151.0" font-size="10.5" font-weight="750" fill="#7C3AED" text-anchor="start" letter-spacing="1.2">SUBJECT 1</text>
+<text x="151.0" y="172.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">OOPs</text>
+<text x="95.0" y="200.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Classes, inheritance, polymorphism</text>
+<text x="95.0" y="218.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Virtual functions · Keywords</text>
+<text x="95.0" y="236.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Smart pointers · SOLID</text>
+</g>
+<g class="fade" style="animation-delay:0.08s">
+<g filter="url(#sh)"><rect x="445.0" y="118.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:3.64s" x="445.0" y="118.0" width="310" height="136" rx="16" fill="none" stroke="#4F46E5" stroke-opacity="0" stroke-width="3"/>
+<rect x="463.0" y="136.0" width="42" height="42" rx="11" fill="#4F46E5"/>
+<g transform="translate(472.0 145.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M14 6a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M7 14a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M21 14a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M14 18a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M12 8v8" />
+  <path d="M6.316 12.496l4.368 -4.992" />
+  <path d="M17.684 12.496l-4.366 -4.99" /></g>
+<text x="519.0" y="151.0" font-size="10.5" font-weight="750" fill="#4F46E5" text-anchor="start" letter-spacing="1.2">SUBJECT 2</text>
+<text x="519.0" y="172.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">DSA</text>
+<text x="463.0" y="200.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Arrays, linked lists, trees, graphs</text>
+<text x="463.0" y="218.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Sorting · Searching · Recursion</text>
+<text x="463.0" y="236.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Dynamic programming patterns</text>
+</g>
+<g class="fade" style="animation-delay:0.16s">
+<g filter="url(#sh)"><rect x="813.0" y="118.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:6.43s" x="813.0" y="118.0" width="310" height="136" rx="16" fill="none" stroke="#C026D3" stroke-opacity="0" stroke-width="3"/>
+<rect x="831.0" y="136.0" width="42" height="42" rx="11" fill="#C026D3"/>
+<g transform="translate(840.0 145.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g>
+<text x="887.0" y="151.0" font-size="10.5" font-weight="750" fill="#C026D3" text-anchor="start" letter-spacing="1.2">SUBJECT 3</text>
+<text x="887.0" y="172.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">DBMS</text>
+<text x="831.0" y="200.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">ER model, keys, normalization</text>
+<text x="831.0" y="218.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">SQL · Joins · Indexes</text>
+<text x="831.0" y="236.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Transactions · Locking</text>
+</g>
+<g class="fade" style="animation-delay:0.24s">
+<g filter="url(#sh)"><rect x="813.0" y="298.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:10.01s" x="813.0" y="298.0" width="310" height="136" rx="16" fill="none" stroke="#EA580C" stroke-opacity="0" stroke-width="3"/>
+<rect x="831.0" y="316.0" width="42" height="42" rx="11" fill="#EA580C"/>
+<g transform="translate(840.0 325.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 5m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" />
+  <path d="M9 9h6v6h-6z" />
+  <path d="M3 10h2" />
+  <path d="M3 14h2" />
+  <path d="M10 3v2" />
+  <path d="M14 3v2" />
+  <path d="M21 10h-2" />
+  <path d="M21 14h-2" />
+  <path d="M14 21v-2" />
+  <path d="M10 21v-2" /></g>
+<text x="887.0" y="331.0" font-size="10.5" font-weight="750" fill="#EA580C" text-anchor="start" letter-spacing="1.2">SUBJECT 4</text>
+<text x="887.0" y="352.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">Operating Systems</text>
+<text x="831.0" y="380.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Processes, scheduling, memory</text>
+<text x="831.0" y="398.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Synchronization · Deadlocks</text>
+<text x="831.0" y="416.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Paging · Virtual memory</text>
+</g>
+<g class="fade" style="animation-delay:0.32s">
+<g filter="url(#sh)"><rect x="445.0" y="298.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:12.80s" x="445.0" y="298.0" width="310" height="136" rx="16" fill="none" stroke="#0284C7" stroke-opacity="0" stroke-width="3"/>
+<rect x="463.0" y="316.0" width="42" height="42" rx="11" fill="#0284C7"/>
+<g transform="translate(472.0 325.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" /></g>
+<text x="519.0" y="331.0" font-size="10.5" font-weight="750" fill="#0284C7" text-anchor="start" letter-spacing="1.2">SUBJECT 5</text>
+<text x="519.0" y="352.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">Computer Networks</text>
+<text x="463.0" y="380.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">OSI and TCP/IP, IP addressing</text>
+<text x="463.0" y="398.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Subnetting · Routing · NAT</text>
+<text x="463.0" y="416.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">DNS · HTTP · DHCP</text>
+</g>
+<g class="fade" style="animation-delay:0.40s">
+<g filter="url(#sh)"><rect x="77.0" y="298.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:15.64s" x="77.0" y="298.0" width="310" height="136" rx="16" fill="none" stroke="#16A34A" stroke-opacity="0" stroke-width="3"/>
+<rect x="95.0" y="316.0" width="42" height="42" rx="11" fill="#16A34A"/>
+<g transform="translate(104.0 325.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 15m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z" />
+  <path d="M15 15m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z" />
+  <path d="M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z" />
+  <path d="M6 15v-1a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v1" />
+  <path d="M12 9l0 3" /></g>
+<text x="151.0" y="331.0" font-size="10.5" font-weight="750" fill="#16A34A" text-anchor="start" letter-spacing="1.2">SUBJECT 6</text>
+<text x="151.0" y="352.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">System Design</text>
+<text x="95.0" y="380.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Scalability, caching, databases</text>
+<text x="95.0" y="398.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Architecture patterns</text>
+<text x="95.0" y="416.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Case studies (separate repo)</text>
+</g>
+<text x="1178" y="474" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8" text-anchor="end" letter-spacing="0.6">bengj</text>
+</svg>

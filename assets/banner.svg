@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t d"><title id="t">Placement Preparation</title><desc id="d">Computer science fundamentals for campus placements and technical interviews: networks, operating systems, databases, object-oriented programming, and data structures and algorithms.</desc>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 7;animation:dash 1.2s linear infinite}
+.flow-slow{stroke-dasharray:3 9;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-13}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.8);opacity:0}}
+.fade{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-40px,18px)}}
+.drift2{animation:drift2 16s ease-in-out infinite alternate}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(36px,-14px)}}
+.sweep{animation:sweep 5.5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-160px)}60%,100%{transform:translateX(760px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#0F172A" flood-opacity=".08"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#E2E8F0"/></pattern>
+<radialGradient id="blobA"><stop offset="0" stop-color="#DBEAFE" stop-opacity=".95"/><stop offset="1" stop-color="#DBEAFE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobB"><stop offset="0" stop-color="#EDE9FE" stop-opacity=".9"/><stop offset="1" stop-color="#EDE9FE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobC"><stop offset="0" stop-color="#DCFCE7" stop-opacity=".85"/><stop offset="1" stop-color="#DCFCE7" stop-opacity="0"/></radialGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+<clipPath id="wm"><rect x="56" y="96" width="660" height="70"/></clipPath>
+</defs>
+<rect x=".75" y=".75" width="1198.5" height="338.5" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/><rect x=".75" y=".75" width="1198.5" height="338.5" rx="18" fill="url(#dots)" opacity=".55"/>
+<g class="drift"><circle cx="1000" cy="80" r="240" fill="url(#blobA)"/></g>
+<g class="drift2"><circle cx="760" cy="310" r="170" fill="url(#blobB)"/></g>
+<g class="drift"><circle cx="1150" cy="320" r="130" fill="url(#blobC)"/></g>
+<g class="fade">
+<rect x="56" y="106" width="60" height="60" rx="15" fill="url(#brand)"/>
+<g transform="translate(68.0 118.0) scale(1.5000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M22 9l-10 -4l-10 4l10 4l10 -4v6" />
+  <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4" /></g>
+<text x="132" y="151" font-size="44" font-weight="800" fill="#0F172A" letter-spacing="-1">Placement <tspan fill="#4F46E5">Preparation</tspan></text>
+<g clip-path="url(#wm)"><rect class="sweep" x="0" y="96" width="110" height="70" fill="url(#shine)"/></g>
+<text x="58.0" y="200.0" font-size="21" font-weight="600" fill="#334155" text-anchor="start">CS fundamentals, from first concept to final round</text>
+<text x="58.0" y="228.0" font-size="13.5" font-weight="500" fill="#64748B" text-anchor="start">Notes, diagrams and interview questions for campus placements and technical interviews.</text>
+<rect x="58.0" y="252.0" width="88.8" height="28" rx="14" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.2"/><circle cx="71.0" cy="266.0" r="3.5" fill="#0284C7"/><text x="80.0" y="270.5" font-size="12" font-weight="650" fill="#0284C7" text-anchor="start">Networks</text>
+<rect x="154.8" y="252.0" width="150.3" height="28" rx="14" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1.2"/><circle cx="167.8" cy="266.0" r="3.5" fill="#EA580C"/><text x="176.8" y="270.5" font-size="12" font-weight="650" fill="#EA580C" text-anchor="start">Operating Systems</text>
+<rect x="313.1" y="252.0" width="68.6" height="28" rx="14" fill="#FDF4FF" stroke="#F5D0FE" stroke-width="1.2"/><circle cx="326.1" cy="266.0" r="3.5" fill="#C026D3"/><text x="335.1" y="270.5" font-size="12" font-weight="650" fill="#C026D3" text-anchor="start">DBMS</text>
+<rect x="389.7" y="252.0" width="66.5" height="28" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2"/><circle cx="402.7" cy="266.0" r="3.5" fill="#7C3AED"/><text x="411.7" y="270.5" font-size="12" font-weight="650" fill="#7C3AED" text-anchor="start">OOPs</text>
+<rect x="464.2" y="252.0" width="59.9" height="28" rx="14" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2"/><circle cx="477.2" cy="266.0" r="3.5" fill="#4F46E5"/><text x="486.2" y="270.5" font-size="12" font-weight="650" fill="#4F46E5" text-anchor="start">DSA</text>
+<rect x="532.1" y="252.0" width="123.9" height="28" rx="14" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.2"/><circle cx="545.1" cy="266.0" r="3.5" fill="#16A34A"/><text x="554.1" y="270.5" font-size="12" font-weight="650" fill="#16A34A" text-anchor="start">System Design</text>
+</g>
+<g class="fade" style="animation-delay:.25s">
+<path d="M752 170 L850 108" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M752 170 L850 108" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M752 170 L850 232" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M752 170 L850 232" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M850 108 L958 78" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M850 108 L958 78" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M850 108 L958 170" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M850 108 L958 170" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M850 232 L958 170" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M850 232 L958 170" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M850 232 L958 262" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M850 232 L958 262" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M958 78 L1062 170" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M958 78 L1062 170" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M958 170 L1062 170" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M958 170 L1062 170" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M958 262 L1062 170" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M958 262 L1062 170" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M1062 170 L1150 170" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M1062 170 L1150 170" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<rect class="pulse" x="1128" y="148" width="44" height="44" rx="11" fill="none" stroke="#16A34A" stroke-width="2"/>
+<circle r="4.5" fill="#C026D3" opacity="0"><animateMotion dur="3.6s" begin="0.0s" repeatCount="indefinite" path="M752 170 L850 108 L958 78 L1062 170 L1150 170"/><animate attributeName="opacity" dur="3.6s" begin="0.0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
+<circle r="4.5" fill="#EA580C" opacity="0"><animateMotion dur="3.6s" begin="0.9s" repeatCount="indefinite" path="M752 170 L850 232 L958 170 L1062 170 L1150 170"/><animate attributeName="opacity" dur="3.6s" begin="0.9s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
+<circle r="4.5" fill="#0284C7" opacity="0"><animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" path="M752 170 L850 232 L958 262 L1062 170 L1150 170"/><animate attributeName="opacity" dur="3.6s" begin="1.8s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
+<circle r="4.5" fill="#7C3AED" opacity="0"><animateMotion dur="3.6s" begin="2.7s" repeatCount="indefinite" path="M752 170 L850 108 L958 170 L1062 170 L1150 170"/><animate attributeName="opacity" dur="3.6s" begin="2.7s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
+<g filter="url(#sh)"><rect x="730" y="148" width="44" height="44" rx="11" fill="#475569"/></g>
+<g transform="translate(740.0 158.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></g>
+<text x="752.0" y="207.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">You</text>
+<g filter="url(#sh)"><rect x="828" y="86" width="44" height="44" rx="11" fill="#7C3AED"/></g>
+<g transform="translate(838.0 96.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12l3 3l3 -3l-3 -3z" />
+  <path d="M15 12l3 3l3 -3l-3 -3z" />
+  <path d="M9 6l3 3l3 -3l-3 -3z" />
+  <path d="M9 18l3 3l3 -3l-3 -3z" /></g>
+<text x="850.0" y="145.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">OOPs</text>
+<g filter="url(#sh)"><rect x="828" y="210" width="44" height="44" rx="11" fill="#4F46E5"/></g>
+<g transform="translate(838.0 220.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M14 6a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M7 14a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M21 14a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M14 18a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M12 8v8" />
+  <path d="M6.316 12.496l4.368 -4.992" />
+  <path d="M17.684 12.496l-4.366 -4.99" /></g>
+<text x="850.0" y="269.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">DSA</text>
+<g filter="url(#sh)"><rect x="936" y="56" width="44" height="44" rx="11" fill="#C026D3"/></g>
+<g transform="translate(946.0 66.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g>
+<text x="958.0" y="115.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">DBMS</text>
+<g filter="url(#sh)"><rect x="936" y="148" width="44" height="44" rx="11" fill="#EA580C"/></g>
+<g transform="translate(946.0 158.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 5m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" />
+  <path d="M9 9h6v6h-6z" />
+  <path d="M3 10h2" />
+  <path d="M3 14h2" />
+  <path d="M10 3v2" />
+  <path d="M14 3v2" />
+  <path d="M21 10h-2" />
+  <path d="M21 14h-2" />
+  <path d="M14 21v-2" />
+  <path d="M10 21v-2" /></g>
+<text x="958.0" y="207.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">OS</text>
+<g filter="url(#sh)"><rect x="936" y="240" width="44" height="44" rx="11" fill="#0284C7"/></g>
+<g transform="translate(946.0 250.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" /></g>
+<text x="958.0" y="299.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Networks</text>
+<g filter="url(#sh)"><rect x="1040" y="148" width="44" height="44" rx="11" fill="#DB2777"/></g>
+<g transform="translate(1050.0 158.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M21 14l-3 -3h-7a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1h9a1 1 0 0 1 1 1v10" />
+  <path d="M14 15v2a1 1 0 0 1 -1 1h-7l-3 3v-10a1 1 0 0 1 1 -1h2" /></g>
+<text x="1062.0" y="207.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Interview</text>
+<g filter="url(#sh)"><rect x="1128" y="148" width="44" height="44" rx="11" fill="#16A34A"/></g>
+<g transform="translate(1138.0 158.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 21l8 0" />
+  <path d="M12 17l0 4" />
+  <path d="M7 4l10 0" />
+  <path d="M17 4v8a5 5 0 0 1 -10 0v-8" />
+  <path d="M5 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M19 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /></g>
+<text x="1150.0" y="207.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Offer</text>
+</g>
+<text x="1178" y="328" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8" text-anchor="end" letter-spacing="0.6">bengj</text>
+</svg>

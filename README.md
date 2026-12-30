@@ -1,187 +1,138 @@
-# Complete Placement Preparation Repository
+# Placement Preparation
 
-> A structured repository for mastering core **Computer Science** subjects for placements, technical interviews, internships, and fundamentals revision.
+<div align="center">
 
-This repository contains my personally curated notes, interview preparation material, solved problems, and revision resources for the most important **Computer Science** subjects asked in **technical interviews**.
+<img src="assets/banner.svg" alt="Placement Preparation: CS fundamentals, from first concept to final round" width="100%">
 
-The goal of this repository is simple:
+<br/>
 
-* Build strong CS fundamentals
-* Create revision-friendly notes
-* Maintain interview-focused explanations
-* Keep everything organized in one place
-* Continuously improve through consistent learning
+![Subjects](https://img.shields.io/badge/subjects-6-4F46E5?style=flat-square)
+![Lessons](https://img.shields.io/badge/lessons-180+-0EA5E9?style=flat-square)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-F59E0B?style=flat-square)
 
-**⭐️ this repository**  if you find it useful for your preparation journey! 
+**[Roadmap](#roadmap)** &nbsp;·&nbsp;
+**[Subjects](#subjects)** &nbsp;·&nbsp;
+**[Study plans](#study-plans)** &nbsp;·&nbsp;
+**[SQL problems](DBMS/SQL/README.md)** &nbsp;·&nbsp;
+**[LeetCode 250](https://github.com/BenGJ10/LeetCode-250-Explanations)** &nbsp;·&nbsp;
+**[System Design](https://github.com/BenGJ10/System-Design-Principles)**
 
----
-
-## What You'll Find Here
-
-* Concise yet in-depth theory notes
-* Frequently asked interview questions
-* Revision-friendly explanations
-* Concept comparisons and cheat sheets
-* Dry runs for important problems
-* Company-oriented preparation topics
-* Curated learning resources and roadmaps
-* Continuously updated content
-
-Every folder is organized subject-wise with dedicated `README.md` files for easy navigation.
+</div>
 
 ---
 
-## Core Subjects
+A structured set of notes on the core **Computer Science** subjects asked in campus placements, internships and technical interviews. Each lesson explains one topic in simple language, with examples, comparison tables and the points interviewers ask about.
 
-### [Data Structures and Algorithms (DSA)](DSA/)
+If it helps your preparation, consider giving it a ⭐ so others can find it too.
 
-A dedicated repository for:
+<table>
+<tr>
+<td width="33%" valign="top">
 
-* LeetCode solutions
-* Pattern-based problem solving
-* Optimized approaches
-* Dry runs and explanations
-* Interview-focused DSA preparation
+### 🧭 Starting from zero?
+Follow the **[roadmap](#roadmap)** in order. Begin with **[OOPs](OOPs/README.md)**, then start **[DSA](DSA/README.md)** and practise a little every day.
 
----
+</td>
+<td width="33%" valign="top">
 
-### [Computer Networks (CN)](Computer%20Networks/)
+### ⏱️ Interview in 2 weeks?
+Use the **[2-week plan](#two-week-revision)**. It covers the topics that come up most, one subject at a time.
 
-Comprehensive notes covering:
+</td>
+<td width="33%" valign="top">
 
-* Network layers
-* Protocols
-* Routing
-* Congestion control
-* TCP/IP
-* Common networking interview questions
+### 🔁 Revising?
+Jump to a subject below. Most lessons end with **key takeaways** you can read in under a minute.
 
----
-
-### [Database Management Systems (DBMS)](DBMS/)
-
-Includes detailed notes on:
-
-* SQL
-* Normalization
-* Transactions
-* Indexing
-* Concurrency control
-* DBMS interview preparation
+</td>
+</tr>
+</table>
 
 ---
 
-### [Operating Systems (OS)](Operating%20Systems/)
+## Roadmap
 
-Covers important OS concepts such as:
+<img src="assets/roadmap.svg" alt="Learning path: OOPs, DSA, DBMS, Operating Systems, Computer Networks, System Design" width="100%">
 
-* Process Management
-* Scheduling Algorithms
-* Synchronization
-* Deadlocks
-* Memory Management
-* Virtual Memory
-* File Systems
+Topic-by-topic checklists: **[DBMS](DBMS/DBMS%20Roadmap.md)** · **[Operating Systems](Operating%20Systems/OS%20Roadmap.md)** · **[Computer Networks](Computer%20Networks/CN%20Roadmap.md)** · **[System Design](System%20Design/README.md)**
 
-Along with interview-oriented explanations and examples.
+## The placement process
+
+<img src="assets/rounds.svg" alt="Six steps: shortlist, online test, coding round, CS core round, projects round, HR round" width="100%">
 
 ---
 
-### [Object Oriented Programming (OOP)](OOPs/)
+## Subjects
 
-Contains notes on:
+| No | Subject | What you'll learn | Lessons | Status |
+|:-:|---|---|:-:|:-:|
+| 1 | **[Object-Oriented Programming](OOPs/README.md)** | Inheritance, polymorphism, virtual functions, abstract classes, C++ keywords, smart pointers, SOLID | 18 | 🔄 |
+| 2 | **[Data Structures and Algorithms](DSA/README.md)** | Array patterns, linked lists, searching, sorting, recursion, trees, graphs, dynamic programming | 43 | 🔄 |
+| 3 | **[Database Management Systems](DBMS/README.md)** | ER and relational models, keys, SQL, joins, indexes, normalization, ACID, concurrency control | 43 | 🔄 |
+| 4 | **[Operating Systems](Operating%20Systems/README.md)** | Processes, scheduling, synchronization, deadlocks, paging, segmentation, virtual memory | 51 | 🔄 |
+| 5 | **[Computer Networks](Computer%20Networks/README.md)** | OSI and TCP/IP, addressing, subnetting, routing, NAT, DNS, HTTP/HTTPS, DHCP | 25 | 🔄 |
+| 6 | **[System Design](https://github.com/BenGJ10/System-Design-Principles)** | Scalability, databases, caching, messaging, reliability, case studies | 50 | [**↗**](https://github.com/BenGJ10/System-Design-Principles) |
 
-* OOP principles
-* Encapsulation, Inheritance, Polymorphism, Abstraction
-* SOLID principles
-* Design patterns
-* Common interview discussions
-
----
-
-### [System Design Principles](https://github.com/BenGJ10/System-Design-Principles)
-
-A separate repository focused on:
-
-* High-Level Design (HLD)
-* Low-Level Design (LLD)
-* Scalability concepts
-* Architecture patterns
-* Real-world system design problems
+🔄 Ready to read; diagrams, explanations and missing topics are being updated, one subject at a time.
 
 ---
 
-## Learning Roadmaps
+## What to expect in each subject
 
-Infer the complete learning path for each subject through these roadmaps:
-
-* [Complete DBMS Roadmap](https://whimsical.com/dbms-roadmap-by-love-babbar-FmUi8ffVop33t3MmpVxPCo)
-
-* [Complete Computer Networks Roadmap](https://whimsical.com/networking-cheatsheet-by-love-babbar-FcLExFDezehhfsbDPfZDBv)
-
-* [Complete Operating Systems Roadmap](https://whimsical.com/operating-system-cheatsheet-by-love-babbar-S9tuWBCSQfzoBRF5EDNinQ)
-
-* [Complete Object Oriented Programming Roadmap](https://whimsical.com/object-oriented-programming-cheatsheet-by-love-babbar-YbSgLatbWQ4R5paV7EgqFw)
-
----
-
-## Why This Repository?
-
-Most interview preparation resources are either:
-
-* Too theoretical
-* Too scattered
-* Too shallow
-* Or difficult to revise quickly
-
-This repository is built with a different approach:
-
-* Simplicity over unnecessary complexity
-* Concept clarity over memorization
-* Interview relevance over textbook dumping
-* Structured learning over random notes
-
-The focus is not just cracking interviews, but genuinely understanding the fundamentals behind each concept.
+| Subject | Questions you should be able to answer |
+|---|---|
+| **OOPs** | How does a virtual function call work? When do you choose composition over inheritance? |
+| **DSA** | Which pattern fits this problem, and what are its time and space complexity? |
+| **DBMS** | Why normalize to 3NF? What does an index cost you? Which problems does isolation prevent? |
+| **OS** | Process or thread? How do you prevent a deadlock? What happens on a page fault? |
+| **Networks** | What happens when you type a URL and press Enter? How many hosts fit in a /26? |
+| **System Design** | How would you scale this service, and where will it break first? |
 
 ---
 
-## Repository Workflow
+## Repository layout
 
-This is an actively maintained repository.
+```
+.
+├── README.md
+├── OOPs/                    ← each subject has a README.md index
+├── DSA/
+├── DBMS/
+├── Operating Systems/
+├── Computer Networks/
+├── System Design/           ← topic checklist, full notes in a separate repository
+├── assets/                  ← README graphics
+└── tools/                   ← script that generates the graphics
+```
 
-I continuously:
+---
 
-* Refine explanations
-* Add new concepts
-* Improve existing notes
-* Add commonly asked interview questions
-* Include better examples and comparisons
-* Organize topics for faster revision
+## Why this repository?
 
-As my preparation evolves, the repository evolves with it.
+Most preparation material is too theoretical, too scattered, too shallow or too slow to revise from. These notes aim for the opposite:
+
+- **Simplicity** over unnecessary complexity
+- **Clear concepts** over memorization
+- **Interview relevance** over textbook dumping
+- **Structured learning** over random notes
+
+The goal is not just to clear interviews, but to understand the fundamentals behind each concept.
+
+---
+
+## Further reading
+
+- [LeetCode 250 Explanations](https://github.com/BenGJ10/LeetCode-250-Explanations): worked solutions for 250+ problems, the companion to the DSA notes
+- Visual cheat sheets by Love Babbar: [DBMS](https://whimsical.com/dbms-roadmap-by-love-babbar-FmUi8ffVop33t3MmpVxPCo) · [Computer Networks](https://whimsical.com/networking-cheatsheet-by-love-babbar-FcLExFDezehhfsbDPfZDBv) · [Operating Systems](https://whimsical.com/operating-system-cheatsheet-by-love-babbar-S9tuWBCSQfzoBRF5EDNinQ) · [OOPs](https://whimsical.com/object-oriented-programming-cheatsheet-by-love-babbar-YbSgLatbWQ4R5paV7EgqFw)
+- [NeetCode](https://neetcode.io/): DSA patterns and practice lists
+- **Operating System Concepts**, Silberschatz, Galvin and Gagne
+- **Database System Concepts**, Silberschatz, Korth and Sudarshan
+- **Computer Networking: A Top-Down Approach**, Kurose and Ross
 
 ---
 
 ## Contributing
 
-If you find any mistakes, better explanations, additional interview questions, or improvements, feel free to:
-
-* Open an Issue
-* Suggest changes
-* Submit a Pull Request
-
-Before contributing, please go through the existing markdown files to understand the structure and formatting style followed across the repository.
-
----
-
-## Support the Repository
-
-If this repository helps you in your preparation:
-
-* Consider giving it a ⭐
-* Share it with others preparing for placements
-* Use it as a revision resource
-
-It helps motivate consistent improvements and maintenance.
+Found a mistake, a clearer explanation or a good interview question? Open an issue or a pull request. See **[CONTRIBUTING.md](CONTRIBUTING.md)** for how lessons, diagrams and commits are done here.
 
 ---

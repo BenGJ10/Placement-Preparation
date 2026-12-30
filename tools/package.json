@@ -1,0 +1,8 @@
+{
+  "name": "placement-prep-diagram-tools",
+  "private": true,
+  "description": "Icon set used by the scripts in tools/ to build the repo's SVG graphics",
+  "dependencies": {
+    "@tabler/icons": "3.24.0"
+  }
+}
