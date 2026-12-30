@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">IPv4 header vs IPv6 header</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each row is 32 bits (4 bytes). IPv6 has longer addresses but fewer fields.</text>
+<rect x="30" y="100" width="56.25" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="58.125" y="119.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Version</text>
+<rect x="86.25" y="100" width="56.25" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="114.375" y="119.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">IHL</text>
+<rect x="142.5" y="100" width="112.5" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="198.75" y="119.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">DSCP / ECN</text>
+<rect x="255.0" y="100" width="225.0" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="367.5" y="119.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Total length</text>
+<rect x="30" y="130" width="225.0" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="142.5" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Identification</text>
+<rect x="255.0" y="130" width="42.1875" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="276.09375" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Flags</text>
+<rect x="297.1875" y="130" width="182.8125" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="388.59375" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Fragment offset</text>
+<rect x="30" y="160" width="112.5" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="86.25" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">TTL</text>
+<rect x="142.5" y="160" width="112.5" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="198.75" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Protocol</text>
+<rect x="255.0" y="160" width="225.0" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="367.5" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Header checksum</text>
+<rect x="30" y="190" width="450.0" height="30" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="255.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Source address (32 bits)</text>
+<rect x="30" y="220" width="450.0" height="30" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="255.0" y="239.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Destination address (32 bits)</text>
+<rect x="30" y="250" width="450.0" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="255.0" y="269.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Options (0 to 40 bytes)</text>
+<rect x="520" y="100" width="56.25" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="548.125" y="119.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Version</text>
+<rect x="576.25" y="100" width="112.5" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="632.5" y="119.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Traffic class</text>
+<rect x="688.75" y="100" width="281.25" height="30" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="829.375" y="119.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Flow label (new)</text>
+<rect x="520" y="130" width="225.0" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="632.5" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Payload length</text>
+<rect x="745.0" y="130" width="112.5" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="801.25" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Next header</text>
+<rect x="857.5" y="130" width="112.5" height="30" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="913.75" y="149.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">Hop limit</text>
+<rect x="520" y="160" width="450.0" height="120" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="745.0" y="224.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Source address (128 bits)</text>
+<rect x="520" y="280" width="450.0" height="120" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="745.0" y="344.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Destination address (128 bits)</text>
+<rect x="30" y="302" width="450" height="98" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="40" y="329.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Red fields were dropped from the IPv6 header</text>
+<text x="40" y="346.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">• checksum: TCP, UDP and the link layer already check</text>
+<text x="40" y="363.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">• fragmentation: only the sender does it (extension header)</text>
+<text x="40" y="380.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">• options (and so IHL): now in extension headers</text>
+<text x="255" y="90" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">IPv4: 20 bytes (up to 60 with options)</text>
+<text x="745" y="90" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">IPv6: always 40 bytes</text>
+<text x="500" y="432" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Same job, new name:  TTL → Hop limit   ·   Protocol → Next header   ·   DSCP/ECN → Traffic class</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
