@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Is there a cycle?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Arrow Ti → Tj: a conflict in which Ti comes first.</text>
+<rect x="25" y="75" width="465" height="235" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Example 1: no cycle</text>
+<rect x="510" y="75" width="465" height="235" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Example 2: a cycle</text>
+<polyline points="175.0,152.0 338.0,187.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="175.0,237.0 338.0,202.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="652.0,180.0 822.0,180.0" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="822.0,205.0 652.0,205.0" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<ellipse cx="137.0" cy="147.0" rx="37.0" ry="27.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="137.0" y="153.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">T1</text>
+<ellipse cx="137.0" cy="242.0" rx="37.0" ry="27.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="137.0" y="248.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">T2</text>
+<ellipse cx="377.0" cy="194.0" rx="37.0" ry="27.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="377.0" y="200.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">T3</text>
+<ellipse cx="617.0" cy="192.0" rx="37.0" ry="27.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="617.0" y="198.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">T1</text>
+<ellipse cx="857.0" cy="192.0" rx="37.0" ry="27.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="857.0" y="198.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">T2</text>
+<text x="255" y="155" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="middle">A</text>
+<text x="255" y="245" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="middle">B</text>
+<text x="257" y="290" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">serial order: T1, T2, T3 or T2, T1, T3</text>
+<text x="737" y="168" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="middle">r₁(A) … w₂(A)</text>
+<text x="737" y="230" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="middle">r₂(A) … w₁(A)</text>
+<text x="742" y="290" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">T1 before T2 and T2 before T1: impossible</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
