@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Travelling salesman: the set is the state</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Four cities 0 to 3, start in 0. A state is (visited cities, current city).</text>
+<polyline points="210.0,195.0 288.0,110.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="210.0,195.0 288.0,195.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="210.0,195.0 288.0,280.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="450.0,110.0 538.0,110.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="450.0,195.0 538.0,195.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="700.0,110.0 778.0,150.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="700.0,195.0 778.0,150.0" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="50" y="172" width="160" height="46" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="130.0" y="200.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">0001, at 0</text>
+<rect x="290" y="87" width="160" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="370.0" y="115.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">0011, at 1</text>
+<rect x="290" y="172" width="160" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="370.0" y="200.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">0101, at 2</text>
+<rect x="290" y="257" width="160" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="370.0" y="285.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1001, at 3</text>
+<rect x="540" y="87" width="160" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="620.0" y="115.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">0111, at 2</text>
+<rect x="540" y="172" width="160" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="620.0" y="200.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">0111, at 1</text>
+<rect x="780" y="127" width="160" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="860.0" y="155.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">1111, at 3</text>
+<text x="545" y="262" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">0111 = cities 0, 1 and 2 have been visited (read from the right)</text>
+<text x="500" y="340" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">How you came to a state doesn't matter, only the cheapest way there. This turns n! orders into 2ⁿ · n states.</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
