@@ -48,8 +48,8 @@ text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvet
 <text x="151.0" y="151.0" font-size="10.5" font-weight="750" fill="#7C3AED" text-anchor="start" letter-spacing="1.2">SUBJECT 1</text>
 <text x="151.0" y="172.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">OOPs</text>
 <text x="95.0" y="200.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Classes, inheritance, polymorphism</text>
-<text x="95.0" y="218.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Virtual functions · Keywords</text>
-<text x="95.0" y="236.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Smart pointers · SOLID</text>
+<text x="95.0" y="218.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Interfaces · SOLID</text>
+<text x="95.0" y="236.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Design patterns, all in Java</text>
 </g>
 <g class="fade" style="animation-delay:0.08s">
 <g filter="url(#sh)"><rect x="445.0" y="118.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
@@ -102,7 +102,7 @@ text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvet
 <text x="887.0" y="352.0" font-size="18" font-weight="750" fill="#0F172A" text-anchor="start">Operating Systems</text>
 <text x="831.0" y="380.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Processes, scheduling, memory</text>
 <text x="831.0" y="398.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Synchronization · Deadlocks</text>
-<text x="831.0" y="416.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Paging · Virtual memory</text>
+<text x="831.0" y="416.0" font-size="12.5" font-weight="500" fill="#475569" text-anchor="start">Paging · File systems</text>
 </g>
 <g class="fade" style="animation-delay:0.32s">
 <g filter="url(#sh)"><rect x="445.0" y="298.0" width="310" height="136" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
