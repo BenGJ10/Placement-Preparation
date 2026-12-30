@@ -1,310 +1,318 @@
 # Tree Traversals (Recursive and Iterative)
 
-Tree traversal means visiting every node in a specific order.
-
-In interviews, traversal mastery is mandatory because many advanced problems are direct extensions of traversal patterns.
+> **TL;DR:** Four orders: **preorder** (node, left, right), **inorder** (left, node, right), **postorder** (left, right, node), and **level order** (level by level). The first three are depth-first and use a stack (or recursion), the last one uses a queue. Choose by *when you need the node*: before its children (copy), between them (sorted output of a BST), or after them (height, delete).
 
 ---
 
-## 1) DFS Traversals
+## 1. The Four Orders
 
-### Preorder
+![The same tree in four orders](diagrams/tree-traversals.svg)
 
-Order:
+<sub>Editable source: [`tree-traversals.drawio`](diagrams/tree-traversals.drawio)</sub>
 
-```
-Root -> Left -> Right
-```
+| Order | Rule | For the tree in the picture |
+|---|---|---|
+| Preorder | **Node**, left, right | 1 2 4 5 3 6 |
+| Inorder | Left, **node**, right | 4 2 5 1 3 6 |
+| Postorder | Left, right, **node** | 4 5 2 6 3 1 |
+| Level order | From top to bottom | 1 2 3 4 5 6 |
 
-Use cases:
+**Memory aid:** pre, in and post say **when the node itself** has its turn. Left always comes before right.
 
-* serialization
-* copying tree
-* root-first processing
-
-### Inorder
-
-Order:
-
-```
-Left -> Root -> Right
-```
-
-Use cases:
-
-* BST gives sorted output
-* validating BST
-
-### Postorder
-
-Order:
-
-```
-Left -> Right -> Root
-```
-
-Use cases:
-
-* deleting/freeing tree
-* when parent answer depends on children first (height/diameter)
+**By hand:** walk around the tree with a pencil, starting on the left of the root. You pass each node three times: on its left (preorder), below it (inorder) and on its right (postorder).
 
 ---
 
-## 2) Recursive Templates
+## 2. Recursively
+
+The three functions differ in a single line:
 
 ```cpp
-void preorder(TreeNode* root, vector<int>& ans) {
-    if (!root) return;
-    ans.push_back(root->val);
-    preorder(root->left, ans);
-    preorder(root->right, ans);
+struct TreeNode {
+    int val;
+    TreeNode *left, *right;
+    TreeNode(int v, TreeNode* l = nullptr, TreeNode* r = nullptr) : val(v), left(l), right(r) {}
+};
+
+void preorder(TreeNode* n, vector<int>& out) {
+    if (!n) return;
+    out.push_back(n->val);                          // before
+    preorder(n->left, out);
+    preorder(n->right, out);
 }
-```
-
-```cpp
-void inorder(TreeNode* root, vector<int>& ans) {
-    if (!root) return;
-    inorder(root->left, ans);
-    ans.push_back(root->val);
-    inorder(root->right, ans);
+void inorder(TreeNode* n, vector<int>& out) {
+    if (!n) return;
+    inorder(n->left, out);
+    out.push_back(n->val);                          // between
+    inorder(n->right, out);
 }
-```
-
-```cpp
-void postorder(TreeNode* root, vector<int>& ans) {
-    if (!root) return;
-    postorder(root->left, ans);
-    postorder(root->right, ans);
-    ans.push_back(root->val);
-}
-```
-
-Complexity of each:
-
-* Time: `O(n)`
-* Recursion stack: `O(h)`
-
----
-
-## 3) Iterative Traversals
-
-### Iterative Preorder (Stack)
-
-```cpp
-vector<int> preorderTraversal(TreeNode* root) {
-    vector<int> ans;
-    if (!root) return ans;
-
-    stack<TreeNode*> st;
-    st.push(root);
-
-    while (!st.empty()) {
-        TreeNode* node = st.top();
-        st.pop();
-        ans.push_back(node->val);
-
-        if (node->right) st.push(node->right);
-        if (node->left) st.push(node->left);
-    }
-    return ans;
-}
-```
-
-Push right first, then left, so left is processed first.
-
----
-
-### Iterative Inorder (Stack + Pointer)
-
-```cpp
-vector<int> inorderTraversal(TreeNode* root) {
-    vector<int> ans;
-    stack<TreeNode*> st;
-    TreeNode* cur = root;
-
-    while (cur || !st.empty()) {
-        while (cur) {
-            st.push(cur);
-            cur = cur->left;
-        }
-
-        cur = st.top();
-        st.pop();
-        ans.push_back(cur->val);
-        cur = cur->right;
-    }
-    return ans;
+void postorder(TreeNode* n, vector<int>& out) {
+    if (!n) return;
+    postorder(n->left, out);
+    postorder(n->right, out);
+    out.push_back(n->val);                          // after
 }
 ```
 
 ---
 
-### Iterative Postorder (Two Stacks)
+## 3. Level Order
 
-```cpp
-vector<int> postorderTraversal(TreeNode* root) {
-    vector<int> ans;
-    if (!root) return ans;
-
-    stack<TreeNode*> s1, s2;
-    s1.push(root);
-
-    while (!s1.empty()) {
-        TreeNode* node = s1.top(); s1.pop();
-        s2.push(node);
-
-        if (node->left) s1.push(node->left);
-        if (node->right) s1.push(node->right);
-    }
-
-    while (!s2.empty()) {
-        ans.push_back(s2.top()->val);
-        s2.pop();
-    }
-    return ans;
-}
-```
-
----
-
-### Iterative Postorder (One Stack, Advanced)
-
-```cpp
-vector<int> postorderTraversal(TreeNode* root) {
-    vector<int> ans;
-    stack<TreeNode*> st;
-    TreeNode* cur = root;
-    TreeNode* lastVisited = nullptr;
-
-    while (cur || !st.empty()) {
-        if (cur) {
-            st.push(cur);
-            cur = cur->left;
-        } else {
-            TreeNode* node = st.top();
-            if (node->right && lastVisited != node->right) {
-                cur = node->right;
-            } else {
-                ans.push_back(node->val);
-                lastVisited = node;
-                st.pop();
-            }
-        }
-    }
-    return ans;
-}
-```
-
----
-
-## 4) BFS / Level Order Traversal
+A queue contains the nodes that are waiting. The inner loop processes exactly one level:
 
 ```cpp
 vector<vector<int>> levelOrder(TreeNode* root) {
-    vector<vector<int>> ans;
-    if (!root) return ans;
-
+    vector<vector<int>> levels;
     queue<TreeNode*> q;
-    q.push(root);
-
+    if (root) q.push(root);
     while (!q.empty()) {
-        int sz = q.size();
-        vector<int> level;
-
-        while (sz--) {
-            TreeNode* cur = q.front(); q.pop();
-            level.push_back(cur->val);
-
-            if (cur->left) q.push(cur->left);
-            if (cur->right) q.push(cur->right);
+        levels.push_back({});
+        for (int k = q.size(); k > 0; k--) {        // remember the size beforehand
+            TreeNode* n = q.front(); q.pop();
+            levels.back().push_back(n->val);
+            if (n->left)  q.push(n->left);
+            if (n->right) q.push(n->right);
         }
-        ans.push_back(level);
     }
-    return ans;
+    return levels;
+}
+```
+
+![The queue during level order](diagrams/level-order-queue.svg)
+
+<sub>Editable source: [`level-order-queue.drawio`](diagrams/level-order-queue.drawio)</sub>
+
+```cpp
+TreeNode* t = new TreeNode(1, new TreeNode(2, new TreeNode(4), new TreeNode(5)),
+                              new TreeNode(3, nullptr, new TreeNode(6)));
+auto show = [](auto f, TreeNode* t) {
+    vector<int> out;
+    f(t, out);
+    for (int x : out) cout << x << " ";
+    cout << "\n";
+};
+show(preorder, t);
+show(inorder, t);
+show(postorder, t);
+for (auto& level : levelOrder(t)) { for (int x : level) cout << x << " "; cout << "| "; }
+cout << "\n";
+```
+
+```text
+1 2 4 5 3 6 
+4 2 5 1 3 6 
+4 5 2 6 3 1 
+1 | 2 3 | 4 5 6 |
+```
+
+---
+
+## 4. Without Recursion
+
+"Now without recursion" is a popular follow-up question. The recursion is replaced by your own stack (why this works is explained in [Recursion to Iteration](../Recursion/Recursion%20to%20Iteration.md)).
+
+### Preorder
+
+```cpp
+vector<int> preorderLoop(TreeNode* root) {
+    vector<int> out;
+    stack<TreeNode*> st;
+    if (root) st.push(root);
+    while (!st.empty()) {
+        TreeNode* n = st.top(); st.pop();
+        out.push_back(n->val);
+        if (n->right) st.push(n->right);            // right first, so that left is on top
+        if (n->left)  st.push(n->left);
+    }
+    return out;
+}
+```
+
+### Inorder
+
+```cpp
+vector<int> inorderLoop(TreeNode* root) {
+    vector<int> out;
+    stack<TreeNode*> st;
+    TreeNode* cur = root;
+    while (cur || !st.empty()) {
+        while (cur) { st.push(cur); cur = cur->left; }          // as far left as possible
+        cur = st.top(); st.pop();
+        out.push_back(cur->val);
+        cur = cur->right;
+    }
+    return out;
+}
+```
+
+![Inorder with a stack: go left, process, go right](diagrams/inorder-stack.svg)
+
+<sub>Editable source: [`inorder-stack.drawio`](diagrams/inorder-stack.drawio)</sub>
+
+This is the most important of the three. It is behind *BST Iterator*, *k-th smallest* and *Validate BST*.
+
+### Postorder
+
+The trick: postorder is "node, right, left" read backwards. So take preorder, swap the sides and reverse the result:
+
+```cpp
+vector<int> postorderReversed(TreeNode* root) {
+    vector<int> out;
+    stack<TreeNode*> st;
+    if (root) st.push(root);
+    while (!st.empty()) {
+        TreeNode* n = st.top(); st.pop();
+        out.push_back(n->val);
+        if (n->left)  st.push(n->left);
+        if (n->right) st.push(n->right);
+    }
+    reverse(out.begin(), out.end());
+    return out;
+}
+```
+
+If the node really must be *processed* after its children (for example when deleting), you need to know whether the right side is already done:
+
+```cpp
+vector<int> postorderLoop(TreeNode* root) {
+    vector<int> out;
+    stack<TreeNode*> st;
+    TreeNode *cur = root, *last = nullptr;          // last: processed most recently
+    while (cur || !st.empty()) {
+        while (cur) { st.push(cur); cur = cur->left; }
+        TreeNode* top = st.top();
+        if (top->right && top->right != last) {
+            cur = top->right;                       // first the right side
+        } else {
+            out.push_back(top->val);
+            last = top;
+            st.pop();
+        }
+    }
+    return out;
 }
 ```
 
 ---
 
-## 5) Traversal Order Selection Strategy
+## 5. Morris: Inorder with O(1) Memory
 
-Use this in interviews:
+Neither a stack nor recursion. The idea: before going left, let the **last node of the left side** point back to the current node with its unused `right` pointer. That way you find the way back. On the second visit, the temporary pointer is removed again:
 
-* Need sorted order in BST -> **Inorder**
-* Need children before parent -> **Postorder**
-* Need root-first path/state -> **Preorder**
-* Need level-wise answer -> **BFS**
+```cpp
+vector<int> morris(TreeNode* root) {
+    vector<int> out;
+    for (TreeNode* cur = root; cur; ) {
+        if (!cur->left) { out.push_back(cur->val); cur = cur->right; continue; }
+        TreeNode* p = cur->left;
+        while (p->right && p->right != cur) p = p->right;       // last one on the left side
+        if (!p->right) { p->right = cur; cur = cur->left; }     // lay the thread
+        else { p->right = nullptr; out.push_back(cur->val); cur = cur->right; }
+    }
+    return out;
+}
+```
 
----
-
-## 6) Common Variants Based on Traversals
-
-Built on BFS:
-
-* zigzag level order
-* right view / left view
-* average of levels
-* maximum width
-
-Built on DFS:
-
-* root-to-leaf paths
-* max path sum
-* flatten tree
-* tree diameter
+O(n) time, because each edge is walked at most a few times.
 
 ---
 
-## 7) Common Mistakes
+## 6. Which Order for What?
 
-* forgetting null root handling
-* wrong push order in iterative preorder
-* infinite loop in iterative inorder due incorrect pointer update
-* confusion between postorder one-stack and two-stack logic
-* not separating levels correctly in BFS
+| Task | Order | Why |
+|---|---|---|
+| Copy or save a tree | Preorder | The parent must exist first |
+| Values of a BST in sorted order | **Inorder** | Everything smaller is on the left |
+| Height, size, delete, evaluate an expression | **Postorder** | Needs the results of the children |
+| Shortest way to a leaf, levels, views | Level order | Goes by distance |
 
----
-
-## 8) Interview Questions
-
-### Q1. Why is inorder of BST sorted?
-
-Because BST property enforces left subtree values < root < right subtree values.
+**Memory:** DFS needs O(h), level order O(width). For a perfect tree, the last level contains n/2 nodes, so DFS is much more economical. For a degenerate tree, it's the other way round.
 
 ---
 
-### Q2. Which traversal is best for deleting/freeing tree?
+## 7. Rebuilding a Tree from Traversals
 
-Postorder, because children are processed before parent.
-
----
-
-### Q3. Why use queue in level order?
-
-Queue preserves FIFO order, which naturally processes nodes level by level.
+A single order isn't sufficient, but **inorder + preorder** (or + postorder) is, if all values are different. The first in preorder is the root. Its position in inorder separates left from right. The code is in [Tree Views and Advanced Patterns](Tree%20Views%20and%20Advanced%20Patterns.md).
 
 ---
 
-## 9) Practice Problems
+## Common Mistakes
 
-* Binary Tree Inorder Traversal
-* Binary Tree Preorder Traversal
-* Binary Tree Postorder Traversal
-* Binary Tree Level Order Traversal
-* Zigzag Level Order Traversal
-* Right Side View
-* Vertical Order Traversal
+| Mistake | Better |
+|---|---|
+| `for (int i = 0; i < q.size(); i++)` in level order | The size changes. Save it first |
+| Forgetting the empty root | `if (root) q.push(root)` |
+| Pushing left before right in preorder | Reversed order |
+| "Inorder is always sorted" | Only for a binary **search** tree |
+
+---
+
+## Practice
+
+| # | Problem | Difficulty |
+|--:|---|---|
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy |
+| 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy |
+| 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy |
+| 637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | Easy |
+| 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium |
+| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| 107 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Medium |
+| 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium |
+| 429 | [N-ary Tree Level Order Traversal](https://leetcode.com/problems/n-ary-tree-level-order-traversal/) | Medium |
 
 ---
 
-## Summary
+## Key Takeaways
 
-* Traversals are the foundation of all tree problem solving
+- Pre, in and post say when the node has its turn.
 
-* Learn both recursive and iterative forms
+- DFS: stack or recursion, O(h) memory. Level order: queue, O(width).
 
-* DFS and BFS serve different interview requirements
+- Iterative inorder should be learned by heart.
 
-* Most advanced tree problems are traversal + state design
+- Morris manages with O(1) memory.
 
 ---
+
+## Test yourself
+
+<details>
+<summary>1. Which order gives the values of a BST in ascending order?</summary>
+
+Inorder.
+</details>
+
+<details>
+<summary>2. Which order do you use to delete a tree, and why?</summary>
+
+Postorder. The children must be deleted before their parent, since otherwise their addresses are lost.
+</details>
+
+<details>
+<summary>3. Why must the size of the queue be saved before the inner loop in level order?</summary>
+
+Because the children of the next level are inserted in the meantime.
+</details>
+
+<details>
+<summary>4. How can postorder be derived from a changed preorder?</summary>
+
+Generate node, right, left and reverse the result.
+</details>
+
+<details>
+<summary>5. Can a tree be rebuilt uniquely from preorder and postorder?</summary>
+
+Not in general. If a node has only one child, you can't tell whether it is on the left or the right.
+</details>
+
+<details>
+<summary>6. How does Morris manage without a stack?</summary>
+
+It uses empty right pointers as temporary threads back to the ancestor.
+</details>
+
+---
+
+[← Prev: Properties of Binary Trees](Properties%20of%20Binary%20Trees.md) · [Subject index](../README.md) · [Next: Binary Search Trees (BST) →](Binary%20Search%20Trees%20%28BST%29.md)

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Level order with a queue</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Take from the front, add the children at the back. One round = one level.</text>
+<polyline points="173.7,131.3 122.7,182.3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="206.3,131.3 257.3,182.3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="94.7,220.6 73.7,262.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="115.3,220.6 136.3,262.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="285.3,220.6 306.3,262.6" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="420.0,83.0 610.0,83.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="420.0,129.0 610.0,129.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="420.0,149.0 610.0,149.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="420.0,195.0 610.0,195.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="420.0,215.0 610.0,215.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="420.0,261.0 610.0,261.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="420.0,281.0 610.0,281.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="420.0,327.0 610.0,327.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="190.0" cy="115.0" rx="23.0" ry="23.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="190.0" y="121.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="105.0" cy="200.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="105.0" y="206.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="275.0" cy="200.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="275.0" y="206.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="62.5" cy="285.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="62.5" y="291.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">4</text>
+<ellipse cx="147.5" cy="285.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="147.5" y="291.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<ellipse cx="317.5" cy="285.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="317.5" y="291.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="428" y="85" width="52" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="454.0" y="112.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="428" y="151" width="52" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="454.0" y="178.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="486" y="151" width="52" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="512.0" y="178.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="428" y="217" width="52" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="454.0" y="244.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="486" y="217" width="52" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="512.0" y="244.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="544" y="217" width="52" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="570.0" y="244.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">6</text>
+<text x="635" y="103" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">at the beginning</text>
+<text x="635" y="123" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">output: –</text>
+<text x="635" y="169" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">round 1: takes 1, adds 2 and 3</text>
+<text x="635" y="189" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">output: 1</text>
+<text x="635" y="235" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">round 2: takes 2 and 3, adds 4, 5, 6</text>
+<text x="635" y="255" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">output: 2 3</text>
+<text x="635" y="301" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">round 3: takes all three, nothing is added</text>
+<text x="635" y="321" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">output: 4 5 6</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
