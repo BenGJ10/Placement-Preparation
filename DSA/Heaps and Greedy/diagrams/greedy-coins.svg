@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Always take the largest coin?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The same strategy, two different sets of coins.</text>
+<rect x="30" y="75" width="460" height="225" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Coins 50, 20, 10. Amount 60</text>
+<rect x="510" y="75" width="460" height="225" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Coins 4, 3, 1. Amount 6</text>
+<ellipse cx="160.0" cy="140.0" rx="26.0" ry="26.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="160.0" y="146.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">50</text>
+<ellipse cx="222.0" cy="140.0" rx="26.0" ry="26.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="222.0" y="146.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">10</text>
+<ellipse cx="160.0" cy="210.0" rx="26.0" ry="26.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="160.0" y="216.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">50</text>
+<ellipse cx="222.0" cy="210.0" rx="26.0" ry="26.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="222.0" y="216.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">10</text>
+<ellipse cx="640.0" cy="140.0" rx="26.0" ry="26.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="640.0" y="146.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">4</text>
+<ellipse cx="702.0" cy="140.0" rx="26.0" ry="26.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="702.0" y="146.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="764.0" cy="140.0" rx="26.0" ry="26.0" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="764.0" y="146.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="640.0" cy="210.0" rx="26.0" ry="26.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="640.0" y="216.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="702.0" cy="210.0" rx="26.0" ry="26.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="702.0" y="216.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3</text>
+<text x="55" y="145" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">greedy</text>
+<text x="55" y="215" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">best</text>
+<text x="360" y="146" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">2 coins</text>
+<text x="360" y="216" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">2 coins</text>
+<text x="260" y="278" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle">greedy is right</text>
+<text x="535" y="145" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">greedy</text>
+<text x="535" y="215" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">best</text>
+<text x="840" y="146" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">3 coins</text>
+<text x="840" y="216" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#545B64" text-anchor="start">2 coins</text>
+<text x="740" y="278" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle">greedy is wrong: use DP</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
