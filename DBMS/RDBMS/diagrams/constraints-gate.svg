@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">One gate for everybody</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Rules in the database apply to every program, also to those with a bug.</text>
+<polyline points="265.0,165.0 417.0,165.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="650.0,180.0 787.0,180.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="417.0,230.0 310.0,260.0" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="420" y="85" width="230" height="200" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="535.0" y="133.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Constraints</text>
+<text x="535.0" y="152.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve"></text>
+<text x="535.0" y="171.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">NOT NULL</text>
+<text x="535.0" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">UNIQUE</text>
+<text x="535.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">CHECK (quantity &gt; 0)</text>
+<text x="535.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">PRIMARY KEY</text>
+<text x="535.0" y="247.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">FOREIGN KEY</text>
+<path d="M790,142 v76 a80.0,12 0 0 0 160,0 v-76" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/><ellipse cx="870.0" cy="142" rx="80.0" ry="12" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="870.0" y="196.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Valid data</text>
+<svg x="50" y="90" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z" />
+  <path d="M11 4h2" />
+  <path d="M12 17v.01" /></g></svg>
+<text x="75.0" y="156" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">App</text>
+<svg x="160" y="90" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 8h16" />
+  <path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z" />
+  <path d="M8 4v4" /></g></svg>
+<text x="185.0" y="156" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Website</text>
+<svg x="50" y="195" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0F172A"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 9l3 3l-3 3" />
+  <path d="M13 15l3 0" />
+  <path d="M3 4m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" /></g></svg>
+<text x="75.0" y="261" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Import script</text>
+<svg x="160" y="195" width="50" height="50" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></g></svg>
+<text x="185.0" y="261" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Colleague</text>
+<text x="718" y="170" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">obeys all rules</text>
+<text x="300" y="290" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">ERROR: violates check constraint</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

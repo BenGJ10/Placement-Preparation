@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="359" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The parent is deleted. What about the children?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Department 2 is to be deleted. Meera and Ravi work there.</text>
+<rect x="20" y="75" width="306" height="255" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="30" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">RESTRICT: refuse</text>
+<rect x="347" y="75" width="306" height="255" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="357" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">CASCADE: delete too</text>
+<rect x="674" y="75" width="306" height="255" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="684" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">SET NULL: cut the connection</text>
+<polyline points="173.0,148.0 173.0,178.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="500.0,148.0 500.0,178.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="827.0,148.0 827.0,178.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="93" y="110" width="160" height="38" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="173.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Department 2</text>
+<rect x="73" y="180" width="110" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="128.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="183" y="180" width="90" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="228.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept_id</text>
+<rect x="73" y="210" width="110" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="128.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Meera</text>
+<rect x="183" y="210" width="90" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="228.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="73" y="240" width="110" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="128.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ravi</text>
+<rect x="183" y="240" width="90" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="228.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="38" y="285" width="270" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="173.0" y="305.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">ERROR, nothing changes</text>
+<rect x="420" y="110" width="160" height="38" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="500.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Department 2  ✕</text>
+<rect x="400" y="180" width="110" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="455.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="510" y="180" width="90" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="555.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept_id</text>
+<rect x="400" y="210" width="110" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="455.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Meera ✕</text>
+<rect x="510" y="210" width="90" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="555.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="400" y="240" width="110" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="455.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Ravi ✕</text>
+<rect x="510" y="240" width="90" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="555.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="365" y="285" width="270" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="500.0" y="305.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Meera and Ravi are deleted</text>
+<rect x="747" y="110" width="160" height="38" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="827.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Department 2  ✕</text>
+<rect x="727" y="180" width="110" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="782.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="837" y="180" width="90" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="882.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept_id</text>
+<rect x="727" y="210" width="110" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="782.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Meera</text>
+<rect x="837" y="210" width="90" height="30" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="882.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">NULL</text>
+<rect x="727" y="240" width="110" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="782.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ravi</text>
+<rect x="837" y="240" width="90" height="30" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="882.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">NULL</text>
+<rect x="692" y="285" width="270" height="32" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="827.0" y="305.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">both remain, without department</text>
+<text x="988" y="351" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
