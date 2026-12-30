@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Round Robin with quantum 2: the ready queue at every step</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">P1 needs 5, P2 needs 4, P3 needs 2. New arrivals join before the process that was just stopped.</text>
+<rect x="30" y="80" width="150" height="200" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="40" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">time 0</text>
+<rect x="188" y="80" width="150" height="200" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="198" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">time 2</text>
+<rect x="346" y="80" width="150" height="200" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="356" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">time 4</text>
+<rect x="504" y="80" width="150" height="200" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="514" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">time 6</text>
+<rect x="662" y="80" width="150" height="200" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="672" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">time 8</text>
+<rect x="820" y="80" width="150" height="200" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="830" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">time 10</text>
+<rect x="45" y="110" width="120" height="48" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="105.0" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1 runs</text>
+<text x="105.0" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">3 left</text>
+<rect x="45" y="192" width="38" height="34" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="64.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="86" y="192" width="38" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="105.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P3</text>
+<rect x="127" y="192" width="38" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="146.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="203" y="110" width="120" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="263.0" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2 runs</text>
+<text x="263.0" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">2 left</text>
+<rect x="203" y="192" width="38" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="222.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P3</text>
+<rect x="244" y="192" width="38" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="263.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="285" y="192" width="38" height="34" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="304.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="361" y="110" width="120" height="48" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="421.0" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P3 runs</text>
+<text x="421.0" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">done</text>
+<rect x="361" y="192" width="38" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="380.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="402" y="192" width="38" height="34" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="421.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="519" y="110" width="120" height="48" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="579.0" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1 runs</text>
+<text x="579.0" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">1 left</text>
+<rect x="519" y="192" width="38" height="34" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="538.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="560" y="192" width="38" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="579.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="677" y="110" width="120" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="737.0" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2 runs</text>
+<text x="737.0" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">done</text>
+<rect x="677" y="192" width="38" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="696.0" y="213.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="835" y="110" width="120" height="48" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="895.0" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1 runs</text>
+<text x="895.0" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">done</text>
+<text x="105" y="182" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">queue afterwards</text>
+<text x="105" y="262" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#94A3B8" text-anchor="middle">front is left</text>
+<text x="263" y="182" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">queue afterwards</text>
+<text x="263" y="262" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#94A3B8" text-anchor="middle">front is left</text>
+<text x="421" y="182" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">queue afterwards</text>
+<text x="421" y="262" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#94A3B8" text-anchor="middle">front is left</text>
+<text x="579" y="182" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">queue afterwards</text>
+<text x="579" y="262" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#94A3B8" text-anchor="middle">front is left</text>
+<text x="737" y="182" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">queue afterwards</text>
+<text x="737" y="262" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#94A3B8" text-anchor="middle">front is left</text>
+<text x="895" y="182" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">queue afterwards</text>
+<text x="895" y="214" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">empty</text>
+<text x="895" y="262" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#94A3B8" text-anchor="middle">front is left</text>
+<text x="500" y="306" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">P1 0–2, P2 2–4, P3 4–6, P1 6–8, P2 8–10, P1 10–11</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
