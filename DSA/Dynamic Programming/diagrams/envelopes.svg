@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Envelopes: why sort the height in descending order?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Envelopes (width, height): (5,4) (6,4) (6,7) (2,3). Then look for the LIS of the heights.</text>
+<rect x="220" y="100" width="88" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="264.0" y="127.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">(2, 3)</text>
+<rect x="320" y="100" width="88" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="364.0" y="127.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">(5, 4)</text>
+<rect x="420" y="100" width="88" height="44" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="464.0" y="127.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">(6, 4)</text>
+<rect x="520" y="100" width="88" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="564.0" y="127.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">(6, 7)</text>
+<rect x="220" y="205" width="88" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="264.0" y="232.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">(2, 3)</text>
+<rect x="320" y="205" width="88" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="364.0" y="232.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">(5, 4)</text>
+<rect x="420" y="205" width="88" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="464.0" y="232.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">(6, 7)</text>
+<rect x="520" y="205" width="88" height="44" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="564.0" y="232.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">(6, 4)</text>
+<text x="40" y="127" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="start">ascending: wrong</text>
+<text x="640" y="127" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">heights 3 4 4 7: here it still works by luck</text>
+<text x="40" y="232" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start">descending: right</text>
+<text x="640" y="232" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">heights 3 4 7 4: LIS 3 4 7, so 3 envelopes</text>
+<text x="40" y="178" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="start">With (6,3) (6,4) (6,7), ascending order would give 3 envelopes, although none of them fits into another.</text>
+<text x="500" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">In descending order, two envelopes of the same width can never both be in an increasing sequence.</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
