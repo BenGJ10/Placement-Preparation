@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">MBR and GPT: two ways to divide a disk</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The partition table tells the computer where each part of the disk begins and ends.</text>
+<rect x="30" y="108" width="150" height="64" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="105.0" y="135.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">MBR sector</text>
+<text x="105.0" y="152.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">boot code + table</text>
+<rect x="180" y="108" width="197" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="278.5" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Partition 1</text>
+<rect x="377" y="108" width="197" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="475.5" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Partition 2</text>
+<rect x="574" y="108" width="197" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="672.5" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Partition 3</text>
+<rect x="771" y="108" width="199" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="870.5" y="135.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Partition 4</text>
+<text x="870.5" y="152.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">the last one</text>
+<rect x="30" y="226" width="95" height="64" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="77.5" y="253.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Protective</text>
+<text x="77.5" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">MBR</text>
+<rect x="125" y="226" width="130" height="64" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="190.0" y="253.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">GPT header +</text>
+<text x="190.0" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">table</text>
+<rect x="255" y="226" width="95" height="64" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="302.5" y="253.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">ESP</text>
+<text x="302.5" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">boot files</text>
+<rect x="350" y="226" width="160" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="430.0" y="262.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Partition 1</text>
+<rect x="510" y="226" width="160" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="590.0" y="262.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Partition 2</text>
+<rect x="670" y="226" width="170" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="755.0" y="262.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">… up to 128</text>
+<rect x="840" y="226" width="130" height="64" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="905.0" y="253.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Backup of the</text>
+<text x="905.0" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">header + table</text>
+<rect x="30" y="328" width="940" height="46" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="500.0" y="355.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">MBR also allows one extended partition that holds logical ones, a workaround for the limit of four.</text>
+<text x="30" y="98" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">MBR</text>
+<text x="30" y="216" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">GPT</text>
+<text x="30" y="190" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">32-bit sector numbers: 2³² × 512 bytes = 2 TB at most. If the first sector is damaged, the whole table is lost.</text>
+<text x="30" y="308" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">64-bit sector numbers: disks far beyond 2 TB. CRC checksums find damage, and the copy at the end repairs it.</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
