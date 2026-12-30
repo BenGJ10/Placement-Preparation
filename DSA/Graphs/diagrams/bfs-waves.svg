@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="409" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">BFS spreads in waves</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Start: S. The rings show the distance.</text>
+<circle cx="330" cy="235" r="165" fill="#F0FDF4" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="8 6"/>
+<circle cx="330" cy="235" r="110" fill="#FFF7ED" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="8 6"/>
+<circle cx="330" cy="235" r="55" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="8 6"/>
+<polyline points="311.2,228.2 275.5,215.2" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="345.3,222.1 374.4,197.7" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="333.5,254.7 340.1,292.1" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="239.5,220.5 210.9,244.8" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="260.1,188.3 277.0,126.5" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="410.1,190.5 445.3,203.4" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="363.4,318.2 406.1,327.8" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="330.0" cy="235.0" rx="20.0" ry="20.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="330.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">S</text>
+<ellipse cx="254.82459033712732" cy="207.6383885339465" rx="20.0" ry="20.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="254.82459033712732" y="212.7" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="391.28355544951825" cy="183.57699122507682" rx="20.0" ry="20.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="391.28355544951825" y="188.6" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="343.8918542133544" cy="313.78462024097666" rx="20.0" ry="20.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="343.8918542133544" y="318.8" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<ellipse cx="194.0965300843153" cy="258.9634485180364" rx="20.0" ry="20.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="194.0965300843153" y="264.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="282.80122022105775" cy="105.32241833154464" rx="20.0" ry="20.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="282.80122022105775" y="110.4" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">E</text>
+<ellipse cx="465.9034699156847" cy="211.0365514819636" rx="20.0" ry="20.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="465.9034699156847" y="216.1" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">F</text>
+<ellipse cx="427.58073580374355" cy="332.58073580374355" rx="20.0" ry="20.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="427.58073580374355" y="337.6" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">G</text>
+<rect x="690" y="105" width="52" height="42" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="716.0" y="132.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">S</text>
+<rect x="690" y="167" width="52" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="716.0" y="194.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="742" y="167" width="52" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="768.0" y="194.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="794" y="167" width="52" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="820.0" y="194.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="690" y="229" width="52" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="716.0" y="256.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="742" y="229" width="52" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="768.0" y="256.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="794" y="229" width="52" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="820.0" y="256.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="846" y="229" width="52" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="872.0" y="256.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">G</text>
+<rect x="580" y="300" width="390" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="590" y="326.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">The queue contains the waves one after another</text>
+<text x="590" y="345.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">First everything with distance 1, then everything with</text>
+<text x="590" y="364.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">distance 2. So the first arrival is the shortest path.</text>
+<text x="580" y="132" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">distance 0</text>
+<text x="580" y="194" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">distance 1</text>
+<text x="580" y="256" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#545B64" text-anchor="start">distance 2</text>
+<text x="988" y="401" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
