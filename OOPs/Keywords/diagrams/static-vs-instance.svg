@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="359" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">One static field, three instance fields</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The counter belongs to the class. The number belongs to each ticket.</text>
+<rect x="25" y="75" width="280" height="250" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Class area: exists once</text>
+<rect x="345" y="75" width="630" height="250" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="355" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Heap: one object per new</text>
+<polyline points="460.0,190.0 460.0,235.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="660.0,190.0 660.0,235.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="860.0,190.0 860.0,235.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="860.0,235.0 165.0,235.0 165.0,216.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="50" y="125" width="230" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="165.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">class Ticket</text>
+<rect x="50" y="157" width="230" height="29" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="60" y="175.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">static sold = 3</text>
+<rect x="50" y="186" width="230" height="29" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="60" y="204.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">static soldTickets()</text>
+<rect x="375" y="125" width="170" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="460.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">ticket a</text>
+<rect x="375" y="157" width="170" height="29" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="385" y="175.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">number = 1</text>
+<rect x="575" y="125" width="170" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="660.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">ticket b</text>
+<rect x="575" y="157" width="170" height="29" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="585" y="175.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">number = 2</text>
+<rect x="775" y="125" width="170" height="32" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="860.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">ticket c</text>
+<rect x="775" y="157" width="170" height="29" rx="7" fill="#FFFFFF" stroke="#EAB308" stroke-width="1.4"/>
+<text x="785" y="175.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">number = 3</text>
+<text x="560" y="254" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">every constructor call increases the same counter</text>
+<text x="165" y="295" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Ticket.soldTickets() works</text><text x="165" y="310" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">even without any ticket</text>
+<text x="660" y="300" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">a.number(), b.number(), c.number(): each object has its own value</text>
+<text x="988" y="351" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
