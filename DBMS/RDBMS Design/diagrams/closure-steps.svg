@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The closure of {A, D}</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A → B,   B → C,   CD → E</text>
+<rect x="25" y="80" width="226" height="170" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">start</text>
+<rect x="267" y="80" width="226" height="170" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="277" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">A → B</text>
+<rect x="509" y="80" width="226" height="170" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="519" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">B → C</text>
+<rect x="751" y="80" width="226" height="170" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="761" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">CD → E</text>
+<polyline points="252.0,170.0 266.0,170.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="494.0,170.0 508.0,170.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="736.0,170.0 750.0,170.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="38" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="56.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="79" y="145" width="37" height="50" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="97.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="120" y="145" width="37" height="50" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="138.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="161" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="179.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="202" y="145" width="37" height="50" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="220.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="280" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="298.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="321" y="145" width="37" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="339.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="362" y="145" width="37" height="50" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="380.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="403" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="421.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="444" y="145" width="37" height="50" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="462.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="522" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="540.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="563" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="581.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="604" y="145" width="37" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="622.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="645" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="663.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="686" y="145" width="37" height="50" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="704.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">E</text>
+<rect x="764" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="782.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="805" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="823.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="846" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="864.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="887" y="145" width="37" height="50" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="905.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">D</text>
+<rect x="928" y="145" width="37" height="50" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="946.5" y="176.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">E</text>
+<text x="500" y="290" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">All five attributes: AD is a super key. Neither A nor D alone is enough, so it is a candidate key.</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
