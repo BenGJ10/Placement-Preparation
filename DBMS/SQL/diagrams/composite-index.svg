@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">An index on (dept, salary)</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Sorted by dept, and by salary only within the same dept. Like a telephone directory.</text>
+<rect x="45" y="115" width="130" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="110.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="175" y="115" width="100" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="225.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">salary</text>
+<rect x="45" y="143" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="110.0" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Engineering</text>
+<rect x="175" y="143" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="225.0" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">90000</text>
+<rect x="45" y="171" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="110.0" y="189.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Engineering</text>
+<rect x="175" y="171" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="225.0" y="189.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">120000</text>
+<rect x="45" y="199" width="130" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="110.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="175" y="199" width="100" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="225.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">55000</text>
+<rect x="45" y="227" width="130" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="110.0" y="245.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="175" y="227" width="100" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="225.0" y="245.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">61000</text>
+<rect x="45" y="255" width="130" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="110.0" y="273.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="175" y="255" width="100" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="225.0" y="273.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">75000</text>
+<rect x="45" y="283" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="110.0" y="301.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Sales</text>
+<rect x="175" y="283" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="225.0" y="301.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">50000</text>
+<rect x="45" y="311" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="110.0" y="329.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Sales</text>
+<rect x="175" y="311" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="225.0" y="329.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">70000</text>
+<rect x="365" y="115" width="130" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="430.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="495" y="115" width="100" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="545.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">salary</text>
+<rect x="365" y="143" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="430.0" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Engineering</text>
+<rect x="495" y="143" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="545.0" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">90000</text>
+<rect x="365" y="171" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="430.0" y="189.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Engineering</text>
+<rect x="495" y="171" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="545.0" y="189.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">120000</text>
+<rect x="365" y="199" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="430.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="495" y="199" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="545.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">55000</text>
+<rect x="365" y="227" width="130" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="430.0" y="245.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="495" y="227" width="100" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545.0" y="245.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">61000</text>
+<rect x="365" y="255" width="130" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="430.0" y="273.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="495" y="255" width="100" height="28" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545.0" y="273.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">75000</text>
+<rect x="365" y="283" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="430.0" y="301.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Sales</text>
+<rect x="495" y="283" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="545.0" y="301.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">50000</text>
+<rect x="365" y="311" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="430.0" y="329.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Sales</text>
+<rect x="495" y="311" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="545.0" y="329.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">70000</text>
+<rect x="685" y="115" width="130" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="750.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept</text>
+<rect x="815" y="115" width="100" height="28" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="865.0" y="133.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">salary</text>
+<rect x="685" y="143" width="130" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="750.0" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Engineering</text>
+<rect x="815" y="143" width="100" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="865.0" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">90000</text>
+<rect x="685" y="171" width="130" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="750.0" y="189.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Engineering</text>
+<rect x="815" y="171" width="100" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="865.0" y="189.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">120000</text>
+<rect x="685" y="199" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="750.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="815" y="199" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="865.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">55000</text>
+<rect x="685" y="227" width="130" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="750.0" y="245.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="815" y="227" width="100" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="865.0" y="245.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">61000</text>
+<rect x="685" y="255" width="130" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="750.0" y="273.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="815" y="255" width="100" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="865.0" y="273.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">75000</text>
+<rect x="685" y="283" width="130" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="750.0" y="301.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Sales</text>
+<rect x="815" y="283" width="100" height="28" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="865.0" y="301.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">50000</text>
+<rect x="685" y="311" width="130" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="750.0" y="329.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Sales</text>
+<rect x="815" y="311" width="100" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="865.0" y="329.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">70000</text>
+<text x="45" y="107" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">dept = 'HR'</text>
+<text x="160" y="365" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#166534" text-anchor="middle">one block ✓</text>
+<text x="365" y="107" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">dept = 'HR' AND salary &gt; 60000</text>
+<text x="480" y="365" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#166534" text-anchor="middle">one block ✓</text>
+<text x="685" y="107" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">salary &gt; 60000</text>
+<text x="800" y="365" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#991B1B" text-anchor="middle">scattered ✗</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
