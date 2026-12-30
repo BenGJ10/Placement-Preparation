@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A cycle in a directed graph</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">White: not visited. Grey: on the current path. Black: finished.</text>
+<rect x="20" y="75" width="470" height="270" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="30" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">No cycle</text>
+<rect x="510" y="75" width="470" height="270" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Cycle</text>
+<polyline points="112.7,189.5 205.5,146.4" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="252.7,145.5 345.5,188.6" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="112.7,210.5 205.5,253.6" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="252.7,254.5 345.5,211.4" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="602.7,189.5 695.5,146.4" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="742.7,145.5 835.5,188.6" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="837.3,210.5 744.5,253.6" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="697.3,254.5 604.5,211.4" fill="none" stroke="#DC2626" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<ellipse cx="90.0" cy="200.0" rx="25.0" ry="25.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="90.0" y="206.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">0</text>
+<ellipse cx="230.0" cy="135.0" rx="25.0" ry="25.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="230.0" y="141.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="230.0" cy="265.0" rx="25.0" ry="25.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="230.0" y="271.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="370.0" cy="200.0" rx="25.0" ry="25.0" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="370.0" y="206.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="580.0" cy="200.0" rx="25.0" ry="25.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="580.0" y="206.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">0</text>
+<ellipse cx="720.0" cy="135.0" rx="25.0" ry="25.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="720.0" y="141.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="860.0" cy="200.0" rx="25.0" ry="25.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="860.0" y="206.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="720.0" cy="265.0" rx="25.0" ry="25.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="720.0" y="271.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">3</text>
+<text x="255" y="325" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">2 → 3: black, so already finished. Harmless.</text>
+<text x="745" y="325" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">3 → 0: grey, so still on the path. Cycle!</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
