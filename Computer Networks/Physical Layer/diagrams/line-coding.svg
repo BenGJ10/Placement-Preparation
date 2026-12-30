@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Line coding: turning bits into voltages</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The same bits, 1 0 1 1 0 0 1, sent in three different ways.</text>
+<polyline points="230.0,105.0 230.0,365.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="330.0,105.0 330.0,365.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="430.0,105.0 430.0,365.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="530.0,105.0 530.0,365.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="630.0,105.0 630.0,365.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="730.0,105.0 730.0,365.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="830.0,105.0 830.0,365.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="930.0,105.0 930.0,365.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="230.0,150.0 930.0,150.0" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="230.0,126.0 280.0,126.0 280.0,126.0 330.0,126.0 330.0,174.0 380.0,174.0 380.0,174.0 430.0,174.0 430.0,126.0 480.0,126.0 480.0,126.0 530.0,126.0 530.0,126.0 580.0,126.0 580.0,126.0 630.0,126.0 630.0,174.0 680.0,174.0 680.0,174.0 730.0,174.0 730.0,174.0 780.0,174.0 780.0,174.0 830.0,174.0 830.0,126.0 880.0,126.0 880.0,126.0 930.0,126.0" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="230.0,235.0 930.0,235.0" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="230.0,259.0 280.0,259.0 280.0,211.0 330.0,211.0 330.0,211.0 380.0,211.0 380.0,259.0 430.0,259.0 430.0,259.0 480.0,259.0 480.0,211.0 530.0,211.0 530.0,259.0 580.0,259.0 580.0,211.0 630.0,211.0 630.0,211.0 680.0,211.0 680.0,259.0 730.0,259.0 730.0,211.0 780.0,211.0 780.0,259.0 830.0,259.0 830.0,259.0 880.0,259.0 880.0,211.0 930.0,211.0" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="230.0,320.0 930.0,320.0" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="230.0,296.0 280.0,296.0 280.0,344.0 330.0,344.0 330.0,296.0 380.0,296.0 380.0,344.0 430.0,344.0 430.0,344.0 480.0,344.0 480.0,296.0 530.0,296.0 530.0,296.0 580.0,296.0 580.0,344.0 630.0,344.0 630.0,296.0 680.0,296.0 680.0,344.0 730.0,344.0 730.0,296.0 780.0,296.0 780.0,344.0 830.0,344.0 830.0,344.0 880.0,344.0 880.0,296.0 930.0,296.0" fill="none" stroke="#7C3AED" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="280.0" y="99" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">1</text>
+<text x="380.0" y="99" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">0</text>
+<text x="480.0" y="99" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">1</text>
+<text x="580.0" y="99" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">1</text>
+<text x="680.0" y="99" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">0</text>
+<text x="780.0" y="99" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">0</text>
+<text x="880.0" y="99" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">1</text>
+<text x="30" y="138" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB" text-anchor="start">NRZ-L</text>
+<text x="30" y="156" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">1 = high, 0 = low</text>
+<text x="30" y="223" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#16A34A" text-anchor="start">Manchester</text>
+<text x="30" y="241" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">1 = low → high</text><text x="30" y="256" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">0 = high → low</text>
+<text x="30" y="302" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C3AED" text-anchor="start">Differential</text><text x="30" y="317" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C3AED" text-anchor="start">Manchester</text>
+<text x="30" y="334" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">0 = change at the start</text><text x="30" y="349" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">1 = no change at the start</text>
+<text x="500" y="388" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">Both Manchester codes change in the middle of every bit, so the receiver can always recover the clock.</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
