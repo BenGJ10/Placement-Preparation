@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The TLB: a small, fast memory for translations</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Without it, every access would need two: one for the page table and one for the data.</text>
+<polyline points="385.0,218.0 385.0,276.0" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="484.0,325.0 845.0,325.0 845.0,228.0" fill="none" stroke="#DC2626" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="30" y="160" width="160" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="110.0" y="187.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">CPU</text>
+<text x="110.0" y="204.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">page 5, offset 40</text>
+<rect x="290" y="95" width="190" height="120" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="385.0" y="132.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">TLB</text>
+<text x="385.0" y="150.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">2 → 9</text>
+<text x="385.0" y="168.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">5 → 12</text>
+<text x="385.0" y="186.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">8 → 3</text>
+<rect x="290" y="280" width="190" height="90" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="385.0" y="320.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Page table in RAM</text>
+<text x="385.0" y="337.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">all pages of the process</text>
+<rect x="740" y="160" width="210" height="64" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="845.0" y="187.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">RAM</text>
+<text x="845.0" y="204.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">frame 12, offset 40</text>
+<rect x="510" y="345" width="460" height="66" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="520" y="373.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Effective access time (TLB 1 ns, RAM 100 ns, 98% hits)</text>
+<text x="520" y="390.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">0.98 × (1 + 100) + 0.02 × (1 + 100 + 100) = 103 ns</text>
+<polyline points="193.0,180.8 287.0,168.2" fill="none" stroke="#545B64" stroke-width="2.2" marker-end="url(#arrg)"/>
+<rect x="219.0" y="164.5" width="42.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="240.0" y="179.5090909090909" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">① ask</text>
+<polyline points="483.0,162.9 737.0,183.3" fill="none" stroke="#16A34A" stroke-width="2.8" marker-end="url(#arrg)"/>
+<rect x="576.2" y="163.1" width="67.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="610.0" y="178.09782608695653" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">② hit: 12</text>
+<text x="395" y="252" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="start">miss</text>
+<text x="655" y="317" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#DC2626" text-anchor="middle">one extra memory access, then remember it in the TLB</text>
+<text x="250" y="400" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="middle">Without a TLB: 100 + 100 = 200 ns</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
