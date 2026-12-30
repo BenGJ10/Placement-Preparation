@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="369" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The largest rectangle</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">2 1 5 6 2 3. For the bar of height 5: how far does it reach to the left and to the right?</text>
+<polyline points="72.0,300.0 532.0,300.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="228.0,140.0 376.0,140.0" fill="none" stroke="#16A34A" stroke-width="3" stroke-linejoin="round"/>
+<rect x="80" y="236" width="74" height="64" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="117.0" y="272.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="154" y="268" width="74" height="32" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="191.0" y="288.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="228" y="140" width="74" height="160" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="265.0" y="224.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="302" y="108" width="74" height="192" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="339.0" y="208.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="376" y="236" width="74" height="64" rx="7" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.4"/>
+<text x="413.0" y="272.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="450" y="204" width="74" height="96" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="487.0" y="256.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="600" y="90" width="375" height="200" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="610" y="115.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">The bar with height 5 (index 2)</text>
+<text x="610" y="135.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">left: first smaller bar is index 1</text>
+<text x="610" y="155.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">right: first smaller bar is index 4</text>
+<text x="610" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="610" y="195.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">width = 4 − 1 − 1 = 2</text>
+<text x="610" y="215.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">area = 5 · 2 = 10</text>
+<text x="610" y="235.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="610" y="255.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Both borders are known at the moment</text>
+<text x="610" y="275.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">in which the bar leaves the stack.</text>
+<text x="117.0" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">index 0</text>
+<text x="191.0" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">index 1</text>
+<text x="265.0" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">index 2</text>
+<text x="339.0" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">index 3</text>
+<text x="413.0" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">index 4</text>
+<text x="487.0" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">index 5</text>
+<text x="302" y="96" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#166534" text-anchor="middle">5 · 2 = 10</text>
+<text x="988" y="361" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
