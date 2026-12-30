@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Two independent lists</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Rao teaches 2 subjects and speaks 2 languages. The two have nothing to do with each other.</text>
+<polyline points="375.0,210.0 470.0,210.0" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="50" y="125" width="90" height="34" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="95.0" y="147.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">teacher</text>
+<rect x="140" y="125" width="100" height="34" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="190.0" y="147.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">subject</text>
+<rect x="240" y="125" width="100" height="34" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="290.0" y="147.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">language</text>
+<rect x="50" y="159" width="90" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="95.0" y="181.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="140" y="159" width="100" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="190.0" y="181.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="240" y="159" width="100" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="290.0" y="181.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">English</text>
+<rect x="50" y="193" width="90" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="95.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="140" y="193" width="100" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="190.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="240" y="193" width="100" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="290.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Hindi</text>
+<rect x="50" y="227" width="90" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="95.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="140" y="227" width="100" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="190.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">OS</text>
+<rect x="240" y="227" width="100" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="290.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">English</text>
+<rect x="50" y="261" width="90" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="95.0" y="283.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="140" y="261" width="100" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="190.0" y="283.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">OS</text>
+<rect x="240" y="261" width="100" height="34" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="290.0" y="283.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">Hindi</text>
+<rect x="500" y="125" width="90" height="34" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="545.0" y="147.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">teacher</text>
+<rect x="590" y="125" width="100" height="34" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="640.0" y="147.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">subject</text>
+<rect x="500" y="159" width="90" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545.0" y="181.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="590" y="159" width="100" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="640.0" y="181.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="500" y="193" width="90" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="590" y="193" width="100" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="640.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">OS</text>
+<rect x="750" y="125" width="90" height="34" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="795.0" y="147.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">teacher</text>
+<rect x="840" y="125" width="100" height="34" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="890.0" y="147.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">language</text>
+<rect x="750" y="159" width="90" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="795.0" y="181.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="840" y="159" width="100" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="890.0" y="181.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">English</text>
+<rect x="750" y="193" width="90" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="795.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="840" y="193" width="100" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="890.0" y="215.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Hindi</text>
+<rect x="750" y="227" width="90" height="34" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="795.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Rao</text>
+<rect x="840" y="227" width="100" height="34" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="890.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Tamil</text>
+<text x="50" y="117" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">one table: 2 × 2 rows</text>
+<text x="195" y="325" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">Tamil is added: two new rows</text>
+<text x="422" y="198" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">4NF</text>
+<text x="500" y="117" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">teaches</text>
+<text x="750" y="117" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">speaks</text>
+<text x="720" y="325" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">Tamil is added: one new row</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
