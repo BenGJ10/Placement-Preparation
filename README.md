@@ -68,7 +68,7 @@ Topic-by-topic checklists: **[DBMS](DBMS/DBMS%20Roadmap.md)** · **[Operating Sy
 | 1 | **[Object-Oriented Programming](OOPs/README.md)** | Inheritance, polymorphism, virtual functions, abstract classes, C++ keywords, smart pointers, SOLID | 18 | 🔄 |
 | 2 | **[Data Structures and Algorithms](DSA/README.md)** | Array patterns, linked lists, searching, sorting, recursion, trees, graphs, dynamic programming | 43 | 🔄 |
 | 3 | **[Database Management Systems](DBMS/README.md)** | ER and relational models, keys, SQL, joins, indexes, normalization, ACID, concurrency control | 43 | 🔄 |
-| 4 | **[Operating Systems](Operating%20Systems/README.md)** | Processes, scheduling, synchronization, deadlocks, paging, segmentation, virtual memory | 51 | 🔄 |
+| 4 | **[Operating Systems](Operating%20Systems/README.md)** | Processes, threads, scheduling, synchronization, deadlocks, paging, virtual memory, file systems, disk scheduling | 57 | ✅ |
 | 5 | **[Computer Networks](Computer%20Networks/README.md)** | OSI and TCP/IP, framing and error control, addressing, subnetting, routing, NAT, TCP and UDP, DNS, HTTP/HTTPS, email, SSH | 34 | ✅ |
 | 6 | **[System Design](https://github.com/BenGJ10/System-Design-Principles)** | Scalability, databases, caching, messaging, reliability, case studies | 50 | [**↗**](https://github.com/BenGJ10/System-Design-Principles) |
 
