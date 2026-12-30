@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Union-Find: who is your leader?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each group is a tree. The node at the top is the leader.</text>
+<rect x="15" y="72" width="480" height="295" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="25" y="90" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">unite(A, D): the smaller group goes below the larger one</text>
+<rect x="505" y="72" width="480" height="295" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="515" y="90" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">find(F): afterwards, the path is shorter</text>
+<polyline points="95.1,202.7 133.5,158.8" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="204.9,202.7 166.5,158.8" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="380.0,277.0 380.0,245.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="358.3,212.4 173.6,148.2" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="570.0,174.0 570.0,153.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="570.0,239.0 570.0,218.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="570.0,304.0 570.0,283.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="625.0,225.0 700.0,225.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="783.5,213.9 835.2,152.6" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="850.0,209.0 850.0,158.0" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="916.5,213.9 864.8,152.6" fill="none" stroke="#64748B" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<ellipse cx="150.0" cy="140.0" rx="23.0" ry="23.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="150.0" y="145.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="80.0" cy="220.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="80.0" y="225.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<ellipse cx="220.0" cy="220.0" rx="23.0" ry="23.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="220.0" y="225.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<ellipse cx="380.0" cy="220.0" rx="23.0" ry="23.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="380.0" y="225.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="380.0" cy="300.0" rx="23.0" ry="23.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="380.0" y="305.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">E</text>
+<ellipse cx="570.0" cy="130.0" rx="21.0" ry="21.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="570.0" y="135.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="570.0" cy="195.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="570.0" y="200.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="570.0" cy="260.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="570.0" y="265.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">E</text>
+<ellipse cx="570.0" cy="325.0" rx="21.0" ry="21.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="570.0" y="330.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">F</text>
+<ellipse cx="850.0" cy="135.0" rx="21.0" ry="21.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="850.0" y="140.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">A</text>
+<ellipse cx="770.0" cy="230.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="770.0" y="235.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">D</text>
+<ellipse cx="850.0" cy="230.0" rx="21.0" ry="21.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="850.0" y="235.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">E</text>
+<ellipse cx="930.0" cy="230.0" rx="21.0" ry="21.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="930.0" y="235.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">F</text>
+<text x="182" y="128" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="start">leader (3 nodes)</text>
+<text x="330" y="180" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#9A3412" text-anchor="start">leader (2 nodes)</text>
+<text x="850" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">Next time, one step is enough.</text>
+<text x="850" y="322" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle">(complete compression)</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
