@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Inside a Process Control Block</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Everything the kernel must remember about a process while it is not running.</text>
+<rect x="570" y="190" width="400" height="247" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="580" y="208" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">The process table and the queues hold PCBs</text>
+<rect x="30" y="85" width="160" height="44" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="110.0" y="111.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Identification</text>
+<rect x="190" y="85" width="330" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="111.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">PID 4210, parent PID 1822, user ben</text>
+<rect x="30" y="129" width="160" height="44" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="110.0" y="155.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">State</text>
+<rect x="190" y="129" width="330" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="155.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Ready</text>
+<rect x="30" y="173" width="160" height="44" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="110.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Program counter</text>
+<rect x="190" y="173" width="330" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">0x4011B6: the next instruction</text>
+<rect x="30" y="217" width="160" height="44" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="110.0" y="243.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">CPU registers</text>
+<rect x="190" y="217" width="330" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="243.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">stack pointer, general registers, flags</text>
+<rect x="30" y="261" width="160" height="44" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="110.0" y="287.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Scheduling</text>
+<rect x="190" y="261" width="330" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="287.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">priority 20, CPU time used, queue pointers</text>
+<rect x="30" y="305" width="160" height="44" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="110.0" y="331.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Memory</text>
+<rect x="190" y="305" width="330" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="331.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">address of the page table, limits</text>
+<rect x="30" y="349" width="160" height="44" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="110.0" y="375.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Open files, I/O</text>
+<rect x="190" y="349" width="330" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="375.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">0 keyboard, 1 screen, 3 notes.txt</text>
+<rect x="30" y="393" width="160" height="44" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="110.0" y="419.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Accounting</text>
+<rect x="190" y="393" width="330" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="200" y="419.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">start time, limits</text>
+<rect x="570" y="85" width="400" height="84" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="580" y="105.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Saved at every context switch</text>
+<text x="580" y="122.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Program counter and registers: with these, the process</text>
+<text x="580" y="139.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">continues at exactly the same instruction, as if nothing</text>
+<text x="580" y="156.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">had happened.</text>
+<rect x="690" y="225" width="70" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="725.0" y="241.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2</text>
+<text x="725.0" y="258.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">PCB</text>
+<rect x="780" y="225" width="70" height="42" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="815.0" y="241.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P4</text>
+<text x="815.0" y="258.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">PCB</text>
+<rect x="870" y="225" width="70" height="42" rx="7" fill="#FCE7F3" stroke="#EC4899" stroke-width="1.4"/>
+<text x="905.0" y="241.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P5</text>
+<text x="905.0" y="258.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">PCB</text>
+<rect x="690" y="293" width="70" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="725.0" y="309.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<text x="725.0" y="326.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">PCB</text>
+<rect x="690" y="361" width="70" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="725.0" y="377.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P3</text>
+<text x="725.0" y="394.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">PCB</text>
+<polyline points="763.0,246.0 777.0,246.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="853.0,246.0 867.0,246.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<text x="275" y="460" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Linux calls this structure task_struct.</text>
+<text x="585" y="251" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Ready queue</text>
+<text x="585" y="319" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Disk queue</text>
+<text x="585" y="387" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Running</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
