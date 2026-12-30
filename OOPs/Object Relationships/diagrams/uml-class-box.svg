@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">One class in UML</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Three parts: name, fields, methods.</text>
+<polyline points="265.0,102.0 336.0,102.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="265.0,160.0 336.0,160.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="265.0,225.0 336.0,225.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="340" y="85" width="330" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="505.0" y="106.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Account</text>
+<rect x="340" y="117" width="330" height="69" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="350" y="137.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">- balance : double</text>
+<text x="350" y="156.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"># owner : String</text>
+<text x="350" y="175.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~ count : int  {static}</text>
+<rect x="340" y="186" width="330" height="50" rx="7" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="350" y="206.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ deposit(amount : double)</text>
+<text x="350" y="225.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+ getBalance() : double</text>
+<rect x="715" y="85" width="250" height="160" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="725" y="101.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">The signs</text>
+<text x="725" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"></text>
+<text x="725" y="135.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">+   public</text>
+<text x="725" y="152.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">#   protected</text>
+<text x="725" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">~   package (no keyword)</text>
+<text x="725" y="186.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">−   private</text>
+<text x="725" y="203.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"></text>
+<text x="725" y="220.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Static members are underlined</text>
+<text x="725" y="237.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">or marked with {static}.</text>
+<text x="60" y="102" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="start">Name</text>
+<text x="60" y="120" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">for an interface or abstract class</text><text x="60" y="135" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">with «interface» or «abstract»</text>
+<text x="60" y="160" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="start">Fields</text>
+<text x="60" y="178" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">name : type</text>
+<text x="60" y="225" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="start">Methods</text>
+<text x="60" y="243" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">name(parameters) : return type</text>
+<text x="500" y="295" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Leave out what isn't important for your question, for example simple getters.</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
