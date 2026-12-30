@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="349" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Which level for which task?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">From left to right: more protection, but more waiting or repeating.</text>
+<polyline points="50.0,310.0 950.0,310.0" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="50" y="85" width="280" height="76" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="190.0" y="108.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Read Committed</text>
+<text x="190.0" y="128.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">new snapshot for</text>
+<text x="190.0" y="148.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">each command</text>
+<rect x="50" y="175" width="280" height="105" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="190.0" y="213.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Normal web application,</text>
+<text x="190.0" y="232.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">plus FOR UPDATE</text>
+<text x="190.0" y="251.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">for single rows</text>
+<rect x="360" y="85" width="280" height="76" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="500.0" y="108.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Repeatable Read</text>
+<text x="500.0" y="128.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">one snapshot for the</text>
+<text x="500.0" y="148.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">whole transaction</text>
+<rect x="360" y="175" width="280" height="105" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="213.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Report with several</text>
+<text x="500.0" y="232.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">queries that must</text>
+<text x="500.0" y="251.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">fit together</text>
+<rect x="670" y="85" width="280" height="76" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="810.0" y="108.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Serializable</text>
+<text x="810.0" y="128.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">as if one after</text>
+<text x="810.0" y="148.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">another</text>
+<rect x="670" y="175" width="280" height="105" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="810.0" y="213.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Rules over several rows:</text>
+<text x="810.0" y="232.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">"at least one doctor</text>
+<text x="810.0" y="251.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">on call"</text>
+<text x="500" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle">more protection</text>
+<text x="988" y="341" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
