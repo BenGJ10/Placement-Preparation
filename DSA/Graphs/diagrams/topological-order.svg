@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Getting dressed in the right order</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">If you arrange the nodes in topological order, all arrows point to the right.</text>
+<polyline points="110.0,168.0 110.0,100.0 900.0,100.0 900.0,168.0" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="270.0,168.0 270.0,140.0 560.0,140.0 560.0,168.0" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="590.0,168.0 590.0,128.0 880.0,128.0 880.0,168.0" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="580.0,217.0 580.0,240.0 720.0,240.0 720.0,219.0" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="420.0,217.0 420.0,262.0 755.0,262.0 755.0,219.0" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="40" y="170" width="118" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="99.0" y="198.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">socks</text>
+<rect x="200" y="170" width="118" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="259.0" y="198.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">underwear</text>
+<rect x="360" y="170" width="118" height="46" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="419.0" y="198.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">shirt</text>
+<rect x="520" y="170" width="118" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="579.0" y="198.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">trousers</text>
+<rect x="680" y="170" width="118" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="739.0" y="198.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">belt</text>
+<rect x="840" y="170" width="118" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="899.0" y="198.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">shoes</text>
+<text x="500" y="308" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Green nodes need nothing before them. Other orders are possible too, such as shirt first.</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

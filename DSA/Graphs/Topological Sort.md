@@ -1,322 +1,271 @@
-# Topological Sort and Kahn’s Algorithm
+# Topological Sort
 
-## What Is a Topological Ordering?
-
-A **topological order** of a directed graph is a **linear ordering of vertices** such that:
-
-> For every directed edge `u → v`, vertex `u` appears **before** vertex `v` in the ordering.
-
-This ordering represents **dependency constraints**:
-
-* `u` must be completed before `v`
-* `v` depends on `u`
+> **TL;DR:** An order of the nodes in which each edge points **forwards**: everything that is required comes first. This only works in a **directed graph without cycles (DAG)**. Two methods, both O(V + E): **Kahn** (repeatedly take a node with no open requirements) and **DFS** (reverse the order of finishing). Kahn detects cycles on the side: if nodes are left over, there is one.
 
 ---
 
-## What Is Topological Sort?
+## 1. The Problem
 
-**Topological Sort** is an algorithmic process that produces a valid topological ordering of a graph **if and only if** the graph is a **Directed Acyclic Graph (DAG)**.
+In the morning: first underwear, then trousers, then shoes. Socks before shoes. The shirt at any time. There are several valid orders, but not all are possible.
 
-If the graph contains a cycle:
+![The same graph, arranged so that all arrows point to the right](diagrams/topological-order.svg)
 
-* No valid topological ordering exists
-* Topological sort must fail
+<sub>Editable source: [`topological-order.drawio`](diagrams/topological-order.drawio)</sub>
 
-This property is frequently used for **cycle detection**.
+The same problem: courses with prerequisites, compiling programs (`make`), installing packages, the calculation of cells in a spreadsheet, tasks in a project.
 
----
-
-## Where Topological Sort Is Used (Very Important)
-
-Topological sort models **real-world dependency systems**:
-
-* Task scheduling
-* Course prerequisites
-* Build systems (Maven, Gradle)
-* Package dependency resolution
-* Job pipelines and workflows
-* Backend service startup ordering
-
-Interviewers often test whether you can **recognize DAG problems**.
+**Why no cycles?** If A requires B and B requires A, nobody can begin.
 
 ---
 
-## DAG Requirement ⭐️
+## 2. Kahn's Algorithm
 
-Topological sorting is **only defined for Directed Acyclic Graphs**.
+1. Count for each node how many edges arrive (**in-degree** = open requirements).
+2. All nodes with in-degree 0 go into a queue. They can begin immediately.
+3. Take one, append it to the result, and reduce the in-degree of its successors. If one reaches 0, it goes into the queue.
 
-* Directed → dependencies have direction
-* Acyclic → no circular dependencies
+![In each step, a node without open requirements is removed](diagrams/kahn-steps.svg)
 
-If a cycle exists, topological sort is impossible.
-
----
-
-## Two Ways to Perform Topological Sort
-
-1. **DFS-based Topological Sort**
-2. **BFS-based Topological Sort (Kahn’s Algorithm)**
-
-Both produce valid orderings but use different mechanisms.
-
----
-
-## DFS-Based Topological Sort
-
-### Core Idea
-
-DFS-based topological sort relies on **post-order traversal**.
-
-A node is added to the ordering **after all its dependencies are processed**.
-
----
-
-## Algorithm Intuition
-
-1. Perform DFS for each unvisited node
-2. After exploring all neighbors of a node, push it onto a stack
-3. Reverse the stack to get topological order
-
-This works because deeper dependencies finish first.
-
----
-
-## DFS Topological Sort Implementation (C++)
+<sub>Editable source: [`kahn-steps.drawio`](diagrams/kahn-steps.drawio)</sub>
 
 ```cpp
-#include <bits/stdc++.h>
-using namespace std;
-
-void dfs(int node, vector<vector<int>>& adj,
-         vector<bool>& visited, stack<int>& st) {
-    visited[node] = true;
-
-    for (int nei : adj[node]) {
-        if (!visited[nei]) {
-            dfs(nei, adj, visited, st);
-        }
+vector<int> topologicalSort(int n, const vector<pair<int, int>>& edges) {   // (before, after)
+    vector<vector<int>> next(n);
+    vector<int> open(n, 0);
+    for (auto [a, b] : edges) { next[a].push_back(b); open[b]++; }
+    queue<int> ready;
+    for (int v = 0; v < n; v++) if (open[v] == 0) ready.push(v);
+    vector<int> order;
+    while (!ready.empty()) {
+        int v = ready.front(); ready.pop();
+        order.push_back(v);
+        for (int w : next[v])
+            if (--open[w] == 0) ready.push(w);          // all requirements fulfilled
     }
-    st.push(node);
+    if (order.size() < n) return {};                    // the rest is in or behind a cycle
+    return order;
 }
+```
 
-vector<int> topoSortDFS(int n, vector<vector<int>>& adj) {
-    vector<bool> visited(n, false);
-    stack<int> st;
+```cpp
+for (int v : topologicalSort(6, {{5, 2}, {5, 0}, {4, 0}, {4, 1}, {2, 3}, {3, 1}}))
+    cout << v << " ";
+cout << "\n" << topologicalSort(2, {{0, 1}, {1, 0}}).size() << "\n";
+```
 
-    for (int i = 0; i < n; i++) {
-        if (!visited[i]) {
-            dfs(i, adj, visited, st);
-        }
+```text
+4 5 2 0 3 1 
+0
+```
+
+**Why does this detect cycles?** Every node in a cycle waits for its predecessor in the cycle. None of them ever reaches 0. So they never get into the result.
+
+**Course Schedule:** `prerequisites = [a, b]` means "b before a", so the edge goes from b to a. This is often mixed up.
+
+---
+
+## 3. With DFS
+
+A node is **finished** when everything after it is finished. So the node that finishes last belongs at the front:
+
+```cpp
+bool visit(const vector<vector<int>>& g, int v, vector<int>& colour, vector<int>& done) {
+    colour[v] = 1;
+    for (int w : g[v]) {
+        if (colour[w] == 1) return false;               // cycle
+        if (colour[w] == 0 && !visit(g, w, colour, done)) return false;
     }
-
-    vector<int> topo;
-    while (!st.empty()) {
-        topo.push_back(st.top());
-        st.pop();
-    }
-    return topo;
+    colour[v] = 2;
+    done.push_back(v);                              // everything after v is already in the list
+    return true;
 }
+vector<int> topologicalDfs(const vector<vector<int>>& g) {
+    vector<int> colour(g.size(), 0), done;
+    for (int v = 0; v < g.size(); v++)
+        if (colour[v] == 0 && !visit(g, v, colour, done)) return {};
+    reverse(done.begin(), done.end());
+    return done;
+}
+```
+
+| | Kahn | DFS |
+|---|---|---|
+| Tool | In-degrees + queue | Three colours + recursion |
+| Cycle | Nodes are left over | Edge to a grey node |
+| Smallest order alphabetically | ✓ with a priority queue | ✗ |
+| Steps that can be done in parallel | ✓ one wave = one step | ✗ |
+| Risk | None | Deep recursion |
+
+In interviews, Kahn is usually easier to explain.
+
+---
+
+## 4. Applications
+
+### How many semesters are needed at least?
+
+Take as many courses as you like at the same time, if the prerequisites are fulfilled. Process Kahn **in waves** (like BFS). The number of waves is the length of the longest chain:
+
+```cpp
+int minSemesters(int n, const vector<pair<int, int>>& edges) {
+    vector<vector<int>> next(n);
+    vector<int> open(n, 0);
+    for (auto [a, b] : edges) { next[a].push_back(b); open[b]++; }
+    vector<int> wave;
+    for (int v = 0; v < n; v++) if (!open[v]) wave.push_back(v);
+    int semesters = 0, done = 0;
+    while (!wave.empty()) {
+        semesters++;
+        vector<int> following;
+        for (int v : wave) {
+            done++;
+            for (int w : next[v]) if (--open[w] == 0) following.push_back(w);
+        }
+        wave = following;
+    }
+    return done == n ? semesters : -1;
+}
+```
+
+### Longest or shortest path in a DAG
+
+In topological order, every node is finished before anyone needs it. So one pass is sufficient, even with **negative** weights: O(V + E).
+
+```cpp
+vector<long long> longestPaths(int n, const vector<array<int, 3>>& edges, int start) {
+    vector<vector<pair<int, int>>> g(n);
+    vector<pair<int, int>> plain;
+    for (auto [a, b, w] : edges) { g[a].push_back({b, w}); plain.push_back({a, b}); }
+    vector<long long> best(n, LLONG_MIN);
+    best[start] = 0;
+    for (int v : topologicalSort(n, plain)) {
+        if (best[v] == LLONG_MIN) continue;             // not reachable
+        for (auto [w, len] : g[v]) best[w] = max(best[w], best[v] + len);
+    }
+    return best;
+}
+```
+
+In a general graph, the longest path is NP-hard. In a DAG, it's easy. In project planning, it's called the **critical path**.
+
+### Alien Dictionary
+
+*Words are sorted according to an unknown alphabet. Which one?* Compare neighbouring words. The first differing letter gives an edge. Then sort topologically:
+
+```cpp
+string alienOrder(const vector<string>& words) {
+    map<char, set<char>> next;
+    map<char, int> open;
+    for (auto& w : words) for (char c : w) open[c] = 0;
+    for (int i = 0; i + 1 < words.size(); i++) {
+        const string &a = words[i], &b = words[i + 1];
+        int k = 0;
+        while (k < a.size() && k < b.size() && a[k] == b[k]) k++;
+        if (k == b.size() && a.size() > b.size()) return "";    // "abc" before "ab": impossible
+        if (k < a.size() && k < b.size() && next[a[k]].insert(b[k]).second) open[b[k]]++;
+    }
+    string order;
+    queue<char> q;
+    for (auto [c, n] : open) if (n == 0) q.push(c);
+    for (; !q.empty(); q.pop()) {
+        order += q.front();
+        for (char d : next[q.front()]) if (--open[d] == 0) q.push(d);
+    }
+    return order.size() == open.size() ? order : "";
+}
+```
+
+```cpp
+cout << alienOrder({"wrt", "wrf", "er", "ett", "rftt"}) << "\n";
+```
+
+```text
+wertf
 ```
 
 ---
 
-## Limitations of DFS Toposort
+## 5. Is the Order Unique?
 
-* Does **not directly detect cycles**
-* Requires additional recursion-stack tracking
-* Risk of stack overflow for deep graphs
+Only if the queue never contains more than one node. Then every node has an edge to the next one, and there is a path through all of them.
 
 ---
 
-## Kahn’s Algorithm (BFS-Based Topological Sort)
+## Common Mistakes
 
-### Definition
-
-**Kahn’s Algorithm** is a BFS-based algorithm that constructs a topological ordering by repeatedly removing nodes with **zero in-degree**.
-
-It is also a **cycle detection algorithm**.
-
----
-
-## Core Intuition
-
-* Nodes with **in-degree 0** have no dependencies
-* Such nodes can be safely placed in the ordering
-* Removing them reduces in-degree of dependent nodes
-
-If at any point:
-
-* No node has in-degree 0
-* And unprocessed nodes remain → cycle exists
+| Mistake | Better |
+|---|---|
+| Edge in the wrong direction | From the requirement to what follows |
+| Not checking for a cycle | `order.size() < n` |
+| DFS order not reversed | The last one finished comes first |
+| Duplicate edges with Alien Dictionary | Increase the in-degree only for new edges |
 
 ---
 
-## Algorithm Steps
+## Practice
 
-1. Compute in-degree of every node
-2. Push all nodes with in-degree 0 into a queue
-3. While queue is not empty:
+| # | Problem | Difficulty |
+|--:|---|---|
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium |
+| 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium |
+| 310 | [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/) | Medium |
+| 444 | [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/) 🔒 | Medium |
+| 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Medium |
+| 1136 | [Parallel Courses](https://leetcode.com/problems/parallel-courses/) 🔒 | Medium |
+| 2115 | [Find All Possible Recipes from Given Supplies](https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/) | Medium |
+| 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) 🔒 | Hard |
+| 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard |
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard |
+| 2050 | [Parallel Courses III](https://leetcode.com/problems/parallel-courses-iii/) | Hard |
 
-   * Pop node
-   * Add to ordering
-   * Reduce in-degree of neighbors
-   * Push neighbors whose in-degree becomes 0
-4. If processed nodes < total nodes → cycle exists
-
----
-
-## Kahn’s Algorithm Implementation (C++)
-
-```cpp
-#include <bits/stdc++.h>
-using namespace std;
-
-vector<int> kahnTopoSort(int n, vector<vector<int>>& adj) {
-    vector<int> indegree(n, 0);
-
-    for (int u = 0; u < n; u++) {
-        for (int v : adj[u]) {
-            indegree[v]++;
-        }
-    }
-
-    queue<int> q;
-    for (int i = 0; i < n; i++) {
-        if (indegree[i] == 0)
-            q.push(i);
-    }
-
-    vector<int> topo;
-    while (!q.empty()) {
-        int node = q.front();
-        q.pop();
-        topo.push_back(node);
-
-        for (int nei : adj[node]) {
-            indegree[nei]--;
-            if (indegree[nei] == 0) {
-                q.push(nei);
-            }
-        }
-    }
-
-    if (topo.size() != n) {
-        cout << "Cycle detected\n";
-    }
-
-    return topo;
-}
-```
+🔒 = needs a LeetCode subscription
 
 ---
 
-## Why Kahn’s Algorithm Is Preferred in Interviews ⭐️
+## Key Takeaways
 
-* Explicitly models **dependencies**
-* Naturally detects cycles
-* Avoids deep recursion
-* Easier to reason and debug
+- Only in directed graphs without cycles.
 
-Many interviewers prefer Kahn’s over DFS.
+- Kahn: in-degree 0 is ready. Left-over nodes mean a cycle.
 
----
+- DFS: order of finishing, reversed.
 
-## Cycle Detection Using Topological Sort
-
-### Key Rule
-
-> If topological sort processes **fewer than V nodes**, the graph contains a cycle.
-
-This rule is often tested directly.
+- In waves: smallest number of steps. In a DAG, the longest path is easy.
 
 ---
 
-## DFS vs Kahn’s Algorithm 
+## Test yourself
 
-| Aspect                | DFS Toposort       | Kahn’s Algorithm |
-| --------------------- | ------------------ | ---------------- |
-| Approach              | DFS + stack        | BFS + in-degree  |
-| Cycle detection       | Extra logic needed | Built-in         |
-| Recursion             | Yes                | No               |
-| Ease of understanding | Moderate           | High             |
-| Interview preference  | Medium             | High             |
+<details>
+<summary>1. Why does a topological order exist only for a DAG?</summary>
 
----
+In a cycle, each node would have to come before the others, and that's a contradiction.
+</details>
 
-## Common Interview Pitfalls
+<details>
+<summary>2. How does Kahn's algorithm detect a cycle?</summary>
 
-* Attempting to topologically sort an undirected graph
-* Forgetting that cycles invalidate toposort
-* Incorrect in-degree calculation
-* Pushing nodes multiple times into queue
-* Confusing BFS traversal with Kahn’s algorithm
+Fewer than V nodes are in the result, because nodes in a cycle never reach in-degree 0.
+</details>
 
----
+<details>
+<summary>3. Why is the DFS order reversed?</summary>
 
-## Interview Questions
+A node is finished only after all its successors. So the last one finished belongs at the front.
+</details>
 
-### Q1. Why is topological sort only possible for DAGs?
+<details>
+<summary>4. How do you get the alphabetically smallest order?</summary>
 
-**Answer:**
-Because cycles introduce circular dependencies, making it impossible to order nodes linearly.
+Kahn with a priority queue (min-heap) instead of the queue.
+</details>
 
----
+<details>
+<summary>5. Why is the longest path in a DAG easy?</summary>
 
-### Q2. How does Kahn’s algorithm detect cycles?
-
-**Answer:**
-If after processing all nodes with in-degree zero, some nodes remain unprocessed, a cycle exists.
+In topological order, all predecessors are finished when it is a node's turn, so one pass is enough.
+</details>
 
 ---
 
-### Q3. Can multiple topological orders exist?
-
-**Answer:**
-Yes. If multiple nodes have in-degree zero at the same time, different valid orderings are possible.
-
----
-
-### Q4. Difference between BFS traversal and Kahn’s algorithm?
-
-**Answer:**
-Kahn’s algorithm uses in-degree constraints, not simple adjacency traversal.
-
----
-
-### Q5. When would you prefer DFS toposort?
-
-**Answer:**
-When recursion is acceptable and cycle detection is not required explicitly.
-
----
-
-## LeetCode Problems to Practice (Toposort)
-
-1. [Course Schedule](https://leetcode.com/problems/course-schedule/)
-2. [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)
-3. [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)
-4. [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/)
-5. [Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/)
-6. [Parallel Courses](https://leetcode.com/problems/parallel-courses/)
-7. [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/)
-8. [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/)
-9. [Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions/)
-10. [Largest Color Value in a Directed Graph](https://leetcode.com/problems/largest-color-value-in-a-directed-graph/)
-
-These problems cover **basic DAG ordering, cycle detection, and real dependency graphs**.
-
----
-
-## Summary
-
-* Topological sort orders nodes based on **dependencies**
-
-* Works **only on DAGs**
-
-* DFS and Kahn’s are two valid approaches
-
-* Kahn’s algorithm is preferred for **cycle detection**
-
-* Critical for scheduling, prerequisites, and backend workflows
-
----
+[← Prev: Depth First Search](Depth%20First%20Search.md) · [Subject index](../README.md) · [Next: Shortest Path Algos →](Shortest%20Path%20Algos.md)
