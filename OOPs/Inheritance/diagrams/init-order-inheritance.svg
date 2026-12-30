@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="299" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The complete order for new Child()</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Static parts run once per class. The rest is repeated for every object.</text>
+<rect x="25" y="75" width="300" height="180" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Once, at the first use</text>
+<rect x="345" y="75" width="630" height="180" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="355" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">For every object</text>
+<polyline points="168.0,170.0 184.0,170.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="495.0,170.0 511.0,170.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="647.0,170.0 663.0,170.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="799.0,170.0 815.0,170.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="311.0,170.0 358.0,170.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="40" y="115" width="126" height="110" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="103.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">① Parent</text>
+<text x="103.0" y="165.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<text x="103.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">static fields</text>
+<text x="103.0" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">static blocks</text>
+<rect x="185" y="115" width="126" height="110" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="248.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">② Child</text>
+<text x="248.0" y="165.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<text x="248.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">static fields</text>
+<text x="248.0" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">static blocks</text>
+<rect x="360" y="115" width="134" height="110" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="427.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">③ Parent</text>
+<text x="427.0" y="165.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<text x="427.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">fields and</text>
+<text x="427.0" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">blocks</text>
+<rect x="512" y="115" width="134" height="110" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="579.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">④ Parent</text>
+<text x="579.0" y="165.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<text x="579.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">constructor</text>
+<text x="579.0" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">body</text>
+<rect x="664" y="115" width="134" height="110" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="731.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">⑤ Child</text>
+<text x="731.0" y="165.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<text x="731.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">fields and</text>
+<text x="731.0" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">blocks</text>
+<rect x="816" y="115" width="134" height="110" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="883.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">⑥ Child</text>
+<text x="883.0" y="165.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<text x="883.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">constructor</text>
+<text x="883.0" y="201.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">body</text>
+<text x="500" y="280" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">After ④, the parent is complete. The fields of the child still have their default values at that moment.</text>
+<text x="988" y="291" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

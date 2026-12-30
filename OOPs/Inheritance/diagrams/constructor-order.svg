@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="359" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">new Villa(): called upwards, executed downwards</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each constructor first calls the one above it.</text>
+<polyline points="300.0,166.0 300.0,104.0" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="700.0,104.0 700.0,166.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="300.0,230.0 300.0,168.0" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="700.0,168.0 700.0,230.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="300.0,294.0 300.0,232.0" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="700.0,232.0 700.0,294.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="330" y="78" width="340" height="48" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="107.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Object()</text>
+<rect x="330" y="142" width="340" height="48" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="500.0" y="161.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Building()</text>
+<text x="500.0" y="180.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">prints 1. foundation</text>
+<rect x="330" y="206" width="340" height="48" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="500.0" y="225.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">House()</text>
+<text x="500.0" y="244.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">prints 2. walls</text>
+<rect x="330" y="270" width="340" height="48" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="500.0" y="289.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Villa()</text>
+<text x="500.0" y="308.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">prints 3. swimming pool</text>
+<text x="288" y="139" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563EB" text-anchor="end">3. super()</text>
+<text x="712" y="139" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#16A34A" text-anchor="start">1. body is done</text>
+<text x="288" y="203" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563EB" text-anchor="end">2. super()</text>
+<text x="712" y="203" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#16A34A" text-anchor="start">2. body is done</text>
+<text x="288" y="267" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563EB" text-anchor="end">1. super()</text>
+<text x="712" y="267" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#16A34A" text-anchor="start">3. body is done</text>
+<text x="155" y="100" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#2563EB" text-anchor="middle">Calls go up</text>
+<text x="860" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#16A34A" text-anchor="middle">Bodies run on the way down</text>
+<text x="988" y="351" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
