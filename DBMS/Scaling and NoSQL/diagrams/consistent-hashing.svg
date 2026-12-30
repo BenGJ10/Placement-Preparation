@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Consistent hashing</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each key belongs to the next server clockwise. Server D is added.</text>
+<circle cx="250" cy="240" r="125" fill="none" stroke="#94A3B8" stroke-width="3"/>
+<circle cx="312.5" cy="131.74682452694515" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="370.74072828613356" cy="207.6476193621849" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="330.3484512108174" cy="335.75555538987226" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="282.35238063781514" cy="360.7407282861335" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="187.5" cy="348.25317547305485" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="132.53842240176147" cy="197.2474820842914" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="187.49999999999994" cy="131.7468245269452" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="740" cy="240" r="125" fill="none" stroke="#94A3B8" stroke-width="3"/>
+<circle cx="802.5" cy="131.74682452694515" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="860.7407282861335" cy="207.6476193621849" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="820.3484512108174" cy="335.75555538987226" r="8" fill="#FED7AA" stroke="#EA580C" stroke-width="2"/>
+<circle cx="772.3523806378151" cy="360.7407282861335" r="8" fill="#FED7AA" stroke="#EA580C" stroke-width="2"/>
+<circle cx="677.5" cy="348.25317547305485" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="622.5384224017614" cy="197.2474820842914" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="677.5" cy="131.7468245269452" r="8" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<polyline points="848.3,302.5 843.6,309.9 838.5,317.0 832.9,323.6 826.8,329.9 820.3,335.8 813.5,341.1 806.2,346.0 798.7,350.4 790.8,354.2 782.8,357.5 774.5,360.2 766.0,362.3 757.4,363.8 748.7,364.7 740.0,365.0" fill="none" stroke="#EA580C" stroke-width="7" stroke-linejoin="round"/>
+<rect x="228.0" y="97.0" width="44" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="250.0" y="121.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="336.25317547305485" y="284.5" width="44" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="358.25317547305485" y="308.6" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="119.7468245269452" y="284.50000000000006" width="44" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="141.7468245269452" y="308.6" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="718.0" y="97.0" width="44" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="740.0" y="121.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="826.2531754730549" y="284.5" width="44" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="848.2531754730549" y="308.6" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="609.7468245269451" y="284.50000000000006" width="44" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="631.7468245269451" y="308.6" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="718.0" y="347.0" width="44" height="36" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="740.0" y="371.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">D</text>
+<text x="250" y="245" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">Three servers</text>
+<text x="740" y="245" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">D is added</text>
+<text x="912" y="345" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle">Only these keys</text><text x="912" y="360" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle">move from C to D</text>
+<text x="500" y="412" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="middle">Circles = keys. All other keys stay where they are. With hash % n, almost all of them would move.</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
