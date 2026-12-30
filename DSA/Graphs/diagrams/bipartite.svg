@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="339" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Two colours, neighbours must differ</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Colour the neighbours alternately. It fails with a cycle of odd length.</text>
+<polyline points="277.0,117.0 326.6,166.6" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="328.0,202.0 278.4,251.6" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="243.0,253.0 193.4,203.4" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="192.0,168.0 241.6,118.4" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="759.4,114.1 799.8,143.5" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="813.4,181.6 798.0,229.0" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="766.0,253.8 716.0,253.8" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="682.6,230.9 667.2,183.5" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="678.6,144.6 719.0,115.3" fill="none" stroke="#DC2626" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="260.0" cy="100.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="260.0" y="106.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">0</text>
+<ellipse cx="345.0" cy="185.0" rx="24.0" ry="24.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="345.0" y="191.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="260.0" cy="270.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="260.0" y="276.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="175.0" cy="185.00000000000003" rx="24.0" ry="24.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="175.0" y="191.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="740.0" cy="100.0" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="740.0" y="106.1" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">0</text>
+<ellipse cx="820.839803885088" cy="158.73355547812946" rx="24.0" ry="24.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="820.839803885088" y="164.9" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">1</text>
+<ellipse cx="789.9617464448602" cy="253.76644452187054" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="789.9617464448602" y="259.9" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<ellipse cx="690.0382535551398" cy="253.76644452187054" rx="24.0" ry="24.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="690.0382535551398" y="259.9" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">3</text>
+<ellipse cx="659.160196114912" cy="158.7335554781295" rx="24.0" ry="24.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="659.160196114912" y="164.9" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">4</text>
+<text x="260" y="315" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle">4 nodes in a cycle: works</text>
+<text x="740" y="315" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle">5 nodes: 4 and 0 have the same colour</text>
+<text x="988" y="331" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
