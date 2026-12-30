@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Swapping: a whole process moves to disk and back</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">P2 waits for a key press. P4 needs memory now.</text>
+<polyline points="593.0,122.0 640.0,122.0 640.0,210.0 696.0,225.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="60" y="102" width="200" height="44" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="160.0" y="128.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Operating system</text>
+<rect x="60" y="146" width="200" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="160.0" y="178.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="60" y="202" width="200" height="70" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="160.0" y="241.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P2 (waiting)</text>
+<rect x="60" y="272" width="200" height="56" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="160.0" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P3</text>
+<rect x="700" y="102" width="200" height="44" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="800.0" y="128.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">Operating system</text>
+<rect x="700" y="146" width="200" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="800.0" y="178.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="700" y="202" width="200" height="70" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="800.0" y="241.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P4</text>
+<rect x="700" y="272" width="200" height="56" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="800.0" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">P3</text>
+<rect x="390" y="180" width="200" height="110" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="490.0" y="213.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Swap space on disk</text>
+<text x="490.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<text x="490.0" y="247.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">P2's complete memory</text>
+<text x="490.0" y="264.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">is saved here</text>
+<rect x="390" y="100" width="200" height="44" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="490.0" y="126.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">② P4 is loaded</text>
+<rect x="60" y="340" width="840" height="28" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="480.0" y="358.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Cost: 500 MB at 500 MB/s take 1 second in each direction. That is why modern systems move single pages, not whole processes.</text>
+<polyline points="263.0,236.4 387.0,235.6" fill="none" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arrg)"/>
+<rect x="288.0" y="226.0" width="74.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="325.0" y="241.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">① swap out</text>
+<polyline points="593.0,235.7 697.0,236.3" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="592.0" y="226.0" width="106.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="645.0" y="241.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">③ swap in later</text>
+<text x="160" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">RAM before</text>
+<text x="800" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">RAM after</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
