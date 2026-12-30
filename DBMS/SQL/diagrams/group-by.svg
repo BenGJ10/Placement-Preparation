@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">GROUP BY: each group becomes one row</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">SELECT dept_id, count(*), avg(salary) … GROUP BY dept_id</text>
+<polyline points="313.0,195.0 387.0,195.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="593.0,195.0 697.0,196.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="313.0,291.0 387.0,291.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="593.0,291.0 697.0,236.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="313.0,355.0 387.0,355.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="593.0,355.0 697.0,276.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="40" y="115" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="85.0" y="135.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="130" y="115" width="80" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="170.0" y="135.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept_id</text>
+<rect x="210" y="115" width="100" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="260.0" y="135.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">salary</text>
+<rect x="40" y="147" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="85.0" y="167.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="130" y="147" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="170.0" y="167.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="210" y="147" width="100" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="260.0" y="167.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">120000</text>
+<rect x="40" y="179" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="85.0" y="199.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="130" y="179" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="170.0" y="199.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="210" y="179" width="100" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="260.0" y="199.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">90000</text>
+<rect x="40" y="211" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="85.0" y="231.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="130" y="211" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="170.0" y="231.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="210" y="211" width="100" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="260.0" y="231.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">90000</text>
+<rect x="40" y="243" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="85.0" y="263.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Meera</text>
+<rect x="130" y="243" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="170.0" y="263.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="210" y="243" width="100" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="260.0" y="263.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">70000</text>
+<rect x="40" y="275" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="85.0" y="295.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Zoya</text>
+<rect x="130" y="275" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="170.0" y="295.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="210" y="275" width="100" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="260.0" y="295.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">60000</text>
+<rect x="40" y="307" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="85.0" y="327.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ravi</text>
+<rect x="130" y="307" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="170.0" y="327.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="210" y="307" width="100" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="260.0" y="327.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">50000</text>
+<rect x="40" y="339" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="85.0" y="359.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Farid</text>
+<rect x="130" y="339" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="170.0" y="359.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="210" y="339" width="100" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="260.0" y="359.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">55000</text>
+<rect x="390" y="150" width="200" height="90" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="490.0" y="190.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Group 1</text>
+<text x="490.0" y="208.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Asha, Ben, Kiran</text>
+<rect x="390" y="246" width="200" height="90" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="490.0" y="286.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Group 2</text>
+<text x="490.0" y="304.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">Meera, Zoya, Ravi</text>
+<rect x="390" y="342" width="200" height="26" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="490.0" y="359.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Group 3: Farid</text>
+<rect x="700" y="140" width="80" height="40" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="740.0" y="165.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dept_id</text>
+<rect x="780" y="140" width="70" height="40" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="815.0" y="165.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">count</text>
+<rect x="850" y="140" width="100" height="40" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="900.0" y="165.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">avg</text>
+<rect x="700" y="180" width="80" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="740.0" y="205.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="780" y="180" width="70" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="815.0" y="205.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="850" y="180" width="100" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="900.0" y="205.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">100000</text>
+<rect x="700" y="220" width="80" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="740.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="780" y="220" width="70" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="815.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="850" y="220" width="100" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="900.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">60000</text>
+<rect x="700" y="260" width="80" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="740.0" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="780" y="260" width="70" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="815.0" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="850" y="260" width="100" height="40" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="900.0" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">55000</text>
+<text x="40" y="107" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">employees</text>
+<text x="700" y="132" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">result</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

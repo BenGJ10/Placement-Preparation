@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">In 3NF, and still redundant</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">teacher → subject, but teacher isn't a key.</text>
+<polyline points="410.0,220.0 490.0,220.0" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="60" y="125" width="110" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="115.0" y="148.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">student</text>
+<rect x="170" y="125" width="110" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="225.0" y="148.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">subject</text>
+<rect x="280" y="125" width="110" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="335.0" y="148.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">teacher</text>
+<rect x="60" y="161" width="110" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="115.0" y="184.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="170" y="161" width="110" height="36" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="225.0" y="184.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="280" y="161" width="110" height="36" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="335.0" y="184.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Dr. Rao</text>
+<rect x="60" y="197" width="110" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="115.0" y="220.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="170" y="197" width="110" height="36" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="225.0" y="220.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="280" y="197" width="110" height="36" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="335.0" y="220.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Dr. Rao</text>
+<rect x="60" y="233" width="110" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="115.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="170" y="233" width="110" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="225.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="280" y="233" width="110" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="335.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Dr. Sen</text>
+<rect x="60" y="269" width="110" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="115.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="170" y="269" width="110" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="225.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">OS</text>
+<rect x="280" y="269" width="110" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="335.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Dr. Iyer</text>
+<rect x="520" y="125" width="110" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="575.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">teacher (PK)</text>
+<rect x="630" y="125" width="90" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="675.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">subject</text>
+<rect x="520" y="161" width="110" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="575.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Dr. Rao</text>
+<rect x="630" y="161" width="90" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="675.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="520" y="197" width="110" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="575.0" y="219.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Dr. Sen</text>
+<rect x="630" y="197" width="90" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="675.0" y="219.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="520" y="233" width="110" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="575.0" y="255.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Dr. Iyer</text>
+<rect x="630" y="233" width="90" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="675.0" y="255.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">OS</text>
+<rect x="760" y="125" width="100" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="810.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">student</text>
+<rect x="860" y="125" width="110" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="915.0" y="147.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">teacher</text>
+<rect x="760" y="161" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="810.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="860" y="161" width="110" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="915.0" y="183.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Dr. Rao</text>
+<rect x="760" y="197" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="810.0" y="219.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="860" y="197" width="110" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="915.0" y="219.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Dr. Rao</text>
+<rect x="760" y="233" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="810.0" y="255.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="860" y="233" width="110" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="915.0" y="255.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Dr. Sen</text>
+<rect x="760" y="269" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="810.0" y="291.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="860" y="269" width="110" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="915.0" y="291.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Dr. Iyer</text>
+<text x="60" y="117" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">3NF</text>
+<text x="225" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle">stored twice: Dr. Rao teaches DBMS</text>
+<text x="450" y="208" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#545B64" text-anchor="middle">BCNF</text>
+<text x="520" y="117" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">teachers</text>
+<text x="760" y="117" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">choices</text>
+<text x="745" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">stored once, but one rule can't be checked any more</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A, I and D protect C</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Consistency is the goal, the other three are the means.</text>
+<polyline points="140.0,220.0 380.0,148.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="380.0,220.0 460.0,148.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="620.0,220.0 540.0,148.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="860.0,220.0 620.0,148.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="330" y="85" width="340" height="60" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="500.0" y="110.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Consistency</text>
+<text x="500.0" y="131.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">the data obeys all rules</text>
+<rect x="30" y="220" width="220" height="64" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="140.0" y="247.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Atomicity</text>
+<text x="140.0" y="266.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">nothing half finished</text>
+<rect x="270" y="220" width="220" height="64" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="380.0" y="247.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Isolation</text>
+<text x="380.0" y="266.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">nobody interferes</text>
+<rect x="510" y="220" width="220" height="64" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="620.0" y="247.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Durability</text>
+<text x="620.0" y="266.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">nothing is lost</text>
+<rect x="750" y="220" width="220" height="64" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="860.0" y="247.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Your program</text>
+<text x="860.0" y="266.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">the transaction itself is correct</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

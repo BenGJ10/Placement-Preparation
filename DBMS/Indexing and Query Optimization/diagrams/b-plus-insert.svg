@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">How a B+ tree grows</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">At most 3 keys per node. Orange = the key that goes up when a node is split.</text>
+<rect x="25" y="75" width="300" height="130" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">1  Insert 10, 20, 30</text>
+<rect x="345" y="75" width="630" height="130" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="355" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">2  Insert 40: the leaf is split</text>
+<rect x="25" y="215" width="460" height="130" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="233" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">3  Insert 50, 60: split again</text>
+<rect x="505" y="215" width="470" height="130" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="515" y="233" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">4  Insert 25, 5: split again</text>
+<rect x="25" y="355" width="950" height="145" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="373" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">5  Insert 35, 45: a leaf and then the root are split</text>
+<polyline points="660.0,143.0 580.0,160.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="660.0,143.0 740.0,160.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="255.0,283.0 110.0,300.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="255.0,283.0 255.0,300.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="255.0,283.0 400.0,300.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="740.0,283.0 570.0,300.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="740.0,283.0 685.0,300.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="740.0,283.0 800.0,300.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="740.0,283.0 915.0,300.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="420.0,398.0 300.0,410.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="420.0,398.0 610.0,410.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="300.0,442.0 150.0,455.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="300.0,442.0 300.0,455.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="300.0,442.0 450.0,455.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="610.0,442.0 560.0,455.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="610.0,442.0 680.0,455.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="118.0" y="145" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="137.0" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="156.0" y="145" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="175.0" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="194.0" y="145" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="213.0" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="641.0" y="110" width="38" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="660.0" y="131.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="542.0" y="162" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="561.0" y="183.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="580.0" y="162" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="599.0" y="183.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="702.0" y="162" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="721.0" y="183.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="740.0" y="162" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="759.0" y="183.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">40</text>
+<rect x="217.0" y="250" width="38" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="236.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="255.0" y="250" width="38" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="274.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">50</text>
+<rect x="72.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="91.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="110.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="129.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="217.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="236.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="255.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="274.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">40</text>
+<rect x="362.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="381.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">50</text>
+<rect x="400.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="419.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">60</text>
+<rect x="683.0" y="250" width="38" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="702.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="721.0" y="250" width="38" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="740.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="759.0" y="250" width="38" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="778.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">50</text>
+<rect x="532.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="551.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="570.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="589.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="647.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="666.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="685.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="704.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">25</text>
+<rect x="762.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="781.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="800.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="819.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">40</text>
+<rect x="877.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="896.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">50</text>
+<rect x="915.0" y="302" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="934.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">60</text>
+<rect x="401.0" y="370" width="38" height="32" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="420.0" y="391.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">40</text>
+<rect x="262.0" y="411" width="38" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="281.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="300.0" y="411" width="38" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="319.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="591.0" y="411" width="38" height="32" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="610.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">50</text>
+<rect x="112.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="131.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="150.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="169.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="262.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="281.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">20</text>
+<rect x="300.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="319.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">25</text>
+<rect x="412.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="431.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">30</text>
+<rect x="450.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="469.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">35</text>
+<rect x="527.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="546.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">40</text>
+<rect x="565.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="584.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">45</text>
+<rect x="652.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="671.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">50</text>
+<rect x="690.0" y="457" width="38" height="32" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="709.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">60</text>
+<text x="835" y="135" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="start">30 is copied up,</text><text x="835" y="150" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="start">it stays in the leaf</text>
+<text x="760" y="400" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="start">40 is moved up as the new root.</text><text x="760" y="415" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="start">The tree grows at the top, and all</text><text x="760" y="430" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="start">leaves stay at the same depth.</text>
+<text x="988" y="511" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

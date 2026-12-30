@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Can a table with three columns be split into pairs?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Only if a special rule connects the three pairs. Here it doesn't.</text>
+<polyline points="305.0,190.0 365.0,190.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="670.0,258.0 670.0,288.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="40" y="125" width="80" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="80.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">agent</text>
+<rect x="120" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="165.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">company</text>
+<rect x="210" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="255.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">product</text>
+<rect x="40" y="157" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="80.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="120" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="165.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Bata</text>
+<rect x="210" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="255.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Shoes</text>
+<rect x="40" y="189" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="80.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="120" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="165.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Titan</text>
+<rect x="210" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="255.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Bags</text>
+<rect x="40" y="221" width="80" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="80.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="120" y="221" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="165.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Bata</text>
+<rect x="210" y="221" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="255.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Bags</text>
+<rect x="380" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="425.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">agent</text>
+<rect x="470" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="515.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">company</text>
+<rect x="380" y="157" width="90" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="425.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="470" y="157" width="90" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="515.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Bata</text>
+<rect x="380" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="470" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="515.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Titan</text>
+<rect x="380" y="221" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="425.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="470" y="221" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="515.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Bata</text>
+<rect x="585" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="630.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">company</text>
+<rect x="675" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="720.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">product</text>
+<rect x="585" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="630.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Bata</text>
+<rect x="675" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="720.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Shoes</text>
+<rect x="585" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="630.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Titan</text>
+<rect x="675" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="720.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Bags</text>
+<rect x="585" y="221" width="90" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="630.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Bata</text>
+<rect x="675" y="221" width="90" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="720.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Bags</text>
+<rect x="790" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="835.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">agent</text>
+<rect x="880" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="925.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">product</text>
+<rect x="790" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="835.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="880" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="925.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Shoes</text>
+<rect x="790" y="189" width="90" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="835.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="880" y="189" width="90" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="925.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">Bags</text>
+<rect x="790" y="221" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="835.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="880" y="221" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="925.0" y="241.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Bags</text>
+<rect x="470" y="295" width="400" height="40" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="670.0" y="320.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">Asha – Bata – Bags</text>
+<text x="40" y="117" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">sells</text>
+<text x="684" y="279" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#545B64" text-anchor="start">join</text>
+<text x="670" y="360" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="middle">All three orange pairs exist, so the join invents this row.</text>
+<text x="500" y="397" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Result: the table must stay whole. Such cases are very rare.</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

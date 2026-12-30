@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Four ideas for the same problem</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">What happens when two want the same thing?</text>
+<rect x="25" y="85" width="226" height="62" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="138.0" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Locks</text>
+<text x="138.0" y="131.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">"I'll lock the door"</text>
+<rect x="25" y="157" width="226" height="130" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="138.0" y="199.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">the second one waits</text>
+<text x="138.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<text x="138.0" y="235.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">+ many conflicts</text>
+<text x="138.0" y="253.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">− deadlocks</text>
+<rect x="267" y="85" width="226" height="62" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="380.0" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Optimistic</text>
+<text x="380.0" y="131.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">"It'll be fine"</text>
+<rect x="267" y="157" width="226" height="130" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="380.0" y="199.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">check at the end,</text>
+<text x="380.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">repeat if necessary</text>
+<text x="380.0" y="235.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">+ few conflicts</text>
+<text x="380.0" y="253.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">− repeated work</text>
+<rect x="509" y="85" width="226" height="62" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="622.0" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Timestamps</text>
+<text x="622.0" y="131.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">"Older ones first"</text>
+<rect x="509" y="157" width="226" height="130" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="622.0" y="199.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">whoever comes too</text>
+<text x="622.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">late starts again</text>
+<text x="622.0" y="235.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">+ no deadlocks</text>
+<text x="622.0" y="253.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">− many aborts</text>
+<rect x="751" y="85" width="226" height="62" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="864.0" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Versions (MVCC)</text>
+<text x="864.0" y="131.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">"Take the old edition"</text>
+<rect x="751" y="157" width="226" height="130" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="864.0" y="199.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">readers never wait</text>
+<text x="864.0" y="217.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<text x="864.0" y="235.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">+ reading and writing</text>
+<text x="864.0" y="253.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">− clearing away</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

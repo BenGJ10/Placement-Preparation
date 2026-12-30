@@ -161,6 +161,26 @@ def _uml_head(a, b, kind, color, width):
                                                      f'stroke="{color}" stroke-width="{width}" stroke-linejoin="round"/>')
 
 
+def _shape_svg(b, inset, dash):
+    """The outline of a box; inset > 0 draws the inner border of a double shape."""
+    x, y, w, h = b["x"] + inset, b["y"] + inset, b["w"] - 2 * inset, b["h"] - 2 * inset
+    paint = f'fill="{b["fill"]}" stroke="{b["stroke"]}" stroke-width="1.4"{dash}'
+    if b["shape"] == "ellipse":
+        return f'<ellipse cx="{x + w / 2}" cy="{y + h / 2}" rx="{w / 2}" ry="{h / 2}" {paint}/>'
+    if b["shape"] == "diamond":
+        k = w / h if inset else 0  # keep the inner border parallel
+        return f'<polygon points="{x + w / 2},{y} {x + w - k},{y + h / 2} {x + w / 2},{y + h} {x + k},{y + h / 2}" {paint}/>'
+    if b["shape"] == "cylinder":
+        e = min(12, h / 5)
+        return (f'<path d="M{x},{y + e} v{h - 2 * e} a{w / 2},{e} 0 0 0 {w},0 v{-(h - 2 * e)}" {paint}/>'
+                f'<ellipse cx="{x + w / 2}" cy="{y + e}" rx="{w / 2}" ry="{e}" {paint}/>')
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{7 if not inset else 4}" {paint}/>'
+
+
+# box shapes -> draw.io base style
+SHAPES = {"rect": "rounded=1;arcSize=8;", "ellipse": "ellipse;", "diamond": "rhombus;", "cylinder": "shape=cylinder3;size=12;"}
+
+
 class Diagram:
     def __init__(self, name, title, width, height, subtitle=None):
         self.name, self.title, self.w, self.h, self.subtitle = name, title, width, height, subtitle
@@ -179,10 +199,11 @@ class Diagram:
                                points=list(points), arrow=arrow, width=width))
 
     def box(self, id, x, y, w, h, text, fill="#F8FAFC", stroke="#94A3B8", color="#1E293B", size=12,
-            align="center", header=False, mono=False, dashed=False):
-        """A rounded rectangle with text. header=True makes the first line bold (good for tables/records)."""
+            align="center", header=False, mono=False, dashed=False, shape="rect", double=False, underline=False):
+        """A shape with text: rect, ellipse, diamond or cylinder. header=True makes the first line bold.
+        double=True draws a second border inside (weak entities in ER diagrams)."""
         self.boxes[id] = dict(x=x, y=y, w=w, h=h, text=text, fill=fill, stroke=stroke, color=color, size=size,
-                              align=align, header=header, mono=mono, dashed=dashed)
+                              align=align, header=header, mono=mono, dashed=dashed, shape=shape, double=double, underline=underline)
 
     def ring(self, cx, cy, r, stroke="#94A3B8", dashed=True, width=2, fill="none"):
         self.rings.append(dict(cx=cx, cy=cy, r=r, stroke=stroke, dashed=dashed, width=width, fill=fill))
@@ -190,6 +211,10 @@ class Diagram:
     def line(self, points, color="#545B64", width=1.6, dashed=False, arrow=False, head=None):
         """A freeform polyline (waves, charts, axes, bus cables). head: a UML end, one of UML_HEADS."""
         self.lines.append(dict(points=list(points), color=color, width=width, dashed=dashed, arrow=arrow, head=head))
+
+    def poly(self, points, fill, stroke="none"):
+        """A filled polygon (overlap of circles, areas in charts)."""
+        self.lines.append(dict(points=list(points), color=stroke, width=1.6, dashed=False, arrow=False, head=None, fill=fill))
 
     def note(self, x, y, text, size=12, color="#545B64", weight="normal", anchor="start"):
         self.notes.append(dict(x=x, y=y, text=text, size=size, color=color, weight=weight, anchor=anchor))
@@ -255,15 +280,21 @@ class Diagram:
             if l["head"]:
                 pts[-1], tip = _uml_head(pts[-2], pts[-1], l["head"], l["color"], l["width"])
             pl = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+            if l.get("fill"):
+                p.append(f'<polygon points="{pl}" fill="{l["fill"]}" stroke="{l["color"]}" stroke-width="{l["width"]}"/>')
+                continue
             p.append(f'<polyline points="{pl}" fill="none" stroke="{l["color"]}" stroke-width="{l["width"]}" '
                      f'stroke-linejoin="round"{dash}{end}/>{tip}')
         for bid, b in self.boxes.items():
             dash = ' stroke-dasharray="6 4"' if b["dashed"] else ""
-            p.append(f'<rect x="{b["x"]}" y="{b["y"]}" width="{b["w"]}" height="{b["h"]}" rx="7" fill="{b["fill"]}" '
-                     f'stroke="{b["stroke"]}" stroke-width="1.4"{dash}/>')
+            p.append(_shape_svg(b, 0, dash))
+            if b["double"]:
+                p.append(_shape_svg(b, 5, dash))
             lines = b["text"].split("\n")
             lh = b["size"] + 5
             y0 = b["y"] + b["h"] / 2 - (len(lines) - 1) * lh / 2 + b["size"] * 0.36
+            if b["shape"] == "cylinder":  # centre the text in the body, below the lid
+                y0 += min(12, b["h"] / 5)
             fam = "Menlo, Consolas, 'Courier New', monospace" if b["mono"] else FONT
             for i, line in enumerate(lines):
                 bold = b["header"] and i == 0
@@ -273,7 +304,7 @@ class Diagram:
                     x, anchor = b["x"] + b["w"] / 2, "middle"
                 p.append(f'<text x="{x}" y="{y0 + i * lh:.1f}" font-family="{FONT if bold else fam}" '
                          f'font-size="{b["size"]}" font-weight="{"bold" if bold else "normal"}" fill="{b["color"]}" '
-                         f'text-anchor="{anchor}" xml:space="preserve">{escape(line)}</text>')
+                         f'text-anchor="{anchor}"{' text-decoration="underline"' if b["underline"] else ""} xml:space="preserve">{escape(line)}</text>')
         for e in self.edges:
             pts = self._route(e)
             dash = ' stroke-dasharray="6 4"' if e["dashed"] else ""
@@ -338,9 +369,12 @@ class Diagram:
             lines = [html.escape(l) for l in raw]
             if b["header"] and lines:
                 lines[0] = f"<b>{lines[0]}</b>"
+            if b["underline"]:
+                lines = [f"<u>{l}</u>" for l in lines]
             value = html.escape("<br>".join(lines), quote=True)
             fam = "fontFamily=Courier New;" if b["mono"] else ""
-            style = (f"rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor={b['fill']};strokeColor={b['stroke']};"
+            base = ("shape=ext;double=1;rounded=0;" if b["double"] and b["shape"] == "rect" else SHAPES[b["shape"]] + ("double=1;" if b["double"] else ""))
+            style = (f"{base}whiteSpace=wrap;html=1;fillColor={b['fill']};strokeColor={b['stroke']};"
                      f"fontColor={b['color']};fontSize={b['size']};align={b['align']};spacingLeft=8;"
                      f"dashed={1 if b['dashed'] else 0};{fam}")
             cells.append(f'<mxCell id="{bid}" value="{value}" style="{style}" vertex="1" parent="1">'
@@ -359,6 +393,14 @@ class Diagram:
                          + ("<Array as=\"points\">" + "".join(f'<mxPoint x="{x}" y="{y}"/>' for x, y in e["points"])
                             + "</Array>" if e["points"] else "") + '</mxGeometry></mxCell>')
         for i, l in enumerate(self.lines):
+            if l.get("fill"):
+                xs, ys = [x for x, _ in l["points"]], [y for _, y in l["points"]]
+                x0, y0, w, h = min(xs), min(ys), max(xs) - min(xs), max(ys) - min(ys)
+                co = ",".join(f"[{(x - x0) / w:.3f},{(y - y0) / h:.3f}]" for x, y in l["points"])
+                cells.append(f'<mxCell id="l{i}" value="" style="shape=mxgraph.basic.polygon;polyCoords=[{co}];polyline=0;html=1;'
+                             f'fillColor={l["fill"]};strokeColor={l["color"]};" vertex="1" parent="1">'
+                             f'<mxGeometry x="{x0:.1f}" y="{y0:.1f}" width="{w:.1f}" height="{h:.1f}" as="geometry"/></mxCell>')
+                continue
             (x1, y1), *mid, (x2, y2) = l["points"]
             style = (f"endArrow={UML_HEADS[l['head']] if l['head'] else 'classic' if l['arrow'] else 'none'};html=1;rounded=0;strokeColor={l['color']};"
                      f"strokeWidth={l['width']};" + ("dashed=1;" if l["dashed"] else ""))

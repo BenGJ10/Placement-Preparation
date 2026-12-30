@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">When does a trigger run?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">All of it happens within the same transaction.</text>
+<rect x="215" y="75" width="760" height="180" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="225" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Transaction</text>
+<polyline points="190.0,165.0 233.0,165.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="455.0,165.0 483.0,165.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="705.0,165.0 733.0,165.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="25" y="125" width="165" height="70" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="35" y="155.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">UPDATE employees</text>
+<text x="35" y="172.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">SET salary = …</text>
+<rect x="235" y="110" width="220" height="110" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="345.0" y="141.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">BEFORE trigger</text>
+<text x="345.0" y="160.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve"></text>
+<text x="345.0" y="179.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">check, change NEW</text>
+<text x="345.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">or reject</text>
+<rect x="485" y="110" width="220" height="110" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="595.0" y="141.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">The change</text>
+<text x="595.0" y="160.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<text x="595.0" y="179.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">OLD → NEW</text>
+<text x="595.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">constraints are checked</text>
+<rect x="735" y="110" width="220" height="110" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="845.0" y="141.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">AFTER trigger</text>
+<text x="845.0" y="160.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve"></text>
+<text x="845.0" y="179.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">log, change</text>
+<text x="845.0" y="198.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">other tables</text>
+<text x="500" y="290" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">An error anywhere undoes everything, including the original UPDATE.</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Three views of the same data</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Many views, one logical schema, one physical schema.</text>
+<rect x="40" y="75" width="700" height="95" rx="6" fill="#F3F7FF" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="start">View level: who sees what?</text>
+<rect x="40" y="195" width="700" height="95" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50" y="213" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Logical level: what is stored?</text>
+<rect x="40" y="315" width="700" height="95" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50" y="333" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">Physical level: how is it stored?</text>
+<polyline points="390.0,170.0 390.0,195.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="390.0,290.0 390.0,315.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="60" y="105" width="205" height="50" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="162.5" y="125.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Teacher</text>
+<text x="162.5" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">roll, name, mark</text>
+<rect x="285" y="105" width="205" height="50" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="387.5" y="125.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Accounts office</text>
+<text x="387.5" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">roll, name, fee_paid</text>
+<rect x="510" y="105" width="205" height="50" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="612.5" y="125.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Student</text>
+<text x="612.5" y="142.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">own row only</text>
+<rect x="60" y="226" width="655" height="48" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="387.5" y="254.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">students(roll INT, name TEXT, mark INT, fee_paid BOOLEAN)</text>
+<rect x="60" y="347" width="205" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="162.5" y="374.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Pages of 8 KB</text>
+<rect x="285" y="347" width="205" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="387.5" y="374.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Index on roll</text>
+<rect x="510" y="347" width="205" height="46" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="612.5" y="374.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Compression, SSD</text>
+<text x="765" y="122" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Users, programs</text>
+<text x="765" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">views</text>
+<text x="765" y="242" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">Designers, developers</text>
+<text x="765" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">tables, keys</text>
+<text x="765" y="362" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">DBMS, administrator</text>
+<text x="765" y="382" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">files, indexes</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Written and evaluated</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">SQL is written in one order and evaluated in another.</text>
+<polyline points="505.0,119.0 505.0,128.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="505.0,163.0 505.0,172.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="505.0,207.0 505.0,216.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="505.0,251.0 505.0,260.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="505.0,295.0 505.0,304.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="505.0,339.0 505.0,348.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="40" y="90" width="300" height="290" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="50" y="131.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">SELECT   dept_id, count(*) AS n</text>
+<text x="50" y="149.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"></text>
+<text x="50" y="167.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">FROM     employees</text>
+<text x="50" y="185.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"></text>
+<text x="50" y="203.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">WHERE    salary &gt; 50000</text>
+<text x="50" y="221.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"></text>
+<text x="50" y="239.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">GROUP BY dept_id</text>
+<text x="50" y="257.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"></text>
+<text x="50" y="275.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">HAVING   count(*) &gt; 1</text>
+<text x="50" y="293.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"></text>
+<text x="50" y="311.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">ORDER BY n DESC</text>
+<text x="50" y="329.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"></text>
+<text x="50" y="347.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">LIMIT    3</text>
+<rect x="420" y="85" width="170" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="505.0" y="107.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1  FROM, JOIN</text>
+<rect x="420" y="129" width="170" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="505.0" y="151.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">2  WHERE</text>
+<rect x="420" y="173" width="170" height="34" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="505.0" y="195.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3  GROUP BY</text>
+<rect x="420" y="217" width="170" height="34" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="505.0" y="239.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">4  HAVING</text>
+<rect x="420" y="261" width="170" height="34" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="505.0" y="283.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">5  SELECT</text>
+<rect x="420" y="305" width="170" height="34" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="505.0" y="327.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">6  ORDER BY</text>
+<rect x="420" y="349" width="170" height="34" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="505.0" y="371.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">7  LIMIT</text>
+<text x="610" y="107" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">bring the tables together</text>
+<text x="610" y="151" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">remove rows</text>
+<text x="610" y="195" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">form groups</text>
+<text x="610" y="239" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">remove groups</text>
+<text x="610" y="283" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">calculate, give names (AS n)</text>
+<text x="610" y="327" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">sort; the name n is known now</text>
+<text x="610" y="371" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">cut off</text>
+<text x="850" y="150" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">The alias n</text><text x="850" y="165" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">doesn't exist yet</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

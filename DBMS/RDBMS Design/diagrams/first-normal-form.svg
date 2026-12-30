@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Lists become rows</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Both tables on the left violate 1NF.</text>
+<polyline points="410.0,210.0 500.0,210.0" fill="none" stroke="#EA580C" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="778.0,204.0 714.0,204.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="40" y="125" width="45" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="62.5" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="85" y="125" width="90" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="130.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="175" y="125" width="150" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="250.0" y="145.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">phones</text>
+<rect x="40" y="157" width="45" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="62.5" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="85" y="157" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="130.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="175" y="157" width="150" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="250.0" y="177.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">98100, 98200</text>
+<rect x="40" y="189" width="45" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="62.5" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="85" y="189" width="90" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="130.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="175" y="189" width="150" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="250.0" y="209.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">98300</text>
+<rect x="40" y="270" width="45" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="62.5" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="85" y="270" width="80" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="125.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="165" y="270" width="75" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="202.5" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">phone1</text>
+<rect x="240" y="270" width="75" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="277.5" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">phone2</text>
+<rect x="315" y="270" width="75" height="30" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="352.5" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">phone3</text>
+<rect x="40" y="300" width="45" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="62.5" y="319.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="85" y="300" width="80" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="125.0" y="319.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="165" y="300" width="75" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="202.5" y="319.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">98100</text>
+<rect x="240" y="300" width="75" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="277.5" y="319.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">98200</text>
+<rect x="315" y="300" width="75" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="352.5" y="319.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="40" y="330" width="45" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="62.5" y="349.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="85" y="330" width="80" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="125.0" y="349.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="165" y="330" width="75" height="30" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="202.5" y="349.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">98300</text>
+<rect x="240" y="330" width="75" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="277.5" y="349.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="315" y="330" width="75" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="352.5" y="349.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="530" y="150" width="80" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="570.0" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id (PK)</text>
+<rect x="610" y="150" width="100" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="660.0" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="530" y="186" width="80" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="570.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="610" y="186" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="660.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="530" y="222" width="80" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="570.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="610" y="222" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="660.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="780" y="150" width="90" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="825.0" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">person_id</text>
+<rect x="870" y="150" width="100" height="36" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="920.0" y="173.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">number</text>
+<rect x="780" y="186" width="90" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="825.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="870" y="186" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="920.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">98100</text>
+<rect x="780" y="222" width="90" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="825.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="870" y="222" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="920.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">98200</text>
+<rect x="780" y="258" width="90" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="825.0" y="281.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="870" y="258" width="100" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="920.0" y="281.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">98300</text>
+<text x="40" y="117" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">a list in the cell</text>
+<text x="40" y="262" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">numbered columns</text>
+<text x="530" y="142" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">person</text>
+<text x="780" y="142" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">phone</text>
+<text x="750" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">One value per cell, one row per number. A fourth number is just another row.</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

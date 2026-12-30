@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Four families, one order</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The same facts: Asha orders 2 pens.</text>
+<rect x="20" y="75" width="234" height="285" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="30" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Key–value (Redis)</text>
+<rect x="262" y="75" width="234" height="285" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="272" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Document (MongoDB)</text>
+<rect x="504" y="75" width="234" height="285" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="514" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Wide-column (Cassandra)</text>
+<rect x="746" y="75" width="234" height="285" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="756" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Graph (Neo4j)</text>
+<polyline points="117.0,150.0 137.0,150.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="790.0,160.0 925.0,160.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="798.0,186.0 798.0,243.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="825.0,250.0 900.0,188.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="35" y="130" width="80" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="75.0" y="154.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">order:1</text>
+<rect x="140" y="130" width="100" height="40" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="190.0" y="154.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">0110100…</text>
+<rect x="277" y="120" width="204" height="165" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="287" y="164.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">{ "_id": 1,</text>
+<text x="287" y="181.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  "customer": "Asha",</text>
+<text x="287" y="198.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  "items": [</text>
+<text x="287" y="215.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">    { "product": "Pen",</text>
+<text x="287" y="232.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">      "quantity": 2 }</text>
+<text x="287" y="249.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">  ] }</text>
+<rect x="519" y="120" width="204" height="34" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="621.0" y="141.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">partition: asha</text>
+<rect x="519" y="158" width="204" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="621.0" y="179.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2026-01-05  Pen 2</text>
+<rect x="519" y="194" width="204" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="621.0" y="215.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2026-01-09  Book 1</text>
+<rect x="519" y="230" width="204" height="33" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="621.0" y="251.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2026-02-02  Pen 5</text>
+<ellipse cx="798.0" cy="160.0" rx="36.0" ry="25.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="798.0" y="164.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">Asha</text>
+<ellipse cx="924.0" cy="160.0" rx="36.0" ry="25.0" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="924.0" y="164.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Pen</text>
+<ellipse cx="798.0" cy="270.0" rx="36.0" ry="25.0" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="798.0" y="274.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">Ben</text>
+<text x="137" y="215" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="middle">The database doesn't</text><text x="137" y="230" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="middle">know the content.</text>
+<text x="861" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">bought 2</text>
+<text x="808" y="220" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">knows</text>
+<text x="880" y="225" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">bought</text>
+<text x="137" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle">cache, sessions</text>
+<text x="379" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle">catalogues, content</text>
+<text x="621" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle">messages, sensor data</text>
+<text x="863" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle">networks, fraud</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

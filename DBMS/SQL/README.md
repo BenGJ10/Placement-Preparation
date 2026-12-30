@@ -1,148 +1,163 @@
-# SQL Problem Set – LeetCode & Other Platforms
+# SQL Practice Problems
 
-A curated collection of SQL problems from LeetCode and other competitive coding platforms, organized by topic and difficulty.  
-Each problem link directs to the original source for direct practice.
+> **TL;DR:** 70+ problems from LeetCode and HackerRank, sorted by topic and by difficulty. Work through a lesson first, then solve the problems of the same topic. The patterns behind them are explained in [SQL Interview Queries](15.%20SQL%20Interview%20Queries.md).
 
-**After studying SQL concepts, try solving these problems to reinforce your understanding.**
+**How to practise:** try each problem for at least 15 minutes without help. Then compare with a solution, close it, and write the query again from memory. Repeat the ones you couldn't solve after a week.
 
 ---
 
-## 1. Basic SELECT and Filtering
+## 1. Selecting and filtering
 
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
+Lesson: [Other SQL Commands](4.%20Other%20SQL%20Commands.md)
+
+| Problem | Difficulty | Platform |
+|---|---|---|
+| [Select All](https://www.hackerrank.com/challenges/select-all-sql/problem) | Easy | HackerRank |
+| [Select By ID](https://www.hackerrank.com/challenges/select-by-id/problem) | Easy | HackerRank |
 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | LeetCode |
+| [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | LeetCode |
 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | LeetCode |
+| [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | LeetCode |
+| [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | LeetCode |
+| [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | Easy | LeetCode |
+| [Weather Observation Station 3](https://www.hackerrank.com/challenges/weather-observation-station-3/problem) | Easy | HackerRank |
+
+---
+
+## 2. Aggregation and grouping
+
+Lesson: [Aggregate Functions](5.%20Aggregate%20Functions.md)
+
+| Problem | Difficulty | Platform |
+|---|---|---|
+| [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | Easy | LeetCode |
+| [Classes With at Least 5 Students](https://leetcode.com/problems/classes-more-than-5-students/) | Easy | LeetCode |
+| [Find Followers Count](https://leetcode.com/problems/find-followers-count/) | Easy | LeetCode |
+| [Daily Leads and Partners](https://leetcode.com/problems/daily-leads-and-partners/) | Easy | LeetCode |
+| [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | LeetCode |
+| [Find Total Time Spent by Each Employee](https://leetcode.com/problems/find-total-time-spent-by-each-employee/) | Easy | LeetCode |
+| [Biggest Single Number](https://leetcode.com/problems/biggest-single-number/) | Easy | LeetCode |
+| [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | LeetCode |
+| [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | LeetCode |
+| [Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/) | Easy | LeetCode |
+| [Weather Observation Station 13](https://www.hackerrank.com/challenges/weather-observation-station-13/problem) | Easy | HackerRank |
+| [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | LeetCode |
+| [Immediate Food Delivery II](https://leetcode.com/problems/immediate-food-delivery-ii/) | Medium | LeetCode |
+| [Weather Observation Station 18](https://www.hackerrank.com/challenges/weather-observation-station-18/problem) | Medium | HackerRank |
+| [Weather Observation Station 20 (median)](https://www.hackerrank.com/challenges/weather-observation-station-20/problem) | Medium | HackerRank |
+
+---
+
+## 3. Joins
+
+Lesson: [SQL Joins](6.%20SQL%20Joins.md)
+
+| Problem | Difficulty | Platform |
+|---|---|---|
+| [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Easy | LeetCode |
+| [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | LeetCode |
+| [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | Easy | LeetCode |
+| [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | LeetCode |
 | [Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/) | Easy | LeetCode |
 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | Easy | LeetCode |
-| [Select All](https://www.hackerrank.com/challenges/select-all-sql/problem) | Easy | HackerRank |
-| [Select By ID](https://leetcode.com/problems/select-by-id/) | Easy | LeetCode |
-
----
-
-## 2. WHERE, ORDER BY, and LIMIT Clauses
-
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | LeetCode |
-| [World Cities Population](https://www.hackerrank.com/challenges/population-of-each-continent/problem) | Easy | HackerRank |
-| [Find Products with High Price](https://leetcode.com/problems/find-products-with-high-price/) | Easy | LeetCode |
-| [Top Customers](https://leetcode.com/problems/top-customers/) | Medium | LeetCode |
-| [Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/) | Medium | LeetCode |
-| [Rank Scores](https://leetcode.com/problems/rank-scores/) | Medium | LeetCode |
-
----
-
-## 3. Aggregation (COUNT, SUM, AVG, MAX, MIN)
-
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | Easy | LeetCode |
-| [Calculate Special Bonus](https://leetcode.com/problems/calculate-special-bonus/) | Easy | LeetCode |
-| [Employee Bonus Summary](https://leetcode.com/problems/employee-bonus/) | Easy | LeetCode |
-| [Classes More Than 5 Students](https://leetcode.com/problems/classes-more-than-5-students/) | Easy | LeetCode |
-| [Find Total Time Spent by Each Employee](https://leetcode.com/problems/find-total-time-spent-by-each-employee/) | Easy | LeetCode |
-| [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Medium | LeetCode |
-
----
-
-## 4. GROUP BY and HAVING
-
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | Medium | LeetCode |
-| [Sales Person](https://leetcode.com/problems/sales-person/) | Medium | LeetCode |
-| [Classes More Than 5 Students](https://leetcode.com/problems/classes-more-than-5-students/) | Easy | LeetCode |
-| [Find Followers Count](https://leetcode.com/problems/find-followers-count/) | Easy | LeetCode |
-| [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | LeetCode |
+| [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | Easy | LeetCode |
+| [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | LeetCode |
 | [Project Employees I](https://leetcode.com/problems/project-employees-i/) | Easy | LeetCode |
-
----
-
-## 5. JOINs (INNER, LEFT, RIGHT, SELF)
-
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Easy | LeetCode |
-| [Employee Department](https://leetcode.com/problems/employee-department/) | Easy | LeetCode |
-| [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | Easy | LeetCode |
-| [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | LeetCode |
-| [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | Easy | LeetCode |
+| [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | LeetCode |
+| [Sales Person](https://leetcode.com/problems/sales-person/) | Easy | LeetCode |
+| [Average Population of Each Continent](https://www.hackerrank.com/challenges/average-population-of-each-continent/problem) | Easy | HackerRank |
 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | LeetCode |
-| [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | Easy | LeetCode |
-| [Project Employees II](https://leetcode.com/problems/project-employees-ii/) | Medium | LeetCode |
 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | LeetCode |
-| [Product Price at a Given Date](https://leetcode.com/problems/product-price-at-a-given-date/) | Medium | LeetCode |
+| [The Report](https://www.hackerrank.com/challenges/the-report/problem) | Medium | HackerRank |
 
 ---
 
-## 6. Subqueries and Nested SELECT
+## 4. Subqueries
 
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | Easy | LeetCode |
-| [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | Easy | LeetCode |
-| [Project Employees II](https://leetcode.com/problems/project-employees-ii/) | Medium | LeetCode |
-| [Exchange Seats](https://leetcode.com/problems/exchange-seats/) | Medium | LeetCode |
-| [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | Medium | LeetCode |
-| [Find the Start and End Number of Continuous Ranges](https://leetcode.com/problems/find-the-start-and-end-number-of-continuous-ranges/) | Medium | LeetCode |
+Lesson: [SQL Subqueries](9.%20SQL%20Subqueries.md)
 
----
-
-## 7. Advanced Queries and Window Functions
-
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Rank Scores](https://leetcode.com/problems/rank-scores/) | Medium | LeetCode |
-| [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | Medium | LeetCode |
+| Problem | Difficulty | Platform |
+|---|---|---|
+| [Employees Whose Manager Left the Company](https://leetcode.com/problems/employees-whose-manager-left-the-company/) | Easy | LeetCode |
+| [Project Employees II 🔒](https://leetcode.com/problems/project-employees-ii/) | Easy | LeetCode |
+| [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | Medium | LeetCode |
 | [Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/) | Medium | LeetCode |
-| [Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | Hard | LeetCode |
-| [User Activity for the Past 30 Days II](https://leetcode.com/problems/user-activity-for-the-past-30-days-ii/) | Hard | LeetCode |
-| [Movie Rating](https://leetcode.com/problems/movie-rating/) | Medium | LeetCode |
-
----
-
-## 8. Data Manipulation (INSERT, UPDATE, DELETE)
-
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy | LeetCode |
-| [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | Easy | LeetCode |
-| [Reformat Department Table](https://leetcode.com/problems/reformat-department-table/) | Medium | LeetCode |
-| [Weather Observation Station 18](https://www.hackerrank.com/challenges/weather-observation-station-18/problem) | Medium | HackerRank |
-| [Weather Observation Station 20](https://www.hackerrank.com/challenges/weather-observation-station-20/problem) | Hard | HackerRank |
-
----
-
-## 9. Case, Conditional, and String Operations
-
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | Easy | LeetCode |
-| [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | LeetCode |
-| [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/) | Easy | LeetCode |
-| [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | Easy | LeetCode |
-| [Weather Type Count](https://www.hackerrank.com/challenges/weather-observation-station-13/problem) | Easy | HackerRank |
-
----
-
-## 10. Miscellaneous (Date, NULL, Complex Aggregations)
-
-| Problem Name | Difficulty | Platform |
-|---------------|-------------|-----------|
-| [Weather Observation Station 3](https://www.hackerrank.com/challenges/weather-observation-station-3/problem) | Easy | HackerRank |
-| [Find Users With Valid Emails](https://leetcode.com/problems/find-users-with-valid-emails/) | Medium | LeetCode |
-| [Daily Leads and Partners](https://leetcode.com/problems/daily-leads-and-partners/) | Easy | LeetCode |
-| [Product Price at a Given Date](https://leetcode.com/problems/product-price-at-a-given-date/) | Medium | LeetCode |
-| [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | LeetCode |
+| [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | Medium | LeetCode |
+| [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | LeetCode |
 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | LeetCode |
+| [Product Price at a Given Date](https://leetcode.com/problems/product-price-at-a-given-date/) | Medium | LeetCode |
+| [Movie Rating](https://leetcode.com/problems/movie-rating/) | Medium | LeetCode |
+| [Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | Medium | LeetCode |
 
 ---
 
-## References
+## 5. Window functions
 
-- [LeetCode SQL 50 Collection](https://leetcode.com/studyplan/sql-50/)
-- [HackerRank SQL Practice](https://www.hackerrank.com/domains/sql)
-- [Mode Analytics SQL Tutorials](https://mode.com/sql-tutorial/)
+Lesson: [Window Functions](11.%20Window%20Functions.md)
+
+| Problem | Difficulty | Platform |
+|---|---|---|
+| [User Activity for the Past 30 Days II 🔒](https://leetcode.com/problems/user-activity-for-the-past-30-days-ii/) | Easy | LeetCode |
+| [Rank Scores](https://leetcode.com/problems/rank-scores/) | Medium | LeetCode |
+| [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | Medium | LeetCode |
+| [Last Person to Fit in the Bus](https://leetcode.com/problems/last-person-to-fit-in-the-bus/) | Medium | LeetCode |
+| [Restaurant Growth](https://leetcode.com/problems/restaurant-growth/) | Medium | LeetCode |
+| [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | Medium | LeetCode |
+| [Find the Start and End Number of Continuous Ranges 🔒](https://leetcode.com/problems/find-the-start-and-end-number-of-continuous-ranges/) | Medium | LeetCode |
+| [Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | Hard | LeetCode |
+| [Human Traffic of Stadium](https://leetcode.com/problems/human-traffic-of-stadium/) | Hard | LeetCode |
+| [Trips and Users](https://leetcode.com/problems/trips-and-users/) | Hard | LeetCode |
 
 ---
+
+## 6. CASE, texts and pivot
+
+Lesson: [Other SQL Commands](4.%20Other%20SQL%20Commands.md)
+
+| Problem | Difficulty | Platform |
+|---|---|---|
+| [Calculate Special Bonus](https://leetcode.com/problems/calculate-special-bonus/) | Easy | LeetCode |
+| [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/) | Easy | LeetCode |
+| [Reformat Department Table](https://leetcode.com/problems/reformat-department-table/) | Easy | LeetCode |
+| [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | Easy | LeetCode |
+| [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/) | Easy | LeetCode |
+| [Find Users With Valid E-Mails](https://leetcode.com/problems/find-users-with-valid-e-mails/) | Easy | LeetCode |
+| [Group Sold Products By The Date](https://leetcode.com/problems/group-sold-products-by-the-date/) | Easy | LeetCode |
+| [List the Products Ordered in a Period](https://leetcode.com/problems/list-the-products-ordered-in-a-period/) | Easy | LeetCode |
+| [Count Salary Categories](https://leetcode.com/problems/count-salary-categories/) | Medium | LeetCode |
+| [Exchange Seats](https://leetcode.com/problems/exchange-seats/) | Medium | LeetCode |
+| [Tree Node](https://leetcode.com/problems/tree-node/) | Medium | LeetCode |
+| [The PADS](https://www.hackerrank.com/challenges/the-pads/problem) | Medium | HackerRank |
+| [Occupations](https://www.hackerrank.com/challenges/occupations/problem) | Medium | HackerRank |
+
+---
+
+## 7. Changing data
+
+Lesson: [Basic SQL Commands](3.%20Basic%20SQL%20Commands.md)
+
+| Problem | Difficulty | Platform |
+|---|---|---|
+| [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy | LeetCode |
+| [Swap Sex of Employees](https://leetcode.com/problems/swap-sex-of-employees/) | Easy | LeetCode |
+
+🔒 = needs a LeetCode subscription.
+
+---
+
+## If You Have Little Time
+
+These ten cover nearly all patterns: *Combine Two Tables*, *Customers Who Never Order*, *Employees Earning More Than Their Managers*, *Classes With at Least 5 Students*, *Second Highest Salary*, *Department Highest Salary*, *Rank Scores*, *Delete Duplicate Emails*, *Consecutive Numbers*, *Department Top Three Salaries*.
+
+---
+
+## More Practice
+
+- [LeetCode SQL 50](https://leetcode.com/studyplan/top-sql-50/): a study plan with 50 problems
+- [HackerRank SQL](https://www.hackerrank.com/domains/sql): many small tasks for beginners
+- [PostgreSQL Exercises](https://pgexercises.com/): tasks on one database that build on each other
+- [Mode SQL Tutorial](https://mode.com/sql-tutorial/): with real data
+
+---
+
+[← SQL Cheat Sheet](16.%20SQL%20Cheat%20Sheet.md) · [Subject index](../README.md)

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="329" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">From four dependencies to two</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The result says exactly the same as the beginning.</text>
+<rect x="25" y="80" width="220" height="220" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Given</text>
+<rect x="267" y="80" width="220" height="220" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="277" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">1  Split right sides</text>
+<rect x="509" y="80" width="220" height="220" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="519" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">2  Shorten left sides</text>
+<rect x="751" y="80" width="220" height="220" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="761" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">3  Remove superfluous</text>
+<polyline points="247.0,190.0 265.0,190.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="489.0,190.0 507.0,190.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="731.0,190.0 749.0,190.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="55" y="115" width="160" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="135.0" y="137.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">A → BC</text>
+<rect x="55" y="159" width="160" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="135.0" y="181.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">B → C</text>
+<rect x="55" y="203" width="160" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="135.0" y="225.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">A → B</text>
+<rect x="55" y="247" width="160" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="135.0" y="269.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">AB → C</text>
+<rect x="297" y="115" width="160" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="377.0" y="137.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">A → B</text>
+<rect x="297" y="159" width="160" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="377.0" y="181.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">A → C</text>
+<rect x="297" y="203" width="160" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="377.0" y="225.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">B → C</text>
+<rect x="297" y="247" width="160" height="34" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="377.0" y="269.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">AB → C</text>
+<rect x="539" y="115" width="160" height="34" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="619.0" y="137.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">A → B</text>
+<rect x="539" y="159" width="160" height="34" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="619.0" y="181.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">A → C</text>
+<rect x="539" y="203" width="160" height="34" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="619.0" y="225.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">B → C</text>
+<rect x="781" y="115" width="160" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="861.0" y="137.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">A → B</text>
+<rect x="781" y="159" width="160" height="34" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="861.0" y="181.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">B → C</text>
+<text x="988" y="321" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

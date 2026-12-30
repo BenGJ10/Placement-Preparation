@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">An index for the index</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">30,000 rows, 68 entries per index page. One page is read per level.</text>
+<polyline points="420.0,130.0 420.0,151.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="420.0,198.0 420.0,219.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="420.0,266.0 420.0,287.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="365.0" y="85" width="110" height="44" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="420.0" y="112.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">1 page</text>
+<rect x="290.0" y="153" width="260" height="44" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="420.0" y="180.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">7 pages</text>
+<rect x="180.0" y="221" width="480" height="44" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="420.0" y="248.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">442 pages</text>
+<rect x="80.0" y="289" width="680" height="44" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="420.0" y="316.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">3,000 pages of data</text>
+<text x="785" y="112" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="start">level 3</text>
+<text x="785" y="180" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="start">level 2</text>
+<text x="785" y="248" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="start">level 1 (dense)</text>
+<text x="785" y="316" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="start">table</text>
+<text x="500" y="360" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#166534" text-anchor="middle">3 + 1 = 4 pages instead of 1,500</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

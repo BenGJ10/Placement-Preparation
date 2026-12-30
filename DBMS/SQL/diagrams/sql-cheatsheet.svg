@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="479" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">SQL on one page</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The number shows when a clause is evaluated.</text>
+<rect x="30" y="80" width="38" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49.0" y="104.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="74" y="80" width="140" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="84" y="104.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">SELECT</text>
+<rect x="30" y="126" width="38" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="74" y="126" width="140" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="84" y="150.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">FROM</text>
+<rect x="30" y="172" width="38" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49.0" y="196.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="74" y="172" width="140" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="84" y="196.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">JOIN … ON</text>
+<rect x="30" y="218" width="38" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49.0" y="242.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="74" y="218" width="140" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="84" y="242.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">WHERE</text>
+<rect x="30" y="264" width="38" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49.0" y="288.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="74" y="264" width="140" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="84" y="288.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">GROUP BY</text>
+<rect x="30" y="310" width="38" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49.0" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="74" y="310" width="140" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="84" y="334.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">HAVING</text>
+<rect x="30" y="356" width="38" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49.0" y="380.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="74" y="356" width="140" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="84" y="380.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">ORDER BY</text>
+<rect x="30" y="402" width="38" height="38" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="49.0" y="426.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="74" y="402" width="140" height="38" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="84" y="426.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">LIMIT</text>
+<rect x="590" y="80" width="385" height="105" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="600" y="101.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Change data</text>
+<text x="600" y="119.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">INSERT INTO t (…) VALUES (…)</text>
+<text x="600" y="137.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">UPDATE t SET … WHERE …</text>
+<text x="600" y="155.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">DELETE FROM t WHERE …</text>
+<text x="600" y="173.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">… ON CONFLICT DO UPDATE</text>
+<rect x="590" y="195" width="385" height="88" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="600" y="216.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Structure</text>
+<text x="600" y="234.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">CREATE TABLE, ALTER TABLE, DROP TABLE</text>
+<text x="600" y="252.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">PRIMARY KEY, FOREIGN KEY</text>
+<text x="600" y="270.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">UNIQUE, NOT NULL, CHECK, DEFAULT</text>
+<rect x="590" y="293" width="385" height="71" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="600" y="315.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Per group, but keep all rows</text>
+<text x="600" y="333.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">rank() OVER (PARTITION BY g ORDER BY x)</text>
+<text x="600" y="351.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">sum(x) OVER (ORDER BY d)</text>
+<rect x="590" y="374" width="385" height="71" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="600" y="396.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Combine</text>
+<text x="600" y="414.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">WITH t AS (SELECT …) SELECT … FROM t</text>
+<text x="600" y="432.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">UNION, INTERSECT, EXCEPT</text>
+<text x="228" y="104" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">columns, aggregates, CASE, AS</text>
+<text x="228" y="150" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">table, view, subquery</text>
+<text x="228" y="196" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">INNER, LEFT, FULL, CROSS</text>
+<text x="228" y="242" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">=  &lt;&gt;  IN  BETWEEN  LIKE  IS NULL  EXISTS</text>
+<text x="228" y="288" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">all non-aggregated columns</text>
+<text x="228" y="334" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">conditions with count, sum, …</text>
+<text x="228" y="380" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">ASC, DESC, NULLS LAST</text>
+<text x="228" y="426" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">only with ORDER BY</text>
+<text x="988" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

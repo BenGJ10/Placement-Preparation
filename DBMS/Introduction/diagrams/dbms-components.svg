@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The way of a query through a DBMS</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">From the SQL text to the pages on the disk.</text>
+<rect x="170" y="75" width="560" height="290" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="180" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">DBMS</text>
+<polyline points="350.0,157.0 370.0,157.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="530.0,157.0 550.0,157.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="104.0,157.0 188.0,157.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="630.0,189.0 630.0,243.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="370.0,275.0 400.0,275.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="712.0,262.0 808.0,185.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="280.0,305.0 280.0,335.0 770.0,335.0 770.0,290.0 808.0,290.0" fill="none" stroke="#B45309" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="190" y="125" width="160" height="64" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="270.0" y="152.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1  Parser</text>
+<text x="270.0" y="170.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">grammar, names</text>
+<rect x="370" y="125" width="160" height="64" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="450.0" y="152.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">2  Optimizer</text>
+<text x="450.0" y="170.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">cheapest plan</text>
+<rect x="550" y="125" width="160" height="64" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="630.0" y="152.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">3  Executor</text>
+<text x="630.0" y="170.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">carries it out</text>
+<rect x="400" y="245" width="310" height="60" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="555.0" y="270.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">4  Storage manager</text>
+<text x="555.0" y="288.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">buffer pool in RAM</text>
+<rect x="190" y="245" width="180" height="60" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="280.0" y="270.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Transaction manager</text>
+<text x="280.0" y="288.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">locks and log</text>
+<path d="M810,142 v56 a70.0,12 0 0 0 140,0 v-56" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/><ellipse cx="880.0" cy="142" rx="70.0" ry="12" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="880.0" y="186.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Data files</text>
+<path d="M810,257 v46 a70.0,12 0 0 0 140,0 v-46" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/><ellipse cx="880.0" cy="257" rx="70.0" ry="12" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="880.0" y="296.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Log</text>
+<svg x="40" y="130" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#2563EB"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 5m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M6 8h.01" />
+  <path d="M9 8h.01" /></g></svg>
+<text x="68.0" y="202" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Application</text>
+<text x="140" y="147" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#545B64" text-anchor="middle">SQL</text>
+<text x="400" y="355" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The answer goes back the same way.</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

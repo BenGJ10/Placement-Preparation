@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="639" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">ER diagram of the hospital</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Two relationships between Doctor and Department, an M:N with an attribute, and a weak entity.</text>
+<polyline points="190.0,165.0 290.0,115.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="430.0,165.0 380.0,115.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="430.0,171.0 380.0,121.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="290.0,235.0 190.0,195.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="290.0,241.0 190.0,201.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="430.0,195.0 380.0,235.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="495.0,206.0 495.0,255.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="495.0,325.0 495.0,370.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="500.0,325.0 500.0,370.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="190.0,398.0 275.0,398.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="365.0,398.0 430.0,398.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="365.0,404.0 430.0,404.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="560.0,398.0 640.0,398.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="730.0,398.0 810.0,398.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="125.0,426.0 125.0,460.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="125.0,522.0 125.0,550.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="130.0,522.0 130.0,550.0" fill="none" stroke="#545B64" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="59.0,102.0 100.0,150.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="149.0,102.0 140.0,150.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="469.0,102.0 470.0,150.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="559.0,102.0 505.0,150.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="656.0,152.0 560.0,175.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="646.0,317.0 535.0,370.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="574.0,482.0 520.0,426.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="469.0,482.0 480.0,426.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="679.0,497.0 685.0,433.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="839.0,317.0 850.0,370.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="929.0,317.0 905.0,370.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="264.0,317.0 160.0,370.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="159.0,317.0 135.0,370.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="54.0,317.0 90.0,370.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="264.0,482.0 170.0,426.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="264.0,552.0 190.0,570.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="271.0,602.0 190.0,590.0" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="60" y="150" width="130" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="125.0" y="183.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Department</text>
+<rect x="430" y="150" width="130" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="495.0" y="183.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Doctor</text>
+<rect x="430" y="370" width="130" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="495.0" y="403.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Appointment</text>
+<rect x="60" y="370" width="130" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="125.0" y="403.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Patient</text>
+<rect x="810" y="370" width="130" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="875.0" y="403.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Medicine</text>
+<rect x="60" y="550" width="130" height="56" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<rect x="65" y="555" width="120" height="46" rx="4" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="125.0" y="583.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Contact</text>
+<polygon points="335.0,85 380,115.0 335.0,145 290,115.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="335.0" y="119.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">works in</text>
+<polygon points="335.0,205 380,235.0 335.0,265 290,235.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="335.0" y="239.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">heads</text>
+<polygon points="495.0,255 540,290.0 495.0,325 450,290.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="495.0" y="294.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">holds</text>
+<polygon points="320.0,363 365,398.0 320.0,433 275,398.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="320.0" y="402.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">has</text>
+<polygon points="685.0,363 730,398.0 685.0,433 640,398.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="685.0" y="402.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">prescribes</text>
+<polygon points="125.0,460 170,491.0 125.0,522 80,491.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<polygon points="125.0,465 163.46153846153845,491.0 125.0,517 86.53846153846153,491.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="125.0" y="495.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">has</text>
+<ellipse cx="59.0" cy="102.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="59.0" y="106.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" text-decoration="underline" xml:space="preserve">id</text>
+<ellipse cx="149.0" cy="102.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="149.0" y="106.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">name</text>
+<ellipse cx="469.0" cy="102.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="469.0" y="106.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" text-decoration="underline" xml:space="preserve">id</text>
+<ellipse cx="559.0" cy="102.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="559.0" y="106.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">name</text>
+<ellipse cx="656.0" cy="152.0" rx="46.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="656.0" y="156.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">speciality</text>
+<ellipse cx="646.0" cy="317.0" rx="46.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="646.0" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">date, time</text>
+<ellipse cx="574.0" cy="482.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="574.0" y="486.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">note</text>
+<ellipse cx="469.0" cy="482.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="469.0" y="486.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" text-decoration="underline" xml:space="preserve">id</text>
+<ellipse cx="679.0" cy="497.0" rx="39.0" ry="17.0" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="679.0" y="501.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">dosage</text>
+<ellipse cx="839.0" cy="317.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="839.0" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" text-decoration="underline" xml:space="preserve">id</text>
+<ellipse cx="929.0" cy="317.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="929.0" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">name</text>
+<ellipse cx="264.0" cy="317.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="264.0" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">born</text>
+<ellipse cx="159.0" cy="317.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="159.0" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">name</text>
+<ellipse cx="54.0" cy="317.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="54.0" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" text-decoration="underline" xml:space="preserve">id</text>
+<ellipse cx="264.0" cy="482.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<ellipse cx="264.0" cy="482.0" rx="34.0" ry="12.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="264.0" y="486.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">phone</text>
+<ellipse cx="264.0" cy="552.0" rx="39.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="264.0" y="556.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">name</text>
+<ellipse cx="271.0" cy="602.0" rx="46.0" ry="17.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="271.0" y="606.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">relationship</text>
+<rect x="640" y="545" width="330" height="62" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="650" y="563.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Double line: must take part</text>
+<text x="650" y="580.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Dosage depends on appointment and medicine</text>
+<text x="650" y="597.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Contact is weak: only unique within a patient</text>
+<text x="264.0" y="564" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle">- - - -</text>
+<text x="208" y="142" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">1</text>
+<text x="414" y="135" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">N</text>
+<text x="205" y="224" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">1</text>
+<text x="412" y="232" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">1</text>
+<text x="505" y="240" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">1</text>
+<text x="505" y="355" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">N</text>
+<text x="205" y="390" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">1</text>
+<text x="405" y="390" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">N</text>
+<text x="580" y="390" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">M</text>
+<text x="785" y="390" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">N</text>
+<text x="135" y="445" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">1</text>
+<text x="140" y="540" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="start">N</text>
+<text x="988" y="631" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

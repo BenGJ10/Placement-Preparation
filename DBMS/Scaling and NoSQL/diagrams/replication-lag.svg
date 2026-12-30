@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Why do I see my old picture?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The replica is 200 ms behind the primary.</text>
+<polyline points="130.0,125.0 130.0,330.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="480.0,125.0 480.0,330.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="830.0,125.0 830.0,330.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="133.0,155.0 477.0,155.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="477.0,180.0 133.0,180.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="133.0,225.0 827.0,225.0" fill="none" stroke="#DC2626" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="827.0,250.0 133.0,250.0" fill="none" stroke="#DC2626" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="483.0,160.0 827.0,300.0" fill="none" stroke="#2563EB" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="60" y="82" width="140" height="42" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="130.0" y="108.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">You</text>
+<rect x="410" y="82" width="140" height="42" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="480.0" y="108.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Primary</text>
+<rect x="760" y="82" width="140" height="42" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="830.0" y="108.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Replica</text>
+<text x="305" y="147" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="middle">new picture</text>
+<text x="305" y="196" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="middle">saved</text>
+<text x="305" y="217" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="middle">show my profile</text>
+<text x="655" y="268" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle">old picture!</text>
+<text x="700" y="185" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E3A8A" text-anchor="middle">the change is on its way</text>
+<text x="500" y="358" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">Solution: after a write, read from the primary for a few seconds.</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

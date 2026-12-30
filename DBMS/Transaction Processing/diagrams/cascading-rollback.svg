@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="299" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">One falls, all fall</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each has read an uncommitted value from the one before.</text>
+<polyline points="220.0,148.0 282.0,148.0" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="465.0,148.0 527.0,148.0" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="710.0,148.0 772.0,148.0" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="40" y="110" width="180" height="76" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="130.0" y="143.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">T1</text>
+<text x="130.0" y="164.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">w(A), abort</text>
+<rect x="285" y="110" width="180" height="76" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="375.0" y="143.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">T2</text>
+<text x="375.0" y="164.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">r(A) w(A)</text>
+<rect x="530" y="110" width="180" height="76" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="620.0" y="143.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">T3</text>
+<text x="620.0" y="164.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">r(A) w(A)</text>
+<rect x="775" y="110" width="180" height="76" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="865.0" y="143.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">T4</text>
+<text x="865.0" y="164.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">r(A)</text>
+<text x="252" y="137" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">abort</text>
+<text x="497" y="137" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">abort</text>
+<text x="742" y="137" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">abort</text>
+<text x="500" y="245" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">Solution: read only values of committed transactions (cascadeless).</text>
+<text x="988" y="291" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

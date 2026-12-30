@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Two ways of writing</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Chen in lectures and exams, crow's foot in practice.</text>
+<rect x="25" y="75" width="520" height="325" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Chen: the symbols</text>
+<rect x="565" y="75" width="410" height="325" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="575" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Crow's foot: the end of the line</text>
+<circle cx="675" cy="187" r="6" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<circle cx="675" cy="291" r="6" fill="#FFFFFF" stroke="#545B64" stroke-width="2"/>
+<polyline points="300.0,348.0 390.0,348.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="300.0,355.0 390.0,355.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="590.0,135.0 700.0,135.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="690.0,125.0 690.0,145.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="677.0,125.0 677.0,145.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="590.0,187.0 700.0,187.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="690.0,177.0 690.0,197.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="590.0,239.0 700.0,239.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="684.0,239.0 700.0,226.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="684.0,239.0 700.0,252.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="677.0,229.0 677.0,249.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="590.0,291.0 700.0,291.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="684.0,291.0 700.0,278.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="684.0,291.0 700.0,304.0" fill="none" stroke="#545B64" stroke-width="2" stroke-linejoin="round"/>
+<rect x="45" y="112" width="90" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="90.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="300" y="112" width="90" height="46" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<rect x="305" y="117" width="80" height="36" rx="4" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="345.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<polygon points="90.0,182 135,208.0 90.0,234 45,208.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="90.0" y="212.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<polygon points="345.0,182 390,208.0 345.0,234 300,208.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<polygon points="345.0,187 383.0952380952381,208.0 345.0,229 306.9047619047619,208.0" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="345.0" y="212.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="90.0" cy="279.0" rx="45.0" ry="23.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="90.0" y="283.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="345.0" cy="279.0" rx="45.0" ry="23.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<ellipse cx="345.0" cy="279.0" rx="40.0" ry="18.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="345.0" y="283.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<ellipse cx="90.0" cy="351.0" rx="45.0" ry="23.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="90.0" y="355.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve"></text>
+<rect x="700" y="118" width="60" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="730.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="700" y="170" width="60" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="730.0" y="191.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="700" y="222" width="60" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="730.0" y="243.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="700" y="274" width="60" height="34" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="730.0" y="295.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<text x="147" y="140" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">Entity</text>
+<text x="402" y="140" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">Weak entity</text>
+<text x="147" y="212" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">Relationship</text>
+<text x="402" y="212" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">Identifying relationship</text>
+<text x="147" y="284" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">Attribute</text>
+<text x="402" y="284" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">Multivalued attribute</text>
+<text x="147" y="356" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">Derived attribute</text>
+<text x="402" y="356" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">Total participation</text>
+<text x="785" y="140" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">exactly one</text>
+<text x="785" y="192" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">zero or one</text>
+<text x="785" y="244" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">one or many</text>
+<text x="785" y="296" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#545B64" text-anchor="start">zero or many</text>
+<text x="770" y="360" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Attributes are listed inside the box.</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

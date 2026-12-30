@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">All schedules</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">How well is a schedule protected against aborts?</text>
+<rect x="30" y="75" width="620" height="335" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">All schedules</text>
+<rect x="60" y="115" width="560" height="275" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="70" y="133" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">Recoverable: commit only after those I read from</text>
+<rect x="95" y="160" width="490" height="210" rx="6" fill="#F3F7FF" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="105" y="178" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="start">Cascadeless: read only committed values</text>
+<rect x="130" y="205" width="420" height="145" rx="6" fill="#F2FBFB" stroke="#00A4A6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="140" y="223" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#007F80" text-anchor="start">Strict: also overwrite only committed values</text>
+<rect x="190" y="255" width="300" height="66" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="340.0" y="283.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Serial</text>
+<text x="340.0" y="303.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">one after the other</text>
+<rect x="690" y="90" width="280" height="64" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="830.0" y="117.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">non-recoverable</text>
+<text x="830.0" y="137.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">w₁(A) r₂(A) c₂ a₁</text>
+<rect x="690" y="168" width="280" height="64" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="830.0" y="195.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">recoverable</text>
+<text x="830.0" y="215.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">w₁(A) r₂(A) c₁ c₂</text>
+<rect x="690" y="246" width="280" height="64" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="830.0" y="273.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">cascadeless</text>
+<text x="830.0" y="293.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">w₁(A) w₂(A) c₁ c₂</text>
+<rect x="690" y="324" width="280" height="64" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="830.0" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">strict</text>
+<text x="830.0" y="371.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">w₁(A) c₁ r₂(A) w₂(A) c₂</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

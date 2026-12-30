@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="379" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">How many of each?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Always ask in both directions.</text>
+<rect x="20" y="75" width="306" height="275" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="30" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">1 : 1</text>
+<rect x="347" y="75" width="306" height="275" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="357" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">1 : N</text>
+<rect x="674" y="75" width="306" height="275" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="684" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">M : N</text>
+<polyline points="125.0,156.0 221.0,156.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="125.0,208.0 221.0,208.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="125.0,260.0 221.0,260.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="452.0,156.0 548.0,156.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="452.0,156.0 548.0,208.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="452.0,208.0 548.0,260.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="779.0,156.0 875.0,156.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="779.0,156.0 875.0,208.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="779.0,208.0 875.0,156.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="779.0,208.0 875.0,260.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="779.0,260.0 875.0,208.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round"/>
+<rect x="40" y="138" width="90" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="85.0" y="160.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="40" y="190" width="90" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="85.0" y="212.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="40" y="242" width="90" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="85.0" y="264.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Zoya</text>
+<rect x="216" y="138" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="261.0" y="160.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">P1</text>
+<rect x="216" y="190" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="261.0" y="212.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">P2</text>
+<rect x="216" y="242" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="261.0" y="264.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">P3</text>
+<rect x="367" y="138" width="90" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="412.0" y="160.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Sales</text>
+<rect x="367" y="190" width="90" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="412.0" y="212.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">HR</text>
+<rect x="543" y="138" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="588.0" y="160.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Meera</text>
+<rect x="543" y="190" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="588.0" y="212.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Ravi</text>
+<rect x="543" y="242" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="588.0" y="264.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Farid</text>
+<rect x="694" y="138" width="90" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="739.0" y="160.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="694" y="190" width="90" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="739.0" y="212.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="694" y="242" width="90" height="36" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="739.0" y="264.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Zoya</text>
+<rect x="870" y="138" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="915.0" y="160.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">DBMS</text>
+<rect x="870" y="190" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="915.0" y="212.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">OS</text>
+<rect x="870" y="242" width="90" height="36" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="915.0" y="264.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Java</text>
+<text x="85" y="125" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">Person</text>
+<text x="261" y="125" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle">Passport</text>
+<text x="173" y="325" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">one passport per person</text>
+<text x="412" y="125" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">Department</text>
+<text x="588" y="125" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle">Employee</text>
+<text x="500" y="325" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">many employees, one department</text>
+<text x="739" y="125" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle">Student</text>
+<text x="915" y="125" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle">Course</text>
+<text x="827" y="325" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">many on both sides</text>
+<text x="988" y="371" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

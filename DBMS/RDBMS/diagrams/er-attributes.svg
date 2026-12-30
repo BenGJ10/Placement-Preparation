@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Kinds of attributes</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The entity Student in Chen notation.</text>
+<polyline points="500.0,230.0 500.0,110.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="500.0,230.0 710.0,125.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="500.0,230.0 790.0,230.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="500.0,230.0 710.0,335.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="500.0,230.0 250.0,230.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="88.0,182.0 250.0,230.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="88.0,272.0 250.0,230.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="410" y="200" width="180" height="60" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="500.0" y="235.8" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Student</text>
+<ellipse cx="500.0" cy="110.0" rx="70.0" ry="25.0" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="500.0" y="115.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#713F12" text-anchor="middle" text-decoration="underline" xml:space="preserve">roll</text>
+<ellipse cx="710.0" cy="125.0" rx="70.0" ry="25.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="710.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">age</text>
+<ellipse cx="790.0" cy="230.0" rx="70.0" ry="25.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<ellipse cx="790.0" cy="230.0" rx="65.0" ry="20.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="790.0" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">phone</text>
+<ellipse cx="710.0" cy="335.0" rx="70.0" ry="25.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="710.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">born</text>
+<ellipse cx="250.0" cy="230.0" rx="70.0" ry="25.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="250.0" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">name</text>
+<ellipse cx="87.5" cy="182.0" rx="57.5" ry="22.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="87.5" y="186.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">first name</text>
+<ellipse cx="87.5" cy="272.0" rx="57.5" ry="22.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="87.5" y="276.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">last name</text>
+<text x="500" y="78" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">key (underlined)</text>
+<text x="790" y="130" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">derived: from the date of birth</text>
+<text x="870" y="235" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">multivalued</text>
+<text x="790" y="340" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="start">simple</text>
+<text x="250" y="275" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">composite</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="359" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A deadlock</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Asha sends money to Ben, Ben sends money to Asha.</text>
+<polyline points="422.0,125.0 243.0,178.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="578.0,262.0 757.0,208.0" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="243.0,208.0 422.0,260.0" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="757.0,178.0 578.0,125.0" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="90" y="160" width="150" height="60" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="165.0" y="185.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">T1</text>
+<text x="165.0" y="206.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">A → B</text>
+<rect x="760" y="160" width="150" height="60" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="835.0" y="185.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">T2</text>
+<text x="835.0" y="206.3" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">B → A</text>
+<rect x="425" y="90" width="150" height="56" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="123.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Row A</text>
+<rect x="425" y="240" width="150" height="56" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="273.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Row B</text>
+<text x="300" y="135" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">held by</text>
+<text x="695" y="255" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle">held by</text>
+<text x="300" y="255" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">waits for</text>
+<text x="695" y="135" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#991B1B" text-anchor="middle">waits for</text>
+<text x="500" y="335" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">The database finds the circle and aborts one of the two.</text>
+<text x="988" y="351" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Level by level</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each round looks for people whose manager was found in the round before.</text>
+<polyline points="385.0,137.0 115.0,200.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="385.0,137.0 250.0,200.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="385.0,137.0 385.0,200.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="385.0,137.0 520.0,200.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="385.0,137.0 655.0,200.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="385.0,242.0 317.0,305.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="385.0,242.0 453.0,305.0" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="330" y="95" width="110" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="385.0" y="121.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="60" y="200" width="110" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="115.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="195" y="200" width="110" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="250.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Kiran</text>
+<rect x="330" y="200" width="110" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="385.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Meera</text>
+<rect x="465" y="200" width="110" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="520.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Farid</text>
+<rect x="600" y="200" width="110" height="42" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="655.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">Tara</text>
+<rect x="262" y="305" width="110" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="317.0" y="331.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Ravi</text>
+<rect x="398" y="305" width="110" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="453.0" y="331.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Zoya</text>
+<text x="760" y="115" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Start</text>
+<text x="760" y="133" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">1 row</text>
+<text x="760" y="220" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Round 1</text>
+<text x="760" y="238" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">5 new rows</text>
+<text x="760" y="325" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Round 2</text>
+<text x="760" y="343" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#545B64" text-anchor="start">2 new rows</text>
+<text x="760" y="370" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="start">Round 3: nothing new → end</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

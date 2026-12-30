@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Three classical anomalies</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">T1 is orange, T2 is blue. Time runs downwards.</text>
+<rect x="20" y="75" width="306" height="335" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="30" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Dirty read</text>
+<rect x="347" y="75" width="306" height="335" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="357" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Non-repeatable read</text>
+<rect x="674" y="75" width="306" height="335" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="684" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Phantom read</text>
+<polyline points="100.0,130.0 100.0,320.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="246.0,130.0 246.0,320.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="427.0,130.0 427.0,320.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="573.0,130.0 573.0,320.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="754.0,130.0 754.0,320.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="900.0,130.0 900.0,320.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="173.5" y="142" width="145" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="246.0" y="167.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">writes 0</text>
+<rect x="27.5" y="202" width="145" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="100.0" y="227.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">reads 0</text>
+<rect x="173.5" y="262" width="145" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="246.0" y="287.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">ROLLBACK</text>
+<rect x="60" y="338" width="226" height="54" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="173.0" y="360.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">T1 has read a value</text>
+<text x="173.0" y="378.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">that never existed</text>
+<rect x="354.5" y="142" width="145" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="427.0" y="167.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">reads 1000</text>
+<rect x="500.5" y="202" width="145" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="573.0" y="227.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">writes 800, COMMIT</text>
+<rect x="354.5" y="262" width="145" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="427.0" y="287.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">reads 800</text>
+<rect x="387" y="338" width="226" height="54" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="500.0" y="360.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">The same row,</text>
+<text x="500.0" y="378.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">two values</text>
+<rect x="681.5" y="142" width="145" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="754.0" y="167.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">count: 2 rows</text>
+<rect x="827.5" y="202" width="145" height="42" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="900.0" y="227.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">INSERT, COMMIT</text>
+<rect x="681.5" y="262" width="145" height="42" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="754.0" y="287.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">count: 3 rows</text>
+<rect x="714" y="338" width="226" height="54" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="827.0" y="360.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">The same question,</text>
+<text x="827.0" y="378.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">a new row</text>
+<text x="100" y="122" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle">T1</text>
+<text x="246" y="122" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle">T2</text>
+<text x="427" y="122" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle">T1</text>
+<text x="573" y="122" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle">T2</text>
+<text x="754" y="122" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#7C2D12" text-anchor="middle">T1</text>
+<text x="900" y="122" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E3A8A" text-anchor="middle">T2</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

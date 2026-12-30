@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">What becomes of what?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Seven rules turn every ER diagram into tables.</text>
+<polyline points="362.0,100.0 398.0,100.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="362.0,148.0 398.0,148.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="362.0,196.0 398.0,196.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="362.0,244.0 398.0,244.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="362.0,292.0 398.0,292.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="362.0,340.0 398.0,340.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="362.0,388.0 398.0,388.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="30" y="80" width="330" height="40" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="195.0" y="104.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Strong entity:  Patient</text>
+<rect x="400" y="80" width="220" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="510.0" y="104.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">own table</text>
+<rect x="640" y="80" width="335" height="40" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="650" y="104.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">patient(id, …)</text>
+<rect x="30" y="128" width="330" height="40" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="195.0" y="152.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Composite attribute:  name (first, last)</text>
+<rect x="400" y="128" width="220" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="510.0" y="152.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">its parts as columns</text>
+<rect x="640" y="128" width="335" height="40" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="650" y="152.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">first_name, last_name</text>
+<rect x="30" y="176" width="330" height="40" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="195.0" y="200.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">Multivalued attribute:  {phone}</text>
+<rect x="400" y="176" width="220" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="510.0" y="200.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">own table</text>
+<rect x="640" y="176" width="335" height="40" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="650" y="200.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">patient_phone(patient_id, phone)</text>
+<rect x="30" y="224" width="330" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="195.0" y="248.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">1 : N:  Department – Doctor</text>
+<rect x="400" y="224" width="220" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="510.0" y="248.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">foreign key on the N side</text>
+<rect x="640" y="224" width="335" height="40" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="650" y="248.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">doctor.department_id</text>
+<rect x="30" y="272" width="330" height="40" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="195.0" y="296.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">1 : 1:  Doctor – heads</text>
+<rect x="400" y="272" width="220" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="510.0" y="296.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">foreign key + UNIQUE</text>
+<rect x="640" y="272" width="335" height="40" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="650" y="296.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">department.head_id UNIQUE</text>
+<rect x="30" y="320" width="330" height="40" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="195.0" y="344.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">M : N:  Appointment – Medicine</text>
+<rect x="400" y="320" width="220" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="510.0" y="344.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">own table with both keys</text>
+<rect x="640" y="320" width="335" height="40" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="650" y="344.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">prescription(appointment_id, medicine_id)</text>
+<rect x="30" y="368" width="330" height="40" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="195.0" y="392.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">Weak entity:  Contact</text>
+<rect x="400" y="368" width="220" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="510.0" y="392.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">key of the owner included</text>
+<rect x="640" y="368" width="335" height="40" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="650" y="392.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">contact(patient_id, name)</text>
+<text x="195" y="80" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="195" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="195" y="176" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="195" y="224" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="195" y="272" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="195" y="320" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="195" y="368" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start"></text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
