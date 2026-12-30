@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="299" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">One language, five parts</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Sorted by what a command is for.</text>
+<rect x="25" y="80" width="180" height="62" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="115.0" y="106.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">DDL</text>
+<text x="115.0" y="126.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Definition</text>
+<rect x="25" y="150" width="180" height="88" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="115.0" y="172.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">CREATE</text>
+<text x="115.0" y="189.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">ALTER</text>
+<text x="115.0" y="206.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">DROP</text>
+<text x="115.0" y="223.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">TRUNCATE</text>
+<rect x="217" y="80" width="180" height="62" rx="7" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.4"/>
+<text x="307.0" y="106.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve">DML</text>
+<text x="307.0" y="126.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#14532D" text-anchor="middle" xml:space="preserve">Manipulation</text>
+<rect x="217" y="150" width="180" height="88" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="307.0" y="172.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">INSERT</text>
+<text x="307.0" y="189.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">UPDATE</text>
+<text x="307.0" y="206.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">DELETE</text>
+<text x="307.0" y="223.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">MERGE</text>
+<rect x="409" y="80" width="180" height="62" rx="7" fill="#FFEDD5" stroke="#F97316" stroke-width="1.4"/>
+<text x="499.0" y="106.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7C2D12" text-anchor="middle" xml:space="preserve">DQL</text>
+<text x="499.0" y="126.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#7C2D12" text-anchor="middle" xml:space="preserve">Query</text>
+<rect x="409" y="150" width="180" height="88" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="499.0" y="198.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">SELECT</text>
+<rect x="601" y="80" width="180" height="62" rx="7" fill="#F3E8FF" stroke="#A855F7" stroke-width="1.4"/>
+<text x="691.0" y="106.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#581C87" text-anchor="middle" xml:space="preserve">DCL</text>
+<text x="691.0" y="126.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#581C87" text-anchor="middle" xml:space="preserve">Control</text>
+<rect x="601" y="150" width="180" height="88" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="691.0" y="189.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">GRANT</text>
+<text x="691.0" y="206.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">REVOKE</text>
+<rect x="793" y="80" width="180" height="62" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="883.0" y="106.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">TCL</text>
+<text x="883.0" y="126.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">Transactions</text>
+<rect x="793" y="150" width="180" height="88" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="883.0" y="172.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">BEGIN</text>
+<text x="883.0" y="189.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">COMMIT</text>
+<text x="883.0" y="206.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">ROLLBACK</text>
+<text x="883.0" y="223.8" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="middle" xml:space="preserve">SAVEPOINT</text>
+<text x="115" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Build the shelves</text>
+<text x="307" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Put books on them</text>
+<text x="499" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Look for a book</text>
+<text x="691" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Who gets a key?</text>
+<text x="883" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">Keep or undo</text>
+<text x="988" y="291" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
