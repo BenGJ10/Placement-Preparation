@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="389" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Who waits, who aborts?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">T1 (timestamp 5), T2 (10) and T3 (15). T2 holds X.</text>
+<rect x="25" y="75" width="465" height="245" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="35" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Wait–die</text>
+<rect x="510" y="75" width="465" height="245" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="520" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="start">Wound–wait</text>
+<polyline points="203.0,150.0 247.0,150.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="203.0,245.0 247.0,245.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="688.0,150.0 732.0,150.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<polyline points="688.0,245.0 732.0,245.0" fill="none" stroke="#EA580C" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrg)"/>
+<rect x="50" y="120" width="150" height="60" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="125.0" y="145.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">T1 wants X</text>
+<text x="125.0" y="164.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">older than T2</text>
+<rect x="250" y="125" width="215" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="357.5" y="155.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">T1 waits</text>
+<rect x="50" y="215" width="150" height="60" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="125.0" y="240.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">T3 wants X</text>
+<text x="125.0" y="259.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">younger than T2</text>
+<rect x="250" y="220" width="215" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="357.5" y="250.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">T3 aborts (dies)</text>
+<rect x="535" y="120" width="150" height="60" rx="7" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="610.0" y="145.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">T1 wants X</text>
+<text x="610.0" y="164.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">older than T2</text>
+<rect x="735" y="125" width="215" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="842.5" y="155.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">T2 is aborted (wounded)</text>
+<rect x="535" y="215" width="150" height="60" rx="7" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.4"/>
+<text x="610.0" y="240.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#713F12" text-anchor="middle" xml:space="preserve">T3 wants X</text>
+<text x="610.0" y="259.5" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#713F12" text-anchor="middle" xml:space="preserve">younger than T2</text>
+<rect x="735" y="220" width="215" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="842.5" y="250.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">T3 waits</text>
+<text x="500" y="350" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#545B64" text-anchor="middle">The name says first what the older one does, then what the younger one does.</text>
+<text x="988" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
