@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="349" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">M : N needs a table in between</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each row of the middle table is one connection. The attribute of the relationship lives there.</text>
+<polyline points="212.0,183.0 328.0,168.0" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="212.0,183.0 328.0,200.0" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="212.0,215.0 328.0,232.0" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="212.0,247.0 328.0,264.0" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="672.0,168.0 788.0,183.0" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="672.0,200.0 788.0,215.0" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="672.0,232.0 788.0,183.0" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="672.0,264.0 788.0,215.0" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="40" y="135" width="50" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="65.0" y="155.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="90" y="135" width="120" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="150.0" y="155.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">patient</text>
+<rect x="40" y="167" width="50" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="65.0" y="187.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="90" y="167" width="120" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="150.0" y="187.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="40" y="199" width="50" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="65.0" y="219.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="90" y="199" width="120" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="150.0" y="219.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ben</text>
+<rect x="40" y="231" width="50" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="65.0" y="251.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="90" y="231" width="120" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="150.0" y="251.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="330" y="120" width="125" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="392.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">appointment_id</text>
+<rect x="455" y="120" width="115" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="512.5" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">medicine_id</text>
+<rect x="570" y="120" width="100" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="620.0" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">dosage</text>
+<rect x="330" y="152" width="125" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="392.5" y="172.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="455" y="152" width="115" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="512.5" y="172.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="570" y="152" width="100" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="620.0" y="172.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">2 × daily</text>
+<rect x="330" y="184" width="125" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="392.5" y="204.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="455" y="184" width="115" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="512.5" y="204.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">8</text>
+<rect x="570" y="184" width="100" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="620.0" y="204.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">1 × daily</text>
+<rect x="330" y="216" width="125" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="392.5" y="236.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="455" y="216" width="115" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="512.5" y="236.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="570" y="216" width="100" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="620.0" y="236.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">3 × daily</text>
+<rect x="330" y="248" width="125" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="392.5" y="268.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="455" y="248" width="115" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="512.5" y="268.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">8</text>
+<rect x="570" y="248" width="100" height="32" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="620.0" y="268.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">if needed</text>
+<rect x="790" y="135" width="50" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="815.0" y="155.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">id</text>
+<rect x="840" y="135" width="120" height="32" rx="7" fill="#1E293B" stroke="#1E293B" stroke-width="1.4"/>
+<text x="900.0" y="155.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle" xml:space="preserve">name</text>
+<rect x="790" y="167" width="50" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="815.0" y="187.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="840" y="167" width="120" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="900.0" y="187.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Paracetamol</text>
+<rect x="790" y="199" width="50" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="815.0" y="219.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">8</text>
+<rect x="840" y="199" width="120" height="32" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="900.0" y="219.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ibuprofen</text>
+<text x="40" y="127" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">appointment</text>
+<text x="330" y="112" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">prescription</text>
+<text x="790" y="127" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="start">medicine</text>
+<text x="500" y="318" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#545B64" text-anchor="middle">Primary key: (appointment_id, medicine_id) together</text>
+<text x="988" y="341" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
