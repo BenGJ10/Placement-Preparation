@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="1039" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The DNS tree: who knows what</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A name is read from right to left, from the root down to the host.</text>
+<polyline points="500.0,120.0 205.0,170.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="500.0,120.0 385.0,170.0" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="500.0,120.0 615.0,170.0" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="500.0,120.0 795.0,170.0" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="205.0,210.0 125.0,260.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="205.0,210.0 285.0,260.0" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="385.0,210.0 445.0,260.0" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="615.0,210.0 615.0,260.0" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="125.0,300.0 65.0,350.0" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="125.0,300.0 175.0,350.0" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="615.0,300.0 615.0,350.0" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="430" y="80" width="140" height="40" rx="7" fill="#F1F5F9" stroke="#EA580C" stroke-width="1.4"/>
+<text x="500.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Root  ( . )</text>
+<rect x="150" y="170" width="110" height="40" rx="7" fill="#F5F3FF" stroke="#EA580C" stroke-width="1.4"/>
+<text x="205.0" y="195.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">.com</text>
+<rect x="330" y="170" width="110" height="40" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="385.0" y="195.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">.org</text>
+<rect x="560" y="170" width="110" height="40" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="615.0" y="195.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">.in</text>
+<rect x="740" y="170" width="110" height="40" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="795.0" y="195.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">.net</text>
+<rect x="60" y="260" width="130" height="40" rx="7" fill="#ECFDF5" stroke="#EA580C" stroke-width="1.4"/>
+<text x="125.0" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">google</text>
+<rect x="220" y="260" width="130" height="40" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="285.0" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">amazon</text>
+<rect x="380" y="260" width="130" height="40" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="445.0" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">wikipedia</text>
+<rect x="560" y="260" width="110" height="40" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="615.0" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">ac</text>
+<rect x="20" y="350" width="90" height="40" rx="7" fill="#EFF6FF" stroke="#EA580C" stroke-width="1.4"/>
+<text x="65.0" y="375.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">www</text>
+<rect x="130" y="350" width="90" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="175.0" y="375.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">mail</text>
+<rect x="560" y="350" width="110" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="615.0" y="375.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">iitb</text>
+<text x="870" y="96" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Root servers</text>
+<text x="870" y="112" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#545B64" text-anchor="start">13 names, 1,000+ machines</text>
+<text x="870" y="186" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">TLD servers</text>
+<text x="870" y="202" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#545B64" text-anchor="start">one set per ending</text>
+<text x="870" y="276" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Authoritative servers</text>
+<text x="870" y="292" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#545B64" text-anchor="start">hold the real records</text>
+<text x="870" y="366" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Hosts and subdomains</text>
+<text x="870" y="382" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#545B64" text-anchor="start">records in the zone</text>
+<text x="420" y="412" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#9A3412" text-anchor="middle">www.google.com.  =  www  →  google  →  com  →  root</text>
+<text x="1028" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
