@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="495" viewBox="0 0 1000 495">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="494" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Sharing one channel: CSMA/CD and CSMA/CA</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Both listen before they talk. They differ in how they deal with collisions.</text>
+<rect x="30" y="75" width="940" height="178" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">CSMA/CD  ·  old Ethernet with hubs: detect a collision and recover</text>
+<rect x="30" y="265" width="940" height="178" rx="6" fill="#F0FBFD" stroke="#0891B2" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="283" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="start">CSMA/CA  ·  Wi-Fi: avoid the collision in the first place</text>
+<polyline points="845.0,181.0 845.0,210.0 155.0,210.0 155.0,182.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="845.0,371.0 845.0,400.0 155.0,400.0 155.0,372.0" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="55" y="120" width="200" height="58" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="155.0" y="144.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Listen</text>
+<text x="155.0" y="161.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Is the cable free?</text>
+<rect x="285" y="120" width="200" height="58" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="385.0" y="144.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Send</text>
+<text x="385.0" y="161.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">and keep listening</text>
+<rect x="515" y="120" width="200" height="58" rx="7" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.4"/>
+<text x="615.0" y="144.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">Collision?</text>
+<text x="615.0" y="161.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9A3412" text-anchor="middle" xml:space="preserve">Stop, send a jam signal</text>
+<rect x="745" y="120" width="200" height="58" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="845.0" y="144.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Wait a random time</text>
+<text x="845.0" y="161.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">binary exponential backoff</text>
+<rect x="55" y="310" width="200" height="58" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="155.0" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Listen</text>
+<text x="155.0" y="351.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Is the air free?</text>
+<rect x="285" y="310" width="200" height="58" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="385.0" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#334155" text-anchor="middle" xml:space="preserve">Wait</text>
+<text x="385.0" y="351.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">DIFS + random backoff</text>
+<rect x="515" y="310" width="200" height="58" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="615.0" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Send</text>
+<text x="615.0" y="351.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">optionally RTS / CTS first</text>
+<rect x="745" y="310" width="200" height="58" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="845.0" y="334.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Wait for an ACK</text>
+<text x="845.0" y="351.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#065F46" text-anchor="middle" xml:space="preserve">no ACK: treat as collision</text>
+<polyline points="258.0,149.0 282.0,149.0" fill="none" stroke="#545B64" stroke-width="1.8" marker-end="url(#arrg)"/>
+<polyline points="488.0,149.0 512.0,149.0" fill="none" stroke="#545B64" stroke-width="1.8" marker-end="url(#arrg)"/>
+<polyline points="718.0,149.0 742.0,149.0" fill="none" stroke="#545B64" stroke-width="1.8" marker-end="url(#arrg)"/>
+<polyline points="258.0,339.0 282.0,339.0" fill="none" stroke="#545B64" stroke-width="1.8" marker-end="url(#arrg)"/>
+<polyline points="488.0,339.0 512.0,339.0" fill="none" stroke="#545B64" stroke-width="1.8" marker-end="url(#arrg)"/>
+<polyline points="718.0,339.0 742.0,339.0" fill="none" stroke="#545B64" stroke-width="1.8" marker-end="url(#arrg)"/>
+<text x="500" y="229" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">try again</text>
+<text x="500" y="419" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">no ACK: double the backoff window and try again</text>
+<text x="500" y="466" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">A radio can't hear others while it is sending, so Wi-Fi can't detect collisions. Modern switched, full-duplex Ethernet has none.</text>
+<text x="988" y="486" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
